@@ -21,27 +21,7 @@ ul.task-list li input[type="checkbox"] {
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
 }
-/* CSS for citations */
-div.csl-bib-body { }
-div.csl-entry {
-  clear: both;
-  margin-bottom: 0em;
-}
-.hanging-indent div.csl-entry {
-  margin-left:2em;
-  text-indent:-2em;
-}
-div.csl-left-margin {
-  min-width:2em;
-  float:left;
-}
-div.csl-right-inline {
-  margin-left:2em;
-  padding-left:1em;
-}
-div.csl-indent {
-  margin-left: 2em;
-}</style>
+</style>
 
 
 <script src="../site_libs/quarto-nav/quarto-nav.js"></script>
@@ -51,9 +31,9 @@ div.csl-indent {
 <script src="../site_libs/quarto-search/fuse.min.js"></script>
 <script src="../site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="../">
-<link href="../sections/principles.html" rel="next">
-<link href="../sections/characteristics.html" rel="prev">
-<link href="../android-chrome-512x512.png" rel="icon" type="image/png">
+<link href="../sections/movements/open-access.html" rel="next">
+<link href="../sections/characteristics/technical-means.html" rel="prev">
+<link href="../favicon.svg" rel="icon" type="image/svg+xml">
 <script src="../site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
 <script src="../site_libs/quarto-html/axe/axe-check.js" type="module"></script>
@@ -99,10 +79,14 @@ div.csl-indent {
 
 
 <link rel="stylesheet" href="../styles/custom.scss">
+<link rel="stylesheet" href="../styles/showcase.css">
+<link rel="stylesheet" href="../styles/site.css">
 <meta property="og:title" content="Associated Movements – Introduction to Open Data">
+<meta property="og:description" content="">
 <meta property="og:image" content="https://julsraemy.ch/intro-open-data/sections/data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAA2ZpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdpbj0i77u/IiBpZD0iVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkIj8+IDx4OnhtcG1ldGEgeG1sbnM6eD0iYWRvYmU6bnM6bWV0YS8iIHg6eG1wdGs9IkFkb2JlIFhNUCBDb3JlIDUuMC1jMDYwIDYxLjEzNDc3NywgMjAxMC8wMi8xMi0xNzozMjowMCAgICAgICAgIj4gPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4gPHJkZjpEZXNjcmlwdGlvbiByZGY6YWJvdXQ9IiIgeG1sbnM6eG1wTU09Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9tbS8iIHhtbG5zOnN0UmVmPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvc1R5cGUvUmVzb3VyY2VSZWYjIiB4bWxuczp4bXA9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC8iIHhtcE1NOk9yaWdpbmFsRG9jdW1lbnRJRD0ieG1wLmRpZDo1N0NEMjA4MDI1MjA2ODExOTk0QzkzNTEzRjZEQTg1NyIgeG1wTU06RG9jdW1lbnRJRD0ieG1wLmRpZDozM0NDOEJGNEZGNTcxMUUxODdBOEVCODg2RjdCQ0QwOSIgeG1wTU06SW5zdGFuY2VJRD0ieG1wLmlpZDozM0NDOEJGM0ZGNTcxMUUxODdBOEVCODg2RjdCQ0QwOSIgeG1wOkNyZWF0b3JUb29sPSJBZG9iZSBQaG90b3Nob3AgQ1M1IE1hY2ludG9zaCI+IDx4bXBNTTpEZXJpdmVkRnJvbSBzdFJlZjppbnN0YW5jZUlEPSJ4bXAuaWlkOkZDN0YxMTc0MDcyMDY4MTE5NUZFRDc5MUM2MUUwNEREIiBzdFJlZjpkb2N1bWVudElEPSJ4bXAuZGlkOjU3Q0QyMDgwMjUyMDY4MTE5OTRDOTM1MTNGNkRBODU3Ii8+IDwvcmRmOkRlc2NyaXB0aW9uPiA8L3JkZjpSREY+IDwveDp4bXBtZXRhPiA8P3hwYWNrZXQgZW5kPSJyIj8+84NovQAAAR1JREFUeNpiZEADy85ZJgCpeCB2QJM6AMQLo4yOL0AWZETSqACk1gOxAQN+cAGIA4EGPQBxmJA0nwdpjjQ8xqArmczw5tMHXAaALDgP1QMxAGqzAAPxQACqh4ER6uf5MBlkm0X4EGayMfMw/Pr7Bd2gRBZogMFBrv01hisv5jLsv9nLAPIOMnjy8RDDyYctyAbFM2EJbRQw+aAWw/LzVgx7b+cwCHKqMhjJFCBLOzAR6+lXX84xnHjYyqAo5IUizkRCwIENQQckGSDGY4TVgAPEaraQr2a4/24bSuoExcJCfAEJihXkWDj3ZAKy9EJGaEo8T0QSxkjSwORsCAuDQCD+QILmD1A9kECEZgxDaEZhICIzGcIyEyOl2RkgwAAhkmC+eAm0TAAAAABJRU5ErkJggg==">
 <meta property="og:site_name" content="Introduction to Open Data">
 <meta name="twitter:title" content="Associated Movements – Introduction to Open Data">
+<meta name="twitter:description" content="">
 <meta name="twitter:image" content="https://julsraemy.ch/intro-open-data/sections/data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAA2ZpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdpbj0i77u/IiBpZD0iVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkIj8+IDx4OnhtcG1ldGEgeG1sbnM6eD0iYWRvYmU6bnM6bWV0YS8iIHg6eG1wdGs9IkFkb2JlIFhNUCBDb3JlIDUuMC1jMDYwIDYxLjEzNDc3NywgMjAxMC8wMi8xMi0xNzozMjowMCAgICAgICAgIj4gPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4gPHJkZjpEZXNjcmlwdGlvbiByZGY6YWJvdXQ9IiIgeG1sbnM6eG1wTU09Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9tbS8iIHhtbG5zOnN0UmVmPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvc1R5cGUvUmVzb3VyY2VSZWYjIiB4bWxuczp4bXA9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC8iIHhtcE1NOk9yaWdpbmFsRG9jdW1lbnRJRD0ieG1wLmRpZDo1N0NEMjA4MDI1MjA2ODExOTk0QzkzNTEzRjZEQTg1NyIgeG1wTU06RG9jdW1lbnRJRD0ieG1wLmRpZDozM0NDOEJGNEZGNTcxMUUxODdBOEVCODg2RjdCQ0QwOSIgeG1wTU06SW5zdGFuY2VJRD0ieG1wLmlpZDozM0NDOEJGM0ZGNTcxMUUxODdBOEVCODg2RjdCQ0QwOSIgeG1wOkNyZWF0b3JUb29sPSJBZG9iZSBQaG90b3Nob3AgQ1M1IE1hY2ludG9zaCI+IDx4bXBNTTpEZXJpdmVkRnJvbSBzdFJlZjppbnN0YW5jZUlEPSJ4bXAuaWlkOkZDN0YxMTc0MDcyMDY4MTE5NUZFRDc5MUM2MUUwNEREIiBzdFJlZjpkb2N1bWVudElEPSJ4bXAuZGlkOjU3Q0QyMDgwMjUyMDY4MTE5OTRDOTM1MTNGNkRBODU3Ii8+IDwvcmRmOkRlc2NyaXB0aW9uPiA8L3JkZjpSREY+IDwveDp4bXBtZXRhPiA8P3hwYWNrZXQgZW5kPSJyIj8+84NovQAAAR1JREFUeNpiZEADy85ZJgCpeCB2QJM6AMQLo4yOL0AWZETSqACk1gOxAQN+cAGIA4EGPQBxmJA0nwdpjjQ8xqArmczw5tMHXAaALDgP1QMxAGqzAAPxQACqh4ER6uf5MBlkm0X4EGayMfMw/Pr7Bd2gRBZogMFBrv01hisv5jLsv9nLAPIOMnjy8RDDyYctyAbFM2EJbRQw+aAWw/LzVgx7b+cwCHKqMhjJFCBLOzAR6+lXX84xnHjYyqAo5IUizkRCwIENQQckGSDGY4TVgAPEaraQr2a4/24bSuoExcJCfAEJihXkWDj3ZAKy9EJGaEo8T0QSxkjSwORsCAuDQCD+QILmD1A9kECEZgxDaEZhICIzGcIyEyOl2RkgwAAhkmC+eAm0TAAAAABJRU5ErkJggg==">
 <meta name="twitter:card" content="summary_large_image">
 </head>
@@ -409,24 +393,135 @@ div.csl-indent {
   <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
     <div class="sidebar-menu-container"> 
     <ul class="list-unstyled mt-1">
-        <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../sections/characteristics.html" class="sidebar-item-text sidebar-link">
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a href="../sections/characteristics.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Characteristics of Open Data</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../sections/characteristics/definitions.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Definitions</span></a>
   </div>
 </li>
-        <li class="sidebar-item">
+          <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../sections/movements.html" class="sidebar-item-text sidebar-link active">
+  <a href="../sections/characteristics/history.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">History and Impact</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../sections/characteristics/typology.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Typology, Purposes and Requirements</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../sections/characteristics/ord-ogd.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Open Research Data and Open Government Data</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../sections/characteristics/licences.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Licences</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../sections/characteristics/technical-means.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Technical Means</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a href="../sections/movements.html" class="sidebar-item-text sidebar-link active">
  <span class="menu-text">Associated Movements</span></a>
-  </div>
-</li>
-        <li class="sidebar-item">
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../sections/principles.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Associated Principles</span></a>
+  <a href="../sections/movements/open-access.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Open Access</span></a>
   </div>
 </li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../sections/movements/open-science.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Open Science / Open Scholarship</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../sections/movements/open-source.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Open Source / Free Software / F(L)OSS</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a href="../sections/principles.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Associated Principles</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-3" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../sections/principles/fair.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">FAIR Data Principles</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../sections/principles/care.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">CARE Principles for Indigenous Data Governance</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../sections/principles/collections-as-data.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Collections as Data</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../sections/principles/linked-data.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Linked (Open) Data</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../sections/principles/loud.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Linked Open Usable Data (LOUD)</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../sections/principles/iiif.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">International Image Interoperability Framework (IIIF)</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../sections/principles/linked-art.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Linked Art</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../sections/platforms.html" class="sidebar-item-text sidebar-link">
@@ -456,42 +551,9 @@ div.csl-indent {
 </nav>
 <div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-        <nav id="TOC" role="doc-toc" class="toc-active">
-    <h2 id="toc-title">On this page</h2>
-   
-  <ul>
-  <li><a href="#open-access" id="toc-open-access" class="nav-link active" data-scroll-target="#open-access">Open Access</a>
-  <ul>
-  <li><a href="#berlin-declaration-on-open-access-to-knowledge-in-the-sciences-and-humanities" id="toc-berlin-declaration-on-open-access-to-knowledge-in-the-sciences-and-humanities" class="nav-link" data-scroll-target="#berlin-declaration-on-open-access-to-knowledge-in-the-sciences-and-humanities">Berlin Declaration on Open Access to Knowledge in the Sciences and Humanities</a></li>
-  <li><a href="#definitions" id="toc-definitions" class="nav-link" data-scroll-target="#definitions">Definitions</a></li>
-  <li><a href="#gold-open-access" id="toc-gold-open-access" class="nav-link" data-scroll-target="#gold-open-access">Gold Open Access</a></li>
-  <li><a href="#green-open-access-self-archiving" id="toc-green-open-access-self-archiving" class="nav-link" data-scroll-target="#green-open-access-self-archiving">Green Open Access (Self-Archiving)</a></li>
-  <li><a href="#hybrid-open-access" id="toc-hybrid-open-access" class="nav-link" data-scroll-target="#hybrid-open-access">Hybrid Open Access</a></li>
-  <li><a href="#diamondplatinum-open-access" id="toc-diamondplatinum-open-access" class="nav-link" data-scroll-target="#diamondplatinum-open-access">Diamond/Platinum Open Access</a></li>
-  <li><a href="#bronze-open-access" id="toc-bronze-open-access" class="nav-link" data-scroll-target="#bronze-open-access">Bronze Open Access</a></li>
-  <li><a href="#blue-open-access" id="toc-blue-open-access" class="nav-link" data-scroll-target="#blue-open-access">Blue Open Access</a></li>
-  <li><a href="#black-open-access" id="toc-black-open-access" class="nav-link" data-scroll-target="#black-open-access">Black Open Access</a></li>
-  </ul></li>
-  <li><a href="#open-science-open-scholarship" id="toc-open-science-open-scholarship" class="nav-link" data-scroll-target="#open-science-open-scholarship">Open Science / Open Scholarship</a>
-  <ul>
-  <li><a href="#definition" id="toc-definition" class="nav-link" data-scroll-target="#definition">Definition</a></li>
-  <li><a href="#open-scholarship-expanding-the-reach-of-open-science" id="toc-open-scholarship-expanding-the-reach-of-open-science" class="nav-link" data-scroll-target="#open-scholarship-expanding-the-reach-of-open-science">Open Scholarship: Expanding the Reach of Open Science</a></li>
-  </ul></li>
-  <li><a href="#open-source-free-software-floss" id="toc-open-source-free-software-floss" class="nav-link" data-scroll-target="#open-source-free-software-floss">Open Source / Free Software / F(L)OSS</a>
-  <ul>
-  <li><a href="#definition-and-philosophy" id="toc-definition-and-philosophy" class="nav-link" data-scroll-target="#definition-and-philosophy">Definition and Philosophy</a></li>
-  <li><a href="#key-characteristics" id="toc-key-characteristics" class="nav-link" data-scroll-target="#key-characteristics">Key Characteristics</a></li>
-  <li><a href="#criteria" id="toc-criteria" class="nav-link" data-scroll-target="#criteria">Criteria</a></li>
-  <li><a href="#free-software" id="toc-free-software" class="nav-link" data-scroll-target="#free-software">Free Software</a></li>
-  <li><a href="#freelibre-and-open-source-software" id="toc-freelibre-and-open-source-software" class="nav-link" data-scroll-target="#freelibre-and-open-source-software">Free/Libre and Open Source Software</a></li>
-  </ul></li>
-  <li><a href="#references" id="toc-references" class="nav-link" data-scroll-target="#references">References</a></li>
-  </ul>
-<div class="toc-actions"><ul><li><a href="https://github.com/julsraemy/intro-open-data/edit/main/sections/movements.qmd" class="toc-action"><i class="bi bi-github"></i>Edit this page</a></li><li><a href="https://github.com/julsraemy/intro-open-data/issues/new/choose" class="toc-action"><i class="bi empty"></i>Report an issue</a></li></ul></div></nav>
-    </div>
+    
 <!-- main -->
-<main class="content column-body" id="quarto-document-content">
+<main class="content column-page-right" id="quarto-document-content">
 
 
 <header id="title-block-header" class="quarto-title-block default">
@@ -500,7 +562,7 @@ div.csl-indent {
 </div>
 
 
-<div class="quarto-title-meta-author column-body">
+<div class="quarto-title-meta-author column-page-right">
   <div class="quarto-title-meta-heading">Author</div>
   <div class="quarto-title-meta-heading">Affiliations</div>
   
@@ -517,7 +579,7 @@ div.csl-indent {
       </div>
   </div>
 
-<div class="quarto-title-meta column-body">
+<div class="quarto-title-meta column-page-right">
 
       
     <div>
@@ -530,7 +592,7 @@ div.csl-indent {
     <div>
     <div class="quarto-title-meta-heading">Modified</div>
     <div class="quarto-title-meta-contents">
-      <p class="date-modified">February 8, 2026</p>
+      <p class="date-modified">December 16, 2026</p>
     </div>
   </div>
     
@@ -554,160 +616,47 @@ div.csl-indent {
 <p>Most of the following content can be found in presentation format: <a href="https://julsraemy.ch/prezi/intro-open-data-2024.html#74">Associated Movements and Principles (slides 74-88)</a>. Please note this is the 2024 version of the course and will not be kept updated.</p>
 </div>
 </div>
-<section id="open-access" class="level2">
-<h2 class="anchored" data-anchor-id="open-access">Open Access</h2>
-<section id="berlin-declaration-on-open-access-to-knowledge-in-the-sciences-and-humanities" class="level3">
-<h3 class="anchored" data-anchor-id="berlin-declaration-on-open-access-to-knowledge-in-the-sciences-and-humanities">Berlin Declaration on Open Access to Knowledge in the Sciences and Humanities</h3>
-<ol type="1">
-<li>Authors and right holders must grant all users <strong>a free, irrevocable, worldwide, right of access to, and a license to copy, use, distribute, transmit and display the work publicly</strong> and to make and distribute derivative works, in any digital medium for any responsible purpose, subject to proper attribution of authorship as well as the right to make small numbers of printed copies for their personal use.</li>
-<li>A complete version of the work and all supplemental materials, including a copy of the permission as stated above, in <strong>an appropriate standard electronic format is deposited in at least one online repository</strong> using suitable technical standards.</li>
-</ol>
-<p><span class="citation" data-cites="maxplancksocietyBerlinDeclarationOpen2003">Max Planck Society &amp; European Cultural Heritage Online (<a href="#ref-maxplancksocietyBerlinDeclarationOpen2003" role="doc-biblioref">2003</a>)</span></p>
-</section>
-<section id="definitions" class="level3">
-<h3 class="anchored" data-anchor-id="definitions">Definitions</h3>
-<blockquote class="blockquote">
-<p><strong>Open access (OA) is a broad international movement that seeks to grant free and open online access to academic information</strong>, such as publications and data. A publication is defined ‘open access’ when there are no financial, legal or technical barriers to accessing it - that is to say when anyone can read, download, copy, distribute, print, search for and search within the information, or use it in education or in any other way within the legal agreements.</p>
-</blockquote>
-<p><a href="https://www.openaccess.nl/en/what-is-open-access" class="uri">https://www.openaccess.nl/en/what-is-open-access</a></p>
-<blockquote class="blockquote">
-<p>OA is a publishing model for scholarly communication that makes research information available to readers at no cost, as opposed to the traditional subscription model in which readers have access to scholarly information by paying a subscription (usually via libraries).</p>
-</blockquote>
-<p><a href="https://www.openaccess.nl/en/what-is-open-access" class="uri">https://www.openaccess.nl/en/what-is-open-access</a></p>
-</section>
-<section id="gold-open-access" class="level3">
-<h3 class="anchored" data-anchor-id="gold-open-access">Gold Open Access</h3>
-<p>Publications are made freely accessible by the publisher immediately upon publication. It often involves Article Processing Charges (APCs) paid by the author, their institution, or a funder.</p>
-<p>→ Immediate OA via publisher</p>
-</section>
-<section id="green-open-access-self-archiving" class="level3">
-<h3 class="anchored" data-anchor-id="green-open-access-self-archiving">Green Open Access (Self-Archiving)</h3>
-<p>Authors publish their work in any journal and then self-archive an earlier version of the article (pre-print) for free public use in a repository (sometimes after an embargo period).</p>
-<p>→ Immediate or delayed OA via self-archiving method/repository</p>
-</section>
-<section id="hybrid-open-access" class="level3">
-<h3 class="anchored" data-anchor-id="hybrid-open-access">Hybrid Open Access</h3>
-<p>Subscription-based journals allow authors to make their individual articles OA upon payment of an APC.</p>
-<p>→ Immediate OA via publisher</p>
-</section>
-<section id="diamondplatinum-open-access" class="level3">
-<h3 class="anchored" data-anchor-id="diamondplatinum-open-access">Diamond/Platinum Open Access</h3>
-<p>Journals do not charge authors APCs and provide immediate OA to all their articles. It operates without direct cost to the authors; funding often comes from institutions, societies, or donations.</p>
-<p>→ Immediate OA via publisher</p>
-</section>
-<section id="bronze-open-access" class="level3">
-<h3 class="anchored" data-anchor-id="bronze-open-access">Bronze Open Access</h3>
-<p>Articles made freely accessible on the publisher’s website without an explicit OA licence.</p>
-</section>
-<section id="blue-open-access" class="level3">
-<h3 class="anchored" data-anchor-id="blue-open-access">Blue Open Access</h3>
-<p>Through blue OA, authors can archive the post-print or the publisher’s final version. This allows for immediate or delayed free public access to the research, often acting as a variation of Green OA.</p>
-</section>
-<section id="black-open-access" class="level3">
-<h3 class="anchored" data-anchor-id="black-open-access">Black Open Access</h3>
-<p>It refers to the unauthorised distribution of published content through various channels, such as pirate sites or peer-to-peer networks.</p>
-</section>
-</section>
-<section id="open-science-open-scholarship" class="level2">
-<h2 class="anchored" data-anchor-id="open-science-open-scholarship">Open Science / Open Scholarship</h2>
-<section id="definition" class="level3">
-<h3 class="anchored" data-anchor-id="definition">Definition</h3>
-<blockquote class="blockquote">
-<p>Open Science is the practice of science in such a way that others can collaborate and contribute, where research data, lab notes and other research processes are freely available, under terms that enable reuse, redistribution and reproduction of the research and its underlying data and methods.</p>
-</blockquote>
-<p><span class="citation" data-cites="fosterOpenScience2019">FOSTER (<a href="#ref-fosterOpenScience2019" role="doc-biblioref">2019</a>)</span></p>
-<p><img src="https://upload.wikimedia.org/wikipedia/commons/2/28/Osc2021-unesco-open-science-no-gray.png" class="img-fluid"></p>
-<p><span class="citation" data-cites="morrisonRedrawnSlidePresentation2021 persicBuildingGlobalConsensus2021">(<a href="#ref-morrisonRedrawnSlidePresentation2021" role="doc-biblioref">Morrison, 2021</a>; <a href="#ref-persicBuildingGlobalConsensus2021" role="doc-biblioref">Persic, 2021</a>)</span></p>
-</section>
-<section id="open-scholarship-expanding-the-reach-of-open-science" class="level3">
-<h3 class="anchored" data-anchor-id="open-scholarship-expanding-the-reach-of-open-science">Open Scholarship: Expanding the Reach of Open Science</h3>
-<ul>
-<li>Broader Approach
-<ul>
-<li>Extends beyond traditional scientific disciplines to include arts and humanities.</li>
-<li>Engages not just the research community but also the wider public, including non-experts, educators, and policymakers.</li>
-</ul></li>
-<li>Supporting Collaboration and Innovation
-<ul>
-<li>Facilitates interdisciplinary collaboration across arts, humanities, and other fields.</li>
-<li>Encourages the use of open educational resources for collaborative teaching and learning.</li>
-<li>Advances open data practices for the sharing and reuse of cultural heritage resources.</li>
-</ul></li>
-</ul>
-<p><span class="citation" data-cites="tennantTaleTwoOpens2020">Tennant et al. (<a href="#ref-tennantTaleTwoOpens2020" role="doc-biblioref">2020</a>)</span></p>
-</section>
-</section>
-<section id="open-source-free-software-floss" class="level2">
-<h2 class="anchored" data-anchor-id="open-source-free-software-floss">Open Source / Free Software / F(L)OSS</h2>
-<section id="definition-and-philosophy" class="level3">
-<h3 class="anchored" data-anchor-id="definition-and-philosophy">Definition and Philosophy</h3>
-<p>Open Source refers to software with source code that can be inspected, modified, and enhanced by anyone. It emphasises collaboration and community-oriented development.</p>
-</section>
-<section id="key-characteristics" class="level3">
-<h3 class="anchored" data-anchor-id="key-characteristics">Key Characteristics</h3>
-<p>It includes free redistribution, access to source code, and allowance for derived works.</p>
-</section>
-<section id="criteria" class="level3">
-<h3 class="anchored" data-anchor-id="criteria">Criteria</h3>
-<ol type="1">
-<li>Free redistribution</li>
-<li>Source code must be included</li>
-<li>Derived works must be allowed</li>
-<li>Integrity of the author’s source code</li>
-<li>No discrimation against persons or groups</li>
-<li>No discrimation against fields of endeavour</li>
-<li>Distribution of licence</li>
-<li>Licence must not be specific to a product</li>
-<li>Licence must not restrict other software</li>
-<li>Licence must be technology-neutral</li>
-</ol>
-<p><a href="https://opensource.org/osd/" class="uri">https://opensource.org/osd/</a></p>
-</section>
-<section id="free-software" class="level3">
-<h3 class="anchored" data-anchor-id="free-software">Free Software</h3>
-<p>Free Software is centred around the idea of user freedom – the freedom to run, study, change, and distribute the software. “Free” refers to freedom, not price.</p>
-<p>It has <strong>four essential freedoms</strong>: 1. The freedom to run the program as you wish, for any purpose (freedom 0). 2. The freedom to study how the program works, and change it so it does your computing as you wish (freedom 1). Access to the source code is a precondition for this. 3. The freedom to redistribute copies so you can help others (freedom 2). 4. The freedom to distribute copies of your modified versions to others (freedom 3). By doing this you can give the whole community a chance to benefit from your changes. Access to the source code is a precondition for this.</p>
-<blockquote class="blockquote">
-<p>“Free software” means software that respects users’ freedom and community. Roughly, it means that the users have the freedom to run, copy, distribute, study, change and improve the software. Thus, “free software” is a matter of liberty, not price. To understand the concept, you should think of “free” as in “free speech,” not as in “free beer.” We sometimes call it “libre software,” borrowing the French or Spanish word for “free” as in freedom, to show we do not mean the software is gratis.</p>
-</blockquote>
-<p><a href="https://www.gnu.org/philosophy/free-sw.en.html" class="uri">https://www.gnu.org/philosophy/free-sw.en.html</a></p>
-</section>
-<section id="freelibre-and-open-source-software" class="level3">
-<h3 class="anchored" data-anchor-id="freelibre-and-open-source-software">Free/Libre and Open Source Software</h3>
-<blockquote class="blockquote">
-<p>This is software for which the licensee can get the source code, and is allowed to modify this code and to redistribute the software and the modifications. Many terms are used: free, referring to the freedom to use (not to “free of charge”), libre, which is the French translation of Free/freedom, and which is preferred by some writers to avoid the ambiguous reference to free of charge, and open source, which focuses more on the access to the sources than on the freedom to redistribute. In practice, the differences are not great, and more and more scholars are choosing the term FLOSS to name this whole movement.</p>
-</blockquote>
-<p><span class="citation" data-cites="jullienHistoricalAnalysisEmergence2009">Jullien (<a href="#ref-jullienHistoricalAnalysisEmergence2009" role="doc-biblioref">2009</a>)</span></p>
-<p>“Neutral stance”: See <a href="https://www.gnu.org/philosophy/floss-and-foss.en.html" class="uri">https://www.gnu.org/philosophy/floss-and-foss.en.html</a></p>
-</section>
-</section>
-<section id="references" class="level2">
+<p>Open data is part of a broader set of movements that open up publications, research processes and software. Each movement has its own page; use the buttons at the top of each page to move from one to the other.</p>
+<div class="showcase-grid">
+<div class="showcase-card">
+<div class="card-body">
+<p><a href="../sections/movements/open-access.html">Open Access</a></p>
+<p>The Berlin Declaration and the colours of OA: Gold, Green, Hybrid, Diamond, Bronze, Blue, Black.</p>
+</div>
+</div>
+<div class="showcase-card">
+<div class="card-body">
+<p><a href="../sections/movements/open-science.html">Open Science / Open Scholarship</a></p>
+<p>Opening the whole research lifecycle, and beyond the sciences.</p>
+</div>
+</div>
+<div class="showcase-card">
+<div class="card-body">
+<p><a href="../sections/movements/open-source.html">Open Source / Free Software / F(L)OSS</a></p>
+<p>The philosophy, criteria and licences of free and open source software.</p>
+</div>
+</div>
+</div>
 
 
 
-
-</section>
-
-<a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a><div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" role="doc-bibliography" id="quarto-bibliography"><h2 class="anchored quarto-appendix-heading">References</h2><div id="refs" class="references csl-bib-body hanging-indent" data-entry-spacing="0" data-line-spacing="2" role="list">
-<div id="ref-fosterOpenScience2019" class="csl-entry" role="listitem">
-FOSTER. (2019). Open <span>Science</span>. In <em>Foster <span>Taxonomy</span></em>. FACILITATE OPEN SCIENCE TRAINING FOR EUROPEAN RESEARCH. <a href="https://www.fosteropenscience.eu/taxonomy/term/100">https://www.fosteropenscience.eu/taxonomy/term/100</a>
-</div>
-<div id="ref-jullienHistoricalAnalysisEmergence2009" class="csl-entry" role="listitem">
-Jullien, N. (2009). A <span>Historical Analysis</span> of the <span>Emergence</span> of <span>Free Cooperative Software Production</span>: In M. Pagani (Ed.), <em>Encyclopedia of <span>Multimedia Technology</span> and <span>Networking</span>, <span>Second Edition</span></em> (pp. 605–612). IGI Global. <a href="https://doi.org/10.4018/978-1-60566-014-1.ch081">https://doi.org/10.4018/978-1-60566-014-1.ch081</a>
-</div>
-<div id="ref-maxplancksocietyBerlinDeclarationOpen2003" class="csl-entry" role="listitem">
-Max Planck Society, &amp; European Cultural Heritage Online. (2003). <em>Berlin <span>Declaration</span> on <span>Open Access</span> to <span>Knowledge</span> in the <span>Sciences</span> and <span>Humanities</span></em>. Max Planck Society. <a href="https://openaccess.mpg.de/Berlin-Declaration">https://openaccess.mpg.de/Berlin-Declaration</a>
-</div>
-<div id="ref-morrisonRedrawnSlidePresentation2021" class="csl-entry" role="listitem">
-Morrison, R. (2021). <em>Redrawn slide from presentation of <span>Ana Persic</span>, <span>Division</span> of <span>Science Policy</span> and <span>Capacity-Building</span> (<span>SC</span>/<span>PCB</span>), <span>UNESCO</span> (<span>France</span>) presentation to <span>Open Science Conference</span> 2021, <span>ZBW</span> — <span>Leibniz Information Centre</span> for <span>Economics</span>, <span>Germany</span>.</em> [Graphic]. <a href="https://commons.wikimedia.org/wiki/File:Osc2021-unesco-open-science-no-gray.png">https://commons.wikimedia.org/wiki/File:Osc2021-unesco-open-science-no-gray.png</a>
-</div>
-<div id="ref-persicBuildingGlobalConsensus2021" class="csl-entry" role="listitem">
-Persic, A. (Director). (2021, February). <em>Building a <span>Global Consensus</span> on <span>Open Science</span> – the future <span>UNESCO Recommendation</span> on <span>Open Science</span></em> [Video recording]. <a href="https://doi.org/10.5446/53434">https://doi.org/10.5446/53434</a>
-</div>
-<div id="ref-tennantTaleTwoOpens2020" class="csl-entry" role="listitem">
-Tennant, J., Agarwal, R., Baždarić, K., Brassard, D., Crick, T., Dunleavy, D. J., Evans, T. R., Gardner, N., Gonzalez-Marquez, M., Graziotin, D., Greshake Tzovaras, B., Gunnarsson, D., Havemann, J., Hosseini, M., Katz, D. S., Knöchelmann, M., Madan, C. R., Manghi, P., Marocchino, A., … Yarkoni, T. (2020). <em>A tale of two ’opens’: Intersections between <span>Free</span> and <span>Open Source Software</span> and <span>Open Scholarship</span></em> [Preprint]. SocArXiv. <a href="https://doi.org/10.31235/osf.io/2kxq8">https://doi.org/10.31235/osf.io/2kxq8</a>
-</div>
-</div></section><section class="quarto-appendix-contents" id="quarto-reuse"><h2 class="anchored quarto-appendix-heading">Reuse</h2><div class="quarto-appendix-contents"><div><a rel="license" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></div></div></section></div></main> <!-- /main -->
+<a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a><div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" id="quarto-reuse"><h2 class="anchored quarto-appendix-heading">Reuse</h2><div class="quarto-appendix-contents"><div><a rel="license" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></div></div></section></div></main> <!-- /main -->
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var nav = document.querySelector(".principle-nav");
+  if (!nav) return;
+  var here = location.pathname.replace(/index\.html$/, "");
+  nav.querySelectorAll("a").forEach(function (a) {
+    var u = new URL(a.getAttribute("href"), location.href);
+    if (u.pathname.replace(/index\.html$/, "") === here) { a.classList.add("active"); a.setAttribute("aria-current", "page"); }
+  });
+  var header = document.getElementById("quarto-header");
+  function place() { nav.style.top = (header ? Math.max(0, header.getBoundingClientRect().bottom) : 0) + "px"; }
+  window.addEventListener("scroll", place, { passive: true });
+  window.addEventListener("resize", place);
+  place();
+});
+</script>
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     // Ensure there is a toggle, if there isn't float one in the top right
@@ -1128,15 +1077,15 @@ Tennant, J., Agarwal, R., Baždarić, K., Brassard, D., Crick, T., Dunleavy, D. 
     }
   });
   </script>
-<nav class="page-navigation column-body">
+<nav class="page-navigation column-page-right">
   <div class="nav-page nav-page-previous">
-      <a href="../sections/characteristics.html" class="pagination-link" aria-label="Characteristics of Open Data">
-        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">Characteristics of Open Data</span>
+      <a href="../sections/characteristics/technical-means.html" class="pagination-link" aria-label="Technical Means">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">Technical Means</span>
       </a>          
   </div>
   <div class="nav-page nav-page-next">
-      <a href="../sections/principles.html" class="pagination-link" aria-label="Associated Principles">
-        <span class="nav-page-text">Associated Principles</span> <i class="bi bi-arrow-right-short"></i>
+      <a href="../sections/movements/open-access.html" class="pagination-link" aria-label="Open Access">
+        <span class="nav-page-text">Open Access</span> <i class="bi bi-arrow-right-short"></i>
       </a>
   </div>
 </nav>
@@ -1148,7 +1097,7 @@ Tennant, J., Agarwal, R., Baždarić, K., Brassard, D., Crick, T., Dunleavy, D. 
 </div>   
     <div class="nav-footer-center">
       &nbsp;
-    <div class="toc-actions d-sm-block d-md-none"><ul><li><a href="https://github.com/julsraemy/intro-open-data/edit/main/sections/movements.qmd" class="toc-action"><i class="bi bi-github"></i>Edit this page</a></li><li><a href="https://github.com/julsraemy/intro-open-data/issues/new/choose" class="toc-action"><i class="bi empty"></i>Report an issue</a></li></ul></div></div>
+    <div class="toc-actions"><ul><li><a href="https://github.com/julsraemy/intro-open-data/edit/main/sections/movements.qmd" class="toc-action"><i class="bi bi-github"></i>Edit this page</a></li><li><a href="https://github.com/julsraemy/intro-open-data/issues/new/choose" class="toc-action"><i class="bi empty"></i>Report an issue</a></li></ul></div></div>
     <div class="nav-footer-right">
 <p>Content is published under a Creative Commons Attribution 4.0 International licence</p>
 </div>

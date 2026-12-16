@@ -1,0 +1,80 @@
+---
+title: "Typology, Purposes and Requirements"
+authors: 
+  - name: Julien A. Raemy
+    orcid: 0000-0002-4711-5759
+    email: julien.raemy@hesge.ch
+    affiliations:
+      - docuteam SA
+      - University of Bern
+date: "2025-01-19"
+date-modified: last-modified
+license: "CC BY"
+format:
+  html:
+    toc-depth: 3
+---
+
+::: {.principle-nav}
+[Overview](../characteristics.qmd)
+[Definitions](definitions.qmd)
+[History](history.qmd)
+[Typology](typology.qmd)
+[ORD & OGD](ord-ogd.qmd)
+[Licences](licences.qmd)
+[Technical Means](technical-means.qmd)
+:::
+
+## Typology
+
+### Main Sources
+
+- **Research**: Open Research Data (ORD) / Open Scientific Data
+- **Government**: Open Government Data (OGD)
+- **Non-profit Organisations**
+- **Private Organisations**
+
+### Disciplines
+
+- Cultural Heritage
+- Healthcare
+- Education
+- Transportation
+- Meteorology
+- Geospatial Information
+- Economic and Finance
+- Legal and Criminal Justice
+- Etc.
+
+## Purposes of Open Data
+
+- Transparency and democratic control
+- Participation
+- Self-empowerment
+- Improved or new private products and services
+- Innovation
+- Improved efficiency and effectiveness of government services
+- Impact measurement of policies
+- New knowledge from combined data sources and patterns in large data volumes
+
+<https://opendatahandbook.org/guide/en/why-open-data/>
+
+### Open Government Data Principles
+
+1. **Complete**: All public data is made available. Public data is data that is not subject to valid privacy, security or privilege limitations.
+2. **Primary**: Data is as collected at the source, with the highest possible level of granularity, not in aggregate or modified forms.
+3. **Timely**: Data is made available as quickly as necessary to preserve the value of the data.
+4. **Accessible**: Data is available to the widest range of users for the widest range of purposes.
+5. **Machine processable**: Data is reasonably structured to allow automated processing.
+6. **Non-discriminatory**: Data is available to anyone, with no requirement of registration.
+7. **Non-proprietary**: Data is available in a format over which no entity has exclusive control.
+8. **License-free**: Data is not subject to any copyright, patent, trademark or trade secret regulation. Reasonable privacy, security and privilege restrictions may be allowed.
+
+<https://public.resource.org/8_principles.html>
+
+## Requirements
+
+1. **Legally open**: available under an open (data) licence that permits anyone freely to access, reuse and redistribute
+2. **Technically open**: data is available for no more than the cost of reproduction and in machine-readable and bulk form.
+
+<https://opendatahandbook.org/glossary/en/terms/open-data/>

@@ -19,5 +19,13 @@ nocite: |
 
 This is a comprehensive list of references used in the course materials and additional recommended reading.
 
+::: {.callout-tip}
+## Download the references
+Import the whole list into your reference manager (Zotero, JabRef, EndNote, Citavi, Mendeley…):
+
+[⬇ BibTeX (.bib)](references/intro-open-data.bib){.btn .btn-outline-primary .me-2 download="intro-open-data.bib"}
+[⬇ RIS (.ris)](references/intro-open-data.ris){.btn .btn-outline-primary download="intro-open-data.ris"}
+:::
+
 ::: {#refs}
 :::

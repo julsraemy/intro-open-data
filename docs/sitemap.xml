@@ -1,36 +1,68 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://julsraemy.ch/intro-open-data/recap/index.html</loc>
-    <lastmod>2026-11-09T14:35:48.468Z</lastmod>
+    <loc>https://julsraemy.ch/intro-open-data/references.html</loc>
+    <lastmod>2026-12-16T14:45:10.335Z</lastmod>
   </url>
   <url>
-    <loc>https://julsraemy.ch/intro-open-data/syllabus.html</loc>
-    <lastmod>2026-11-09T15:00:38.702Z</lastmod>
+    <loc>https://julsraemy.ch/intro-open-data/why-open-data-matters.html</loc>
+    <lastmod>2026-02-04T15:51:34.700Z</lastmod>
   </url>
   <url>
-    <loc>https://julsraemy.ch/intro-open-data/sections/techniques.html</loc>
-    <lastmod>2026-11-09T16:23:50.784Z</lastmod>
+    <loc>https://julsraemy.ch/intro-open-data/sections/movements/open-source.html</loc>
+    <lastmod>2026-12-16T14:43:53.993Z</lastmod>
   </url>
   <url>
-    <loc>https://julsraemy.ch/intro-open-data/sections/characteristics.html</loc>
+    <loc>https://julsraemy.ch/intro-open-data/sections/movements/open-access.html</loc>
+    <lastmod>2026-12-16T14:43:53.993Z</lastmod>
+  </url>
+  <url>
+    <loc>https://julsraemy.ch/intro-open-data/sections/characteristics/licences.html</loc>
+    <lastmod>2026-12-16T15:12:25.785Z</lastmod>
+  </url>
+  <url>
+    <loc>https://julsraemy.ch/intro-open-data/sections/characteristics/typology.html</loc>
+    <lastmod>2026-12-16T14:43:39.624Z</lastmod>
+  </url>
+  <url>
+    <loc>https://julsraemy.ch/intro-open-data/sections/characteristics/definitions.html</loc>
+    <lastmod>2026-12-16T14:43:39.624Z</lastmod>
+  </url>
+  <url>
+    <loc>https://julsraemy.ch/intro-open-data/sections/principles/linked-art.html</loc>
+    <lastmod>2026-12-16T14:26:48.197Z</lastmod>
+  </url>
+  <url>
+    <loc>https://julsraemy.ch/intro-open-data/sections/principles/loud.html</loc>
+    <lastmod>2026-12-16T14:26:48.198Z</lastmod>
+  </url>
+  <url>
+    <loc>https://julsraemy.ch/intro-open-data/sections/principles/collections-as-data.html</loc>
+    <lastmod>2026-12-16T14:26:33.740Z</lastmod>
+  </url>
+  <url>
+    <loc>https://julsraemy.ch/intro-open-data/sections/principles/fair.html</loc>
+    <lastmod>2026-12-16T14:26:33.740Z</lastmod>
+  </url>
+  <url>
+    <loc>https://julsraemy.ch/intro-open-data/sections/platforms.html</loc>
     <lastmod>2026-11-09T16:25:18.694Z</lastmod>
   </url>
   <url>
-    <loc>https://julsraemy.ch/intro-open-data/sections/showcases.html</loc>
-    <lastmod>2026-11-09T14:54:14.156Z</lastmod>
+    <loc>https://julsraemy.ch/intro-open-data/sections/characteristics-slides.html</loc>
+    <lastmod>2026-02-17T16:29:49.656Z</lastmod>
   </url>
   <url>
-    <loc>https://julsraemy.ch/intro-open-data/sections/assessment.html</loc>
-    <lastmod>2026-03-04T12:33:23.457Z</lastmod>
+    <loc>https://julsraemy.ch/intro-open-data/sections/movements.html</loc>
+    <lastmod>2026-12-16T14:43:53.994Z</lastmod>
   </url>
   <url>
     <loc>https://julsraemy.ch/intro-open-data/index.html</loc>
     <lastmod>2026-11-09T15:07:29.773Z</lastmod>
   </url>
   <url>
-    <loc>https://julsraemy.ch/intro-open-data/exercises/ex-05.html</loc>
-    <lastmod>2026-11-09T16:40:42.014Z</lastmod>
+    <loc>https://julsraemy.ch/intro-open-data/exercises/ex-07.html</loc>
+    <lastmod>2026-11-09T15:46:01.837Z</lastmod>
   </url>
   <url>
     <loc>https://julsraemy.ch/intro-open-data/exercises/ex-04.html</loc>
@@ -77,35 +109,67 @@
     <lastmod>2026-02-17T16:55:22.093Z</lastmod>
   </url>
   <url>
+    <loc>https://julsraemy.ch/intro-open-data/exercises/ex-05.html</loc>
+    <lastmod>2026-11-09T16:40:42.014Z</lastmod>
+  </url>
+  <url>
     <loc>https://julsraemy.ch/intro-open-data/exercises/ex-08.html</loc>
-    <lastmod>2026-03-11T09:16:29.069Z</lastmod>
+    <lastmod>2026-12-16T16:04:51.769Z</lastmod>
   </url>
   <url>
-    <loc>https://julsraemy.ch/intro-open-data/exercises/ex-07.html</loc>
-    <lastmod>2026-11-09T15:46:01.837Z</lastmod>
+    <loc>https://julsraemy.ch/intro-open-data/sections/assessment.html</loc>
+    <lastmod>2026-03-04T12:33:23.457Z</lastmod>
   </url>
   <url>
-    <loc>https://julsraemy.ch/intro-open-data/references.html</loc>
-    <lastmod>2026-02-04T15:51:34.699Z</lastmod>
+    <loc>https://julsraemy.ch/intro-open-data/sections/showcases.html</loc>
+    <lastmod>2026-11-09T14:54:14.156Z</lastmod>
   </url>
   <url>
-    <loc>https://julsraemy.ch/intro-open-data/sections/movements.html</loc>
-    <lastmod>2026-02-08T16:28:00.164Z</lastmod>
+    <loc>https://julsraemy.ch/intro-open-data/sections/characteristics.html</loc>
+    <lastmod>2026-12-16T14:44:01.856Z</lastmod>
   </url>
   <url>
-    <loc>https://julsraemy.ch/intro-open-data/sections/characteristics-slides.html</loc>
-    <lastmod>2026-02-17T16:29:49.656Z</lastmod>
+    <loc>https://julsraemy.ch/intro-open-data/sections/techniques.html</loc>
+    <lastmod>2026-11-09T16:23:50.784Z</lastmod>
   </url>
   <url>
-    <loc>https://julsraemy.ch/intro-open-data/sections/platforms.html</loc>
-    <lastmod>2026-11-09T16:25:18.694Z</lastmod>
+    <loc>https://julsraemy.ch/intro-open-data/sections/principles/care.html</loc>
+    <lastmod>2026-12-16T14:26:33.740Z</lastmod>
+  </url>
+  <url>
+    <loc>https://julsraemy.ch/intro-open-data/sections/principles/linked-data.html</loc>
+    <lastmod>2026-12-16T14:26:33.740Z</lastmod>
+  </url>
+  <url>
+    <loc>https://julsraemy.ch/intro-open-data/sections/principles/iiif.html</loc>
+    <lastmod>2026-12-16T16:04:51.769Z</lastmod>
   </url>
   <url>
     <loc>https://julsraemy.ch/intro-open-data/sections/principles.html</loc>
-    <lastmod>2026-11-09T16:43:41.996Z</lastmod>
+    <lastmod>2026-12-16T14:27:39.912Z</lastmod>
   </url>
   <url>
-    <loc>https://julsraemy.ch/intro-open-data/why-open-data-matters.html</loc>
-    <lastmod>2026-02-04T15:51:34.700Z</lastmod>
+    <loc>https://julsraemy.ch/intro-open-data/sections/characteristics/history.html</loc>
+    <lastmod>2026-12-16T14:43:39.624Z</lastmod>
+  </url>
+  <url>
+    <loc>https://julsraemy.ch/intro-open-data/sections/characteristics/ord-ogd.html</loc>
+    <lastmod>2026-12-16T14:43:39.624Z</lastmod>
+  </url>
+  <url>
+    <loc>https://julsraemy.ch/intro-open-data/sections/characteristics/technical-means.html</loc>
+    <lastmod>2026-12-16T14:43:39.624Z</lastmod>
+  </url>
+  <url>
+    <loc>https://julsraemy.ch/intro-open-data/sections/movements/open-science.html</loc>
+    <lastmod>2026-12-16T14:43:53.993Z</lastmod>
+  </url>
+  <url>
+    <loc>https://julsraemy.ch/intro-open-data/syllabus.html</loc>
+    <lastmod>2026-11-09T15:00:38.702Z</lastmod>
+  </url>
+  <url>
+    <loc>https://julsraemy.ch/intro-open-data/recap/index.html</loc>
+    <lastmod>2026-12-16T16:02:11.613Z</lastmod>
   </url>
 </urlset>

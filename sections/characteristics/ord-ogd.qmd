@@ -1,0 +1,124 @@
+---
+title: "Open Research Data and Open Government Data"
+authors: 
+  - name: Julien A. Raemy
+    orcid: 0000-0002-4711-5759
+    email: julien.raemy@hesge.ch
+    affiliations:
+      - docuteam SA
+      - University of Bern
+date: "2025-01-19"
+date-modified: last-modified
+license: "CC BY"
+format:
+  html:
+    toc-depth: 3
+---
+
+::: {.principle-nav}
+[Overview](../characteristics.qmd)
+[Definitions](definitions.qmd)
+[History](history.qmd)
+[Typology](typology.qmd)
+[ORD & OGD](ord-ogd.qmd)
+[Licences](licences.qmd)
+[Technical Means](technical-means.qmd)
+:::
+
+## Definition
+
+> Research data are the evidence that underpins the answer to the research question, and can be used to validate findings regardless of its form (e.g. print, digital, or physical). These might be quantitative information or qualitative statements collected by researchers in the course of their work by experimentation, observation, modeling, interview, or other methods, or information derived from existing evidence @concordatworkinggroupConcordatOpenResearch2016.
+
+## For Funding Agencies (and Institutions)
+
+3. For the purposes of research assessment, consider the value and impact of all research outputs (**including datasets** and software) in addition to research publications, and consider a broad range of impact measures including qualitative indicators of research impact, such as influence on policy and practice.
+
+## For Organizations that Supply Metrics
+
+11. Be open and transparent by providing data and methods used to calculate all metrics.  
+12. Provide the data under a licence that allows unrestricted reuse, and provide computational access to data, where possible.
+
+[San Francisco Declaration on Research Assessment (DORA)](https://sfdora.org/read/)
+
+## ORD in Switzerland
+
+### SNSF Policy
+
+The Swiss National Science Foundation (SNSF) expects all its funded researchers:
+
+- to store the research data they have worked on and produced during the course of their research work,
+- to share these data with other researchers, unless they are bound by legal, ethical, copyright, confidentiality or other clauses, and
+- to deposit their data and metadata onto existing public repositories in formats that anyone can find, access and reuse without restriction.
+
+<https://www.snf.ch/en/dMILj9t4LNk8NwyR/topic/open-research-data>
+
+### Vision
+
+> By facilitating access to and reuse of research data, ORD promotes better, more effective, and more impactful research for the benefit of society as a whole. Through the principles of open access and reusability of research data, ORD practices support transparent and reproducible research findings. Moreover, ORD fosters collaboration by promoting exchange among researchers across disciplines, legal systems and national borders, thus enabling creativity and innovation to thrive [@opensciencedelegationSwissNationalOpen2021].
+
+### Action Areas
+
+The SNSF has identified four criteria in the action plan [@opensciencedelegationSwissNationalStrategy2021]:
+
+1. Support researchers and research communities in imagining and adopting ORD practices
+2. Development, promotion, and maintenance of financially sustainable basic infrastructures and services for all researchers 
+3. Equipping researchers for ORD skills development and exchange of best practices
+4. Building up systemic und supportive conditions for institutions and research communities 
+
+&rarr; for more information, see @wielStakeholderEngagementSustainable2024
+
+## Research Data Management (RDM)
+
+### Definition
+
+RDM refers to the organisation, storage and preservation of data created during a research project.
+
+### Purpose
+
+RDM ensures that research data are well-organised, maintained and accessible for current and future research, thereby improving their reliability, validity and reproducibility.
+
+## Data Management Plan (DMP)
+
+### Definition
+
+A DMP is a formal document that outlines how data will be handled during and after a research project, covering aspects from collection to sharing and preservation.
+
+### Purpose
+
+It serves as a guide for managing data efficiently and meets funding agency requirements for data stewardship. It is now mandatory for most funding agencies to require a DMP as part of the grant application process to secure funding. University libraries often have services and resources to assist researchers in creating these documents, providing expert guidance on best practices in data management.
+
+## RDM and DMP
+
+### Interconnected Roles
+
+RDM encompasses the day-to-day management of research data, while a DMP provides a structured plan for how to manage, share, and preserve data throughout the research project.
+
+### Planning and Execution
+
+A DMP is essentially a blueprint for RDM. It outlines the policies and standards to be applied to the data, ensuring that data management practices are thought through from the outset of the project.
+
+## Open Governement Data (OGD)
+
+### Definition
+
+> The work of government involves collecting huge amounts of data, much of which is not confidential (economic data, demographic data, spending data, crime data, transport data, etc). The value of much of this data can be greatly enhanced by releasing it as open data, freeing it for re-use by business, research, civil society, data journalists, etc @openknowledgeOpenDataHandbook2016.
+
+ <https://opendatahandbook.org/glossary/en/terms/government-data/>
+
+## OGD in Switzerland
+
+![](https://julsraemy.ch/prezi/assets/ogd-masterplan.png)
+
+<https://statistik.admin.ch/en/asset/28425595>
+
+### LMETA. Art. 10, al. 4
+
+> Les données sont mises en ligne gratuitement, en temps utile, sous une forme lisible par machine et dans un format ouvert. Elles peuvent être librement réutilisées, sous réserve d’obligations légales spéciales de mentionner la source des données [@confederationsuisseLoiFederaleUtilisation2023].
+
+### Related efforts
+
+- National data management (NaDB): <https://www.bfs.admin.ch/bfs/en/home/nadb/nadb.html>
+- i14y Interoperability platform: <https://www.i14y.admin.ch/>
+- Digital Switzerland Strategy: <https://digital.swiss/>
+
+## References

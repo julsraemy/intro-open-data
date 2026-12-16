@@ -1,0 +1,70 @@
+---
+title: "Open Source / Free Software / F(L)OSS"
+authors: 
+  - name: Julien A. Raemy
+    orcid: 0000-0002-4711-5759
+    email: julien.raemy@hesge.ch
+    affiliations:
+      - docuteam SA
+      - University of Bern
+date: "2025-01-19"
+date-modified: last-modified
+license: "CC BY"
+format:
+  html:
+    toc-depth: 3
+---
+
+::: {.principle-nav}
+[Overview](../movements.qmd)
+[Open Access](open-access.qmd)
+[Open Science](open-science.qmd)
+[Open Source](open-source.qmd)
+:::
+
+## Definition and Philosophy 
+
+Open Source refers to software with source code that can be inspected, modified, and enhanced by anyone. It emphasises collaboration and community-oriented development.
+
+## Key Characteristics
+
+It includes free redistribution, access to source code, and allowance for derived works.
+
+## Criteria
+
+1. Free redistribution
+2. Source code must be included
+3. Derived works must be allowed
+4. Integrity of the author's source code
+5. No discrimation against persons or groups
+6. No discrimation against fields of endeavour
+7. Distribution of licence
+8. Licence must not be specific to a product
+9. Licence must not restrict other software
+10. Licence must be technology-neutral
+
+<https://opensource.org/osd/>
+
+## Free Software
+
+Free Software is centred around the idea of user freedom – the freedom to run, study, change, and distribute the software. "Free" refers to freedom, not price.
+
+It has **four essential freedoms**:
+1. The freedom to run the program as you wish, for any purpose (freedom 0).
+2. The freedom to study how the program works, and change it so it does your computing as you wish (freedom 1). Access to the source code is a precondition for this.
+3. The freedom to redistribute copies so you can help others (freedom 2).
+4. The freedom to distribute copies of your modified versions to others (freedom 3). By doing this you can give the whole community a chance to benefit from your changes. Access to the source code is a precondition for this.
+
+> “Free software” means software that respects users' freedom and community. Roughly, it means that the users have the freedom to run, copy, distribute, study, change and improve the software. Thus, “free software” is a matter of liberty, not price. To understand the concept, you should think of “free” as in “free speech,” not as in “free beer.” We sometimes call it “libre software,” borrowing the French or Spanish word for “free” as in freedom, to show we do not mean the software is gratis.
+
+<https://www.gnu.org/philosophy/free-sw.en.html>
+
+## Free/Libre and Open Source Software
+
+> This is software for which the licensee can get the source code, and is allowed to modify this code and to redistribute the software and the modifications. Many terms are used: free, referring to the freedom to use (not to “free of charge”), libre, which is the French translation of Free/freedom, and which is preferred by some writers to avoid the ambiguous reference to free of charge, and open source, which focuses more on the access to the sources than on the freedom to redistribute. In practice, the differences are not great, and more and more scholars are choosing the term FLOSS to name this whole movement.
+
+@jullienHistoricalAnalysisEmergence2009
+
+"Neutral stance": See <https://www.gnu.org/philosophy/floss-and-foss.en.html>
+
+## References

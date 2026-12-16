@@ -1,0 +1,47 @@
+---
+title: "Open Science / Open Scholarship"
+authors: 
+  - name: Julien A. Raemy
+    orcid: 0000-0002-4711-5759
+    email: julien.raemy@hesge.ch
+    affiliations:
+      - docuteam SA
+      - University of Bern
+date: "2025-01-19"
+date-modified: last-modified
+license: "CC BY"
+format:
+  html:
+    toc-depth: 3
+---
+
+::: {.principle-nav}
+[Overview](../movements.qmd)
+[Open Access](open-access.qmd)
+[Open Science](open-science.qmd)
+[Open Source](open-source.qmd)
+:::
+
+## Definition
+
+> Open Science is the practice of science in such a way that others can collaborate and contribute, where research data, lab notes and other research processes are freely available, under terms that enable reuse, redistribution and reproduction of the research and its underlying data and methods.
+
+@fosterOpenScience2019
+
+![](https://upload.wikimedia.org/wikipedia/commons/2/28/Osc2021-unesco-open-science-no-gray.png)
+
+[@morrisonRedrawnSlidePresentation2021; @persicBuildingGlobalConsensus2021]
+
+## Open Scholarship: Expanding the Reach of Open Science
+
+- Broader Approach
+  - Extends beyond traditional scientific disciplines to include arts and humanities.
+  - Engages not just the research community but also the wider public, including non-experts, educators, and policymakers.
+- Supporting Collaboration and Innovation
+  - Facilitates interdisciplinary collaboration across arts, humanities, and other fields.
+  - Encourages the use of open educational resources for collaborative teaching and learning.
+  - Advances open data practices for the sharing and reuse of cultural heritage resources.
+
+@tennantTaleTwoOpens2020
+
+## References

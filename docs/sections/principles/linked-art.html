@@ -1,0 +1,1543 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.8.27">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="dcterms.date" content="2025-01-30">
+
+<title>Linked Art – Introduction to Open Data</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for syntax highlighting */
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+  }
+pre.numberSource { margin-left: 3em;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+  margin-bottom: 0em;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
+
+
+<script src="../../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../../">
+<link href="../../sections/platforms.html" rel="next">
+<link href="../../sections/principles/iiif.html" rel="prev">
+<link href="../../favicon.svg" rel="icon" type="image/svg+xml">
+<script src="../../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../../site_libs/quarto-html/axe/axe-check.js" type="module"></script>
+<script src="../../site_libs/quarto-html/popper.min.js"></script>
+<script src="../../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-8b4baf804e461d9b72633f0de59a0cac.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-dark-f1aadacce99040138bbb613f9330654f.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-8b4baf804e461d9b72633f0de59a0cac.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../../site_libs/bootstrap/bootstrap-649c0c940986c8001414d3f364262e8d.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-dark-11a7fc97927bac00d1f6ff316f7c74a1.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../../site_libs/bootstrap/bootstrap-649c0c940986c8001414d3f364262e8d.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+
+<link rel="stylesheet" href="../../styles/custom.scss">
+<link rel="stylesheet" href="../../styles/showcase.css">
+<link rel="stylesheet" href="../../styles/site.css">
+<meta property="og:title" content="Linked Art – Introduction to Open Data">
+<meta property="og:description" content="">
+<meta property="og:image" content="https://julsraemy.ch/intro-open-data/sections/principles/data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAA2ZpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdpbj0i77u/IiBpZD0iVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkIj8+IDx4OnhtcG1ldGEgeG1sbnM6eD0iYWRvYmU6bnM6bWV0YS8iIHg6eG1wdGs9IkFkb2JlIFhNUCBDb3JlIDUuMC1jMDYwIDYxLjEzNDc3NywgMjAxMC8wMi8xMi0xNzozMjowMCAgICAgICAgIj4gPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4gPHJkZjpEZXNjcmlwdGlvbiByZGY6YWJvdXQ9IiIgeG1sbnM6eG1wTU09Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9tbS8iIHhtbG5zOnN0UmVmPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvc1R5cGUvUmVzb3VyY2VSZWYjIiB4bWxuczp4bXA9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC8iIHhtcE1NOk9yaWdpbmFsRG9jdW1lbnRJRD0ieG1wLmRpZDo1N0NEMjA4MDI1MjA2ODExOTk0QzkzNTEzRjZEQTg1NyIgeG1wTU06RG9jdW1lbnRJRD0ieG1wLmRpZDozM0NDOEJGNEZGNTcxMUUxODdBOEVCODg2RjdCQ0QwOSIgeG1wTU06SW5zdGFuY2VJRD0ieG1wLmlpZDozM0NDOEJGM0ZGNTcxMUUxODdBOEVCODg2RjdCQ0QwOSIgeG1wOkNyZWF0b3JUb29sPSJBZG9iZSBQaG90b3Nob3AgQ1M1IE1hY2ludG9zaCI+IDx4bXBNTTpEZXJpdmVkRnJvbSBzdFJlZjppbnN0YW5jZUlEPSJ4bXAuaWlkOkZDN0YxMTc0MDcyMDY4MTE5NUZFRDc5MUM2MUUwNEREIiBzdFJlZjpkb2N1bWVudElEPSJ4bXAuZGlkOjU3Q0QyMDgwMjUyMDY4MTE5OTRDOTM1MTNGNkRBODU3Ii8+IDwvcmRmOkRlc2NyaXB0aW9uPiA8L3JkZjpSREY+IDwveDp4bXBtZXRhPiA8P3hwYWNrZXQgZW5kPSJyIj8+84NovQAAAR1JREFUeNpiZEADy85ZJgCpeCB2QJM6AMQLo4yOL0AWZETSqACk1gOxAQN+cAGIA4EGPQBxmJA0nwdpjjQ8xqArmczw5tMHXAaALDgP1QMxAGqzAAPxQACqh4ER6uf5MBlkm0X4EGayMfMw/Pr7Bd2gRBZogMFBrv01hisv5jLsv9nLAPIOMnjy8RDDyYctyAbFM2EJbRQw+aAWw/LzVgx7b+cwCHKqMhjJFCBLOzAR6+lXX84xnHjYyqAo5IUizkRCwIENQQckGSDGY4TVgAPEaraQr2a4/24bSuoExcJCfAEJihXkWDj3ZAKy9EJGaEo8T0QSxkjSwORsCAuDQCD+QILmD1A9kECEZgxDaEZhICIzGcIyEyOl2RkgwAAhkmC+eAm0TAAAAABJRU5ErkJggg==">
+<meta property="og:site_name" content="Introduction to Open Data">
+<meta name="twitter:title" content="Linked Art – Introduction to Open Data">
+<meta name="twitter:description" content="">
+<meta name="twitter:image" content="https://julsraemy.ch/intro-open-data/sections/principles/data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAA2ZpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdpbj0i77u/IiBpZD0iVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkIj8+IDx4OnhtcG1ldGEgeG1sbnM6eD0iYWRvYmU6bnM6bWV0YS8iIHg6eG1wdGs9IkFkb2JlIFhNUCBDb3JlIDUuMC1jMDYwIDYxLjEzNDc3NywgMjAxMC8wMi8xMi0xNzozMjowMCAgICAgICAgIj4gPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4gPHJkZjpEZXNjcmlwdGlvbiByZGY6YWJvdXQ9IiIgeG1sbnM6eG1wTU09Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9tbS8iIHhtbG5zOnN0UmVmPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvc1R5cGUvUmVzb3VyY2VSZWYjIiB4bWxuczp4bXA9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC8iIHhtcE1NOk9yaWdpbmFsRG9jdW1lbnRJRD0ieG1wLmRpZDo1N0NEMjA4MDI1MjA2ODExOTk0QzkzNTEzRjZEQTg1NyIgeG1wTU06RG9jdW1lbnRJRD0ieG1wLmRpZDozM0NDOEJGNEZGNTcxMUUxODdBOEVCODg2RjdCQ0QwOSIgeG1wTU06SW5zdGFuY2VJRD0ieG1wLmlpZDozM0NDOEJGM0ZGNTcxMUUxODdBOEVCODg2RjdCQ0QwOSIgeG1wOkNyZWF0b3JUb29sPSJBZG9iZSBQaG90b3Nob3AgQ1M1IE1hY2ludG9zaCI+IDx4bXBNTTpEZXJpdmVkRnJvbSBzdFJlZjppbnN0YW5jZUlEPSJ4bXAuaWlkOkZDN0YxMTc0MDcyMDY4MTE5NUZFRDc5MUM2MUUwNEREIiBzdFJlZjpkb2N1bWVudElEPSJ4bXAuZGlkOjU3Q0QyMDgwMjUyMDY4MTE5OTRDOTM1MTNGNkRBODU3Ii8+IDwvcmRmOkRlc2NyaXB0aW9uPiA8L3JkZjpSREY+IDwveDp4bXBtZXRhPiA8P3hwYWNrZXQgZW5kPSJyIj8+84NovQAAAR1JREFUeNpiZEADy85ZJgCpeCB2QJM6AMQLo4yOL0AWZETSqACk1gOxAQN+cAGIA4EGPQBxmJA0nwdpjjQ8xqArmczw5tMHXAaALDgP1QMxAGqzAAPxQACqh4ER6uf5MBlkm0X4EGayMfMw/Pr7Bd2gRBZogMFBrv01hisv5jLsv9nLAPIOMnjy8RDDyYctyAbFM2EJbRQw+aAWw/LzVgx7b+cwCHKqMhjJFCBLOzAR6+lXX84xnHjYyqAo5IUizkRCwIENQQckGSDGY4TVgAPEaraQr2a4/24bSuoExcJCfAEJihXkWDj3ZAKy9EJGaEo8T0QSxkjSwORsCAuDQCD+QILmD1A9kECEZgxDaEZhICIzGcIyEyOl2RkgwAAhkmC+eAm0TAAAAABJRU5ErkJggg==">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+
+<body class="nav-sidebar floating nav-fixed quarto-light"><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+      // Hack to workaround the fact that safari doesn't
+      // properly recolor the scrollbar when toggling (#1455)
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        window.scrollTo(0, 1);
+        setTimeout(() => {
+          window.scrollTo(0, 0);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = false;
+    const darkModeDefault = authorPrefersDark;
+      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a href="../../index.html" class="navbar-brand navbar-brand-logo">
+    <img src="../../logo-open.svg" alt="" class="navbar-logo light-content">
+    <img src="../../logo-open.svg" alt="" class="navbar-logo dark-content">
+    </a>
+    <a class="navbar-brand" href="../../index.html">
+    <span class="navbar-title">Introduction to Open Data</span>
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="Search"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../../index.html"> 
+<span class="menu-text">Home</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../syllabus.html"> 
+<span class="menu-text">Syllabus</span></a>
+  </li>  
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-exercises" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Exercises</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-exercises">    
+        <li>
+    <a class="dropdown-item" href="../../exercises/ex-01.html">
+ <span class="dropdown-text">Exercise 1: OA Deep Dive</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../../exercises/ex-02.html">
+ <span class="dropdown-text">Exercise 2: Movements and Principles</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../../exercises/ex-03.html">
+ <span class="dropdown-text">Exercise 3: Up to date with Linked Data</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../../exercises/ex-04.html">
+ <span class="dropdown-text">Exercise 4: Discovering ORD Platforms</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../../exercises/ex-05.html">
+ <span class="dropdown-text">Exercise 5: The Reuser’s Perspective (OGD)</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../../exercises/ex-06.html">
+ <span class="dropdown-text">Exercise 6: Reading Assignment</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../../exercises/ex-07.html">
+ <span class="dropdown-text">Exercise 7: Open Refine</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../../exercises/ex-08.html">
+ <span class="dropdown-text">Exercise 8: IIIF &amp; ML</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-course-sections" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Course Sections</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-course-sections">    
+        <li>
+    <a class="dropdown-item" href="../../sections/characteristics.html">
+ <span class="dropdown-text">Characteristics of Open Data</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../../sections/movements.html">
+ <span class="dropdown-text">Associated Movements</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../../sections/principles.html">
+ <span class="dropdown-text">Associated Principles</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../../sections/platforms.html">
+ <span class="dropdown-text">Open Data Platforms and Organisations</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../../sections/assessment.html">
+ <span class="dropdown-text">Assessment, Data Quality, and Best Practices</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../../sections/techniques.html">
+ <span class="dropdown-text">Techniques, Software, and Tools</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../../sections/showcases.html">
+ <span class="dropdown-text">Showcases</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="../../recap/index.html"> 
+<span class="menu-text">Recap</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../references.html"> 
+<span class="menu-text">References</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../about.html"> 
+<span class="menu-text">About</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+    <a href="https://github.com/julsraemy/intro-open-data" title="" class="quarto-navigation-tool px-1" aria-label=""><i class="bi bi-github"></i></a>
+  <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode"><i class="bi"></i></a>
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../../sections/principles.html">Associated Principles</a></li><li class="breadcrumb-item"><a href="../../sections/principles/linked-art.html">Linked Art</a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-full page-navbar">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a href="../../sections/characteristics.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Characteristics of Open Data</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../sections/characteristics/definitions.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Definitions</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../sections/characteristics/history.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">History and Impact</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../sections/characteristics/typology.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Typology, Purposes and Requirements</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../sections/characteristics/ord-ogd.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Open Research Data and Open Government Data</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../sections/characteristics/licences.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Licences</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../sections/characteristics/technical-means.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Technical Means</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a href="../../sections/movements.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Associated Movements</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../sections/movements/open-access.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Open Access</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../sections/movements/open-science.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Open Science / Open Scholarship</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../sections/movements/open-source.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Open Source / Free Software / F(L)OSS</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a href="../../sections/principles.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Associated Principles</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-3" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../sections/principles/fair.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">FAIR Data Principles</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../sections/principles/care.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">CARE Principles for Indigenous Data Governance</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../sections/principles/collections-as-data.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Collections as Data</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../sections/principles/linked-data.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Linked (Open) Data</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../sections/principles/loud.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Linked Open Usable Data (LOUD)</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../sections/principles/iiif.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">International Image Interoperability Framework (IIIF)</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../sections/principles/linked-art.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text">Linked Art</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../sections/platforms.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Open Data Platforms and Organisations</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../sections/assessment.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Assessment, Data Quality, and Best Practices</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../sections/techniques.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Techniques, Software, and Tools</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../sections/showcases.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Showcases</span></a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#community" id="toc-community" class="nav-link active" data-scroll-target="#community">Community</a></li>
+  <li><a href="#data-model" id="toc-data-model" class="nav-link" data-scroll-target="#data-model">Data Model</a></li>
+  <li><a href="#a-worked-example-isabelle-kaiser" id="toc-a-worked-example-isabelle-kaiser" class="nav-link" data-scroll-target="#a-worked-example-isabelle-kaiser">A Worked Example: Isabelle Kaiser</a></li>
+  <li><a href="#linking-description-and-presentation" id="toc-linking-description-and-presentation" class="nav-link" data-scroll-target="#linking-description-and-presentation">Linking Description and Presentation</a></li>
+  <li><a href="#linked-art-in-practice" id="toc-linked-art-in-practice" class="nav-link" data-scroll-target="#linked-art-in-practice">Linked Art in Practice</a></li>
+  <li><a href="#references" id="toc-references" class="nav-link" data-scroll-target="#references">References</a></li>
+  </ul>
+<div class="toc-actions"><ul><li><a href="https://github.com/julsraemy/intro-open-data/edit/main/sections/principles/linked-art.qmd" class="toc-action"><i class="bi bi-github"></i>Edit this page</a></li><li><a href="https://github.com/julsraemy/intro-open-data/issues/new/choose" class="toc-action"><i class="bi empty"></i>Report an issue</a></li></ul></div><div class="quarto-other-links"><h2>Other Links</h2><ul><li><a href="https://linked.art"><i class="bi bi-link-45deg"></i>Linked Art</a></li><li><a href="https://lux.collections.yale.edu/"><i class="bi bi-link-45deg"></i>LUX: Yale Collections Discovery</a></li></ul></div></nav>
+    </div>
+<!-- main -->
+<main class="content column-body" id="quarto-document-content">
+
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../../sections/principles.html">Associated Principles</a></li><li class="breadcrumb-item"><a href="../../sections/principles/linked-art.html">Linked Art</a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title">Linked Art</h1>
+</div>
+
+
+<div class="quarto-title-meta-author column-body">
+  <div class="quarto-title-meta-heading">Author</div>
+  <div class="quarto-title-meta-heading">Affiliations</div>
+  
+    <div class="quarto-title-meta-contents">
+    <p class="author">Julien A. Raemy <a href="mailto:julien.raemy@hesge.ch" class="quarto-title-author-email"><i class="bi bi-envelope"></i></a> <a href="https://orcid.org/0000-0002-4711-5759" class="quarto-title-author-orcid"> <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAA2ZpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdpbj0i77u/IiBpZD0iVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkIj8+IDx4OnhtcG1ldGEgeG1sbnM6eD0iYWRvYmU6bnM6bWV0YS8iIHg6eG1wdGs9IkFkb2JlIFhNUCBDb3JlIDUuMC1jMDYwIDYxLjEzNDc3NywgMjAxMC8wMi8xMi0xNzozMjowMCAgICAgICAgIj4gPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4gPHJkZjpEZXNjcmlwdGlvbiByZGY6YWJvdXQ9IiIgeG1sbnM6eG1wTU09Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9tbS8iIHhtbG5zOnN0UmVmPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvc1R5cGUvUmVzb3VyY2VSZWYjIiB4bWxuczp4bXA9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC8iIHhtcE1NOk9yaWdpbmFsRG9jdW1lbnRJRD0ieG1wLmRpZDo1N0NEMjA4MDI1MjA2ODExOTk0QzkzNTEzRjZEQTg1NyIgeG1wTU06RG9jdW1lbnRJRD0ieG1wLmRpZDozM0NDOEJGNEZGNTcxMUUxODdBOEVCODg2RjdCQ0QwOSIgeG1wTU06SW5zdGFuY2VJRD0ieG1wLmlpZDozM0NDOEJGM0ZGNTcxMUUxODdBOEVCODg2RjdCQ0QwOSIgeG1wOkNyZWF0b3JUb29sPSJBZG9iZSBQaG90b3Nob3AgQ1M1IE1hY2ludG9zaCI+IDx4bXBNTTpEZXJpdmVkRnJvbSBzdFJlZjppbnN0YW5jZUlEPSJ4bXAuaWlkOkZDN0YxMTc0MDcyMDY4MTE5NUZFRDc5MUM2MUUwNEREIiBzdFJlZjpkb2N1bWVudElEPSJ4bXAuZGlkOjU3Q0QyMDgwMjUyMDY4MTE5OTRDOTM1MTNGNkRBODU3Ii8+IDwvcmRmOkRlc2NyaXB0aW9uPiA8L3JkZjpSREY+IDwveDp4bXBtZXRhPiA8P3hwYWNrZXQgZW5kPSJyIj8+84NovQAAAR1JREFUeNpiZEADy85ZJgCpeCB2QJM6AMQLo4yOL0AWZETSqACk1gOxAQN+cAGIA4EGPQBxmJA0nwdpjjQ8xqArmczw5tMHXAaALDgP1QMxAGqzAAPxQACqh4ER6uf5MBlkm0X4EGayMfMw/Pr7Bd2gRBZogMFBrv01hisv5jLsv9nLAPIOMnjy8RDDyYctyAbFM2EJbRQw+aAWw/LzVgx7b+cwCHKqMhjJFCBLOzAR6+lXX84xnHjYyqAo5IUizkRCwIENQQckGSDGY4TVgAPEaraQr2a4/24bSuoExcJCfAEJihXkWDj3ZAKy9EJGaEo8T0QSxkjSwORsCAuDQCD+QILmD1A9kECEZgxDaEZhICIzGcIyEyOl2RkgwAAhkmC+eAm0TAAAAABJRU5ErkJggg=="></a></p>
+  </div>
+  <div class="quarto-title-meta-contents">
+        <p class="affiliation">
+            docuteam SA
+          </p>
+        <p class="affiliation">
+            University of Bern
+          </p>
+      </div>
+  </div>
+
+<div class="quarto-title-meta column-body">
+
+      
+    <div>
+    <div class="quarto-title-meta-heading">Published</div>
+    <div class="quarto-title-meta-contents">
+      <p class="date">January 30, 2025</p>
+    </div>
+  </div>
+  
+    <div>
+    <div class="quarto-title-meta-heading">Modified</div>
+    <div class="quarto-title-meta-contents">
+      <p class="date-modified">December 16, 2026</p>
+    </div>
+  </div>
+    
+  </div>
+  
+
+
+</header>
+
+
+<div class="principle-nav">
+<p><a href="../../sections/principles.html">Overview</a> <a href="../../sections/principles/fair.html">FAIR</a> <a href="../../sections/principles/care.html">CARE</a> <a href="../../sections/principles/collections-as-data.html">Collections as Data</a> <a href="../../sections/principles/linked-data.html">Linked Data</a> <a href="../../sections/principles/loud.html">LOUD</a> <a href="../../sections/principles/iiif.html">IIIF</a> <a href="../../sections/principles/linked-art.html">Linked Art</a></p>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://julsraemy.ch/prezi/assets/Linked_Art_logo.png" class="img-fluid figure-img" width="360"></p>
+<figcaption>Linked Art Logo</figcaption>
+</figure>
+</div>
+<p>Linked Art is a community and a CIDOC (<em>ICOM International Committee for Documentation</em>) Working Group collaborating to define a metadata application profile for describing cultural heritage, and the technical means for conveniently interacting with it (the API). Where IIIF is about <strong>showing</strong> an object, Linked Art is about <strong>describing</strong> it: who made it, when, where, what it is made of, who owns it, what it depicts.</p>
+<p><a href="https://linked.art" class="uri">https://linked.art</a></p>
+<section id="community" class="level2">
+<h2 class="anchored" data-anchor-id="community">Community</h2>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://julsraemy.ch/prezi/assets/linked-art-rijks-2023.jpeg" class="img-fluid figure-img"></p>
+<figcaption>Linked Art editorial meeting and outreach event in Amsterdam (2023)</figcaption>
+</figure>
+</div>
+<p>Linked Art is an open community initiative where participants collaborate under a shared code of conduct. Ways to engage include attending events, joining the <a href="https://groups.google.com/forum/#!forum/linked-art">discussion group</a>, participating in the Slack workspace, or contributing to discussions on <a href="https://github.com/linked-art/linked.art/issues">GitHub</a>.</p>
+<p>A wide range of institutions contribute to Linked Art, including <strong>The Metropolitan Museum of Art</strong>, <strong>J. Paul Getty Trust</strong>, <strong>Yale University</strong>, <strong>Smithsonian Institution</strong>, <strong>Europeana</strong>, <strong>Canadian Heritage Information Network (CHIN)</strong>, <strong>Oxford University</strong>, <strong>Victoria and Albert Museum</strong>, <strong>Rijksmuseum</strong>, <strong>The Frick Collection</strong>, <strong>Museum of Modern Art (MoMA)</strong>, and many more. Since 2019, an editorial board has overseen Linked Art, ensuring diverse representation across institutions and disciplines.</p>
+</section>
+<section id="data-model" class="level2">
+<h2 class="anchored" data-anchor-id="data-model">Data Model</h2>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Level</th>
+<th>Linked Art</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Conceptual Model</strong></td>
+<td><a href="https://www.cidoc-crm.org/">CIDOC Conceptual Reference Model</a> (CRM)</td>
+</tr>
+<tr class="even">
+<td><strong>Ontology</strong></td>
+<td><a href="https://www.cidoc-crm.org/html/cidoc_crm_v7.1.2.html">RDF encoding of CRM 7.1</a>, plus a few extensions</td>
+</tr>
+<tr class="odd">
+<td><strong>Vocabulary</strong></td>
+<td><a href="https://www.getty.edu/research/tools/vocabularies/">Getty Vocabularies</a>, mainly the Art &amp; Architecture Thesaurus (AAT), the Thesaurus of Geographic Names (TGN) and the Union List of Artist Names (ULAN), but also Wikidata, GND, etc.</td>
+</tr>
+<tr class="even">
+<td><strong>Profile</strong></td>
+<td>Object-based cultural heritage (mainly art museum oriented)</td>
+</tr>
+<tr class="odd">
+<td><strong>API</strong></td>
+<td><a href="https://www.w3.org/TR/json-ld11/">JSON-LD 1.1</a>, following REST (representational state transfer) and web patterns</td>
+</tr>
+</tbody>
+</table>
+<p><img src="https://julsraemy.ch/prezi/assets/la-overview.svg" class="img-fluid"></p>
+<p><strong>Linked Art from 50k feet</strong></p>
+<p><img src="https://julsraemy.ch/prezi/assets/linkedart_50k_feet.svg" class="img-fluid"></p>
+<p><span class="citation" data-cites="raemyEnablingParticipatoryData2023Poster">Raemy et al. (<a href="#ref-raemyEnablingParticipatoryData2023Poster" role="doc-biblioref">2023</a>)</span></p>
+</section>
+<section id="a-worked-example-isabelle-kaiser" class="level2">
+<h2 class="anchored" data-anchor-id="a-worked-example-isabelle-kaiser">A Worked Example: Isabelle Kaiser</h2>
+<p>Let us describe the book we opened in a IIIF viewer on the <a href="../../sections/principles/iiif.html#iiif-in-switzerland">IIIF page</a>: <em>Sous les étoiles</em>, poems by the Swiss writer Isabelle Kaiser (1866-1925), in the copy held by the Zentralbibliothek Zürich. Linked Art separates the <strong>person</strong>, the <strong>text</strong> (the work, which could be printed many times) and the <strong>physical copy</strong>.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://julsraemy.ch/prezi/assets/la-kaiser-graph.svg" class="img-fluid figure-img"></p>
+<figcaption>Simplified view. Colours follow the diagrams of linked.art: people and groups in pink, physical object in brown, text in yellow, digital in light blue, events in blue, vocabularies in orange.</figcaption>
+</figure>
+</div>
+<div class="tabset-margin-container"></div><div class="panel-tabset">
+<ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-1-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-1" role="tab" aria-controls="tabset-1-1" aria-selected="true" href="">The person</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-2" role="tab" aria-controls="tabset-1-2" aria-selected="false" href="">The text</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-3-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-3" role="tab" aria-controls="tabset-1-3" aria-selected="false" href="">The copy</a></li></ul>
+<div class="tab-content">
+<div id="tabset-1-1" class="tab-pane active" role="tabpanel" aria-labelledby="tabset-1-1-tab">
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode numberSource json number-lines code-with-copy"><code class="sourceCode json"><span id="cb1-1"><a href="#cb1-1"></a><span class="fu">{</span></span>
+<span id="cb1-2"><a href="#cb1-2"></a>  <span class="dt">"@context"</span><span class="fu">:</span> <span class="st">"https://linked.art/ns/v1/linked-art.json"</span><span class="fu">,</span></span>
+<span id="cb1-3"><a href="#cb1-3"></a>  <span class="dt">"id"</span><span class="fu">:</span> <span class="st">"https://example.org/person/kaiser"</span><span class="fu">,</span></span>
+<span id="cb1-4"><a href="#cb1-4"></a>  <span class="dt">"type"</span><span class="fu">:</span> <span class="st">"Person"</span><span class="fu">,</span></span>
+<span id="cb1-5"><a href="#cb1-5"></a>  <span class="dt">"_label"</span><span class="fu">:</span> <span class="st">"Isabelle Kaiser"</span><span class="fu">,</span></span>
+<span id="cb1-6"><a href="#cb1-6"></a>  <span class="dt">"identified_by"</span><span class="fu">:</span> <span class="ot">[</span></span>
+<span id="cb1-7"><a href="#cb1-7"></a>    <span class="fu">{</span></span>
+<span id="cb1-8"><a href="#cb1-8"></a>      <span class="dt">"type"</span><span class="fu">:</span> <span class="st">"Name"</span><span class="fu">,</span></span>
+<span id="cb1-9"><a href="#cb1-9"></a>      <span class="dt">"content"</span><span class="fu">:</span> <span class="st">"Isabelle Kaiser"</span><span class="fu">,</span></span>
+<span id="cb1-10"><a href="#cb1-10"></a>      <span class="dt">"classified_as"</span><span class="fu">:</span> <span class="ot">[</span></span>
+<span id="cb1-11"><a href="#cb1-11"></a>        <span class="fu">{</span> <span class="dt">"id"</span><span class="fu">:</span> <span class="st">"http://vocab.getty.edu/aat/300404670"</span><span class="fu">,</span> <span class="dt">"type"</span><span class="fu">:</span> <span class="st">"Type"</span><span class="fu">,</span> <span class="dt">"_label"</span><span class="fu">:</span> <span class="st">"Primary Name"</span> <span class="fu">}</span></span>
+<span id="cb1-12"><a href="#cb1-12"></a>      <span class="ot">]</span></span>
+<span id="cb1-13"><a href="#cb1-13"></a>    <span class="fu">}</span></span>
+<span id="cb1-14"><a href="#cb1-14"></a>  <span class="ot">]</span><span class="fu">,</span></span>
+<span id="cb1-15"><a href="#cb1-15"></a>  <span class="dt">"equivalent"</span><span class="fu">:</span> <span class="ot">[</span></span>
+<span id="cb1-16"><a href="#cb1-16"></a>    <span class="fu">{</span> <span class="dt">"id"</span><span class="fu">:</span> <span class="st">"http://www.wikidata.org/entity/Q118108"</span><span class="fu">,</span> <span class="dt">"type"</span><span class="fu">:</span> <span class="st">"Person"</span> <span class="fu">}</span><span class="ot">,</span></span>
+<span id="cb1-17"><a href="#cb1-17"></a>    <span class="fu">{</span> <span class="dt">"id"</span><span class="fu">:</span> <span class="st">"https://d-nb.info/gnd/116026650"</span><span class="fu">,</span> <span class="dt">"type"</span><span class="fu">:</span> <span class="st">"Person"</span> <span class="fu">}</span></span>
+<span id="cb1-18"><a href="#cb1-18"></a>  <span class="ot">]</span><span class="fu">,</span></span>
+<span id="cb1-19"><a href="#cb1-19"></a>  <span class="dt">"born"</span><span class="fu">:</span> <span class="fu">{</span></span>
+<span id="cb1-20"><a href="#cb1-20"></a>    <span class="dt">"type"</span><span class="fu">:</span> <span class="st">"Birth"</span><span class="fu">,</span></span>
+<span id="cb1-21"><a href="#cb1-21"></a>    <span class="dt">"timespan"</span><span class="fu">:</span> <span class="fu">{</span></span>
+<span id="cb1-22"><a href="#cb1-22"></a>      <span class="dt">"type"</span><span class="fu">:</span> <span class="st">"TimeSpan"</span><span class="fu">,</span></span>
+<span id="cb1-23"><a href="#cb1-23"></a>      <span class="dt">"begin_of_the_begin"</span><span class="fu">:</span> <span class="st">"1866-10-01T00:00:00Z"</span><span class="fu">,</span></span>
+<span id="cb1-24"><a href="#cb1-24"></a>      <span class="dt">"end_of_the_end"</span><span class="fu">:</span> <span class="st">"1866-10-02T23:59:59Z"</span></span>
+<span id="cb1-25"><a href="#cb1-25"></a>    <span class="fu">},</span></span>
+<span id="cb1-26"><a href="#cb1-26"></a>    <span class="dt">"took_place_at"</span><span class="fu">:</span> <span class="ot">[</span></span>
+<span id="cb1-27"><a href="#cb1-27"></a>      <span class="fu">{</span> <span class="dt">"id"</span><span class="fu">:</span> <span class="st">"http://www.wikidata.org/entity/Q69140"</span><span class="fu">,</span> <span class="dt">"type"</span><span class="fu">:</span> <span class="st">"Place"</span><span class="fu">,</span> <span class="dt">"_label"</span><span class="fu">:</span> <span class="st">"Beckenried"</span> <span class="fu">}</span></span>
+<span id="cb1-28"><a href="#cb1-28"></a>    <span class="ot">]</span></span>
+<span id="cb1-29"><a href="#cb1-29"></a>  <span class="fu">}</span></span>
+<span id="cb1-30"><a href="#cb1-30"></a><span class="fu">}</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>The <code>equivalent</code> property links the person to <a href="https://www.wikidata.org/wiki/Q118108">Wikidata</a> and the <a href="https://d-nb.info/gnd/116026650">GND</a>. Model: <a href="https://linked.art/model/actor/" class="uri">https://linked.art/model/actor/</a></p>
+</div>
+<div id="tabset-1-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-2-tab">
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2"><pre class="sourceCode numberSource json number-lines code-with-copy"><code class="sourceCode json"><span id="cb2-1"><a href="#cb2-1"></a><span class="fu">{</span></span>
+<span id="cb2-2"><a href="#cb2-2"></a>  <span class="dt">"@context"</span><span class="fu">:</span> <span class="st">"https://linked.art/ns/v1/linked-art.json"</span><span class="fu">,</span></span>
+<span id="cb2-3"><a href="#cb2-3"></a>  <span class="dt">"id"</span><span class="fu">:</span> <span class="st">"https://example.org/text/sous-les-etoiles"</span><span class="fu">,</span></span>
+<span id="cb2-4"><a href="#cb2-4"></a>  <span class="dt">"type"</span><span class="fu">:</span> <span class="st">"LinguisticObject"</span><span class="fu">,</span></span>
+<span id="cb2-5"><a href="#cb2-5"></a>  <span class="dt">"_label"</span><span class="fu">:</span> <span class="st">"Sous les étoiles : poésies"</span><span class="fu">,</span></span>
+<span id="cb2-6"><a href="#cb2-6"></a>  <span class="dt">"classified_as"</span><span class="fu">:</span> <span class="ot">[</span></span>
+<span id="cb2-7"><a href="#cb2-7"></a>    <span class="fu">{</span> <span class="dt">"id"</span><span class="fu">:</span> <span class="st">"http://vocab.getty.edu/aat/300055931"</span><span class="fu">,</span> <span class="dt">"type"</span><span class="fu">:</span> <span class="st">"Type"</span><span class="fu">,</span> <span class="dt">"_label"</span><span class="fu">:</span> <span class="st">"Poetry"</span> <span class="fu">}</span></span>
+<span id="cb2-8"><a href="#cb2-8"></a>  <span class="ot">]</span><span class="fu">,</span></span>
+<span id="cb2-9"><a href="#cb2-9"></a>  <span class="dt">"language"</span><span class="fu">:</span> <span class="ot">[</span></span>
+<span id="cb2-10"><a href="#cb2-10"></a>    <span class="fu">{</span> <span class="dt">"id"</span><span class="fu">:</span> <span class="st">"http://vocab.getty.edu/aat/300388306"</span><span class="fu">,</span> <span class="dt">"type"</span><span class="fu">:</span> <span class="st">"Language"</span><span class="fu">,</span> <span class="dt">"_label"</span><span class="fu">:</span> <span class="st">"French"</span> <span class="fu">}</span></span>
+<span id="cb2-11"><a href="#cb2-11"></a>  <span class="ot">]</span><span class="fu">,</span></span>
+<span id="cb2-12"><a href="#cb2-12"></a>  <span class="dt">"created_by"</span><span class="fu">:</span> <span class="fu">{</span></span>
+<span id="cb2-13"><a href="#cb2-13"></a>    <span class="dt">"type"</span><span class="fu">:</span> <span class="st">"Creation"</span><span class="fu">,</span></span>
+<span id="cb2-14"><a href="#cb2-14"></a>    <span class="dt">"carried_out_by"</span><span class="fu">:</span> <span class="ot">[</span></span>
+<span id="cb2-15"><a href="#cb2-15"></a>      <span class="fu">{</span> <span class="dt">"id"</span><span class="fu">:</span> <span class="st">"https://example.org/person/kaiser"</span><span class="fu">,</span> <span class="dt">"type"</span><span class="fu">:</span> <span class="st">"Person"</span><span class="fu">,</span> <span class="dt">"_label"</span><span class="fu">:</span> <span class="st">"Isabelle Kaiser"</span> <span class="fu">}</span></span>
+<span id="cb2-16"><a href="#cb2-16"></a>    <span class="ot">]</span></span>
+<span id="cb2-17"><a href="#cb2-17"></a>  <span class="fu">}</span></span>
+<span id="cb2-18"><a href="#cb2-18"></a><span class="fu">}</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>Model: <a href="https://linked.art/model/document/" class="uri">https://linked.art/model/document/</a></p>
+</div>
+<div id="tabset-1-3" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-3-tab">
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb3"><pre class="sourceCode numberSource json number-lines code-with-copy"><code class="sourceCode json"><span id="cb3-1"><a href="#cb3-1"></a><span class="fu">{</span></span>
+<span id="cb3-2"><a href="#cb3-2"></a>  <span class="dt">"@context"</span><span class="fu">:</span> <span class="st">"https://linked.art/ns/v1/linked-art.json"</span><span class="fu">,</span></span>
+<span id="cb3-3"><a href="#cb3-3"></a>  <span class="dt">"id"</span><span class="fu">:</span> <span class="st">"https://example.org/object/zb-cfm-k-955"</span><span class="fu">,</span></span>
+<span id="cb3-4"><a href="#cb3-4"></a>  <span class="dt">"type"</span><span class="fu">:</span> <span class="st">"HumanMadeObject"</span><span class="fu">,</span></span>
+<span id="cb3-5"><a href="#cb3-5"></a>  <span class="dt">"_label"</span><span class="fu">:</span> <span class="st">"Sous les étoiles (ZB Zürich, CFM K 955)"</span><span class="fu">,</span></span>
+<span id="cb3-6"><a href="#cb3-6"></a>  <span class="dt">"classified_as"</span><span class="fu">:</span> <span class="ot">[</span></span>
+<span id="cb3-7"><a href="#cb3-7"></a>    <span class="fu">{</span> <span class="dt">"id"</span><span class="fu">:</span> <span class="st">"http://vocab.getty.edu/aat/300028051"</span><span class="fu">,</span> <span class="dt">"type"</span><span class="fu">:</span> <span class="st">"Type"</span><span class="fu">,</span> <span class="dt">"_label"</span><span class="fu">:</span> <span class="st">"Books"</span> <span class="fu">}</span></span>
+<span id="cb3-8"><a href="#cb3-8"></a>  <span class="ot">]</span><span class="fu">,</span></span>
+<span id="cb3-9"><a href="#cb3-9"></a>  <span class="dt">"identified_by"</span><span class="fu">:</span> <span class="ot">[</span></span>
+<span id="cb3-10"><a href="#cb3-10"></a>    <span class="fu">{</span></span>
+<span id="cb3-11"><a href="#cb3-11"></a>      <span class="dt">"type"</span><span class="fu">:</span> <span class="st">"Identifier"</span><span class="fu">,</span></span>
+<span id="cb3-12"><a href="#cb3-12"></a>      <span class="dt">"content"</span><span class="fu">:</span> <span class="st">"CFM K 955"</span><span class="fu">,</span></span>
+<span id="cb3-13"><a href="#cb3-13"></a>      <span class="dt">"classified_as"</span><span class="fu">:</span> <span class="ot">[</span></span>
+<span id="cb3-14"><a href="#cb3-14"></a>        <span class="fu">{</span> <span class="dt">"id"</span><span class="fu">:</span> <span class="st">"http://vocab.getty.edu/aat/300311706"</span><span class="fu">,</span> <span class="dt">"type"</span><span class="fu">:</span> <span class="st">"Type"</span><span class="fu">,</span> <span class="dt">"_label"</span><span class="fu">:</span> <span class="st">"Call Number"</span> <span class="fu">}</span></span>
+<span id="cb3-15"><a href="#cb3-15"></a>      <span class="ot">]</span></span>
+<span id="cb3-16"><a href="#cb3-16"></a>    <span class="fu">}</span></span>
+<span id="cb3-17"><a href="#cb3-17"></a>  <span class="ot">]</span><span class="fu">,</span></span>
+<span id="cb3-18"><a href="#cb3-18"></a>  <span class="dt">"carries"</span><span class="fu">:</span> <span class="ot">[</span></span>
+<span id="cb3-19"><a href="#cb3-19"></a>    <span class="fu">{</span> <span class="dt">"id"</span><span class="fu">:</span> <span class="st">"https://example.org/text/sous-les-etoiles"</span><span class="fu">,</span> <span class="dt">"type"</span><span class="fu">:</span> <span class="st">"LinguisticObject"</span><span class="fu">,</span> <span class="dt">"_label"</span><span class="fu">:</span> <span class="st">"Sous les étoiles : poésies"</span> <span class="fu">}</span></span>
+<span id="cb3-20"><a href="#cb3-20"></a>  <span class="ot">]</span><span class="fu">,</span></span>
+<span id="cb3-21"><a href="#cb3-21"></a>  <span class="dt">"current_owner"</span><span class="fu">:</span> <span class="ot">[</span></span>
+<span id="cb3-22"><a href="#cb3-22"></a>    <span class="fu">{</span> <span class="dt">"id"</span><span class="fu">:</span> <span class="st">"http://www.wikidata.org/entity/Q190260"</span><span class="fu">,</span> <span class="dt">"type"</span><span class="fu">:</span> <span class="st">"Group"</span><span class="fu">,</span> <span class="dt">"_label"</span><span class="fu">:</span> <span class="st">"Zentralbibliothek Zürich"</span> <span class="fu">}</span></span>
+<span id="cb3-23"><a href="#cb3-23"></a>  <span class="ot">]</span></span>
+<span id="cb3-24"><a href="#cb3-24"></a><span class="fu">}</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>Model: <a href="https://linked.art/model/object/" class="uri">https://linked.art/model/object/</a></p>
+</div>
+</div>
+</div>
+<p><em>Illustrative examples (URIs on <code>example.org</code>), based on Wikidata and the GND.</em></p>
+</section>
+<section id="linking-description-and-presentation" class="level2">
+<h2 class="anchored" data-anchor-id="linking-description-and-presentation">Linking Description and Presentation</h2>
+<p>Linked Art and IIIF are designed to work together, with links in both directions.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://julsraemy.ch/prezi/assets/la-iiif-kaiser.svg" class="img-fluid figure-img"></p>
+<figcaption>Simplified view of the pattern described in https://linked.art/model/digital/, applied to the ZB copy and its digitisation on e-rara</figcaption>
+</figure>
+</div>
+<div class="tabset-margin-container"></div><div class="panel-tabset">
+<ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-2-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-2-1" role="tab" aria-controls="tabset-2-1" aria-selected="true" href="">Linked Art → IIIF Manifest</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-2-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-2-2" role="tab" aria-controls="tabset-2-2" aria-selected="false" href="">IIIF Manifest → Linked Art</a></li></ul>
+<div class="tab-content">
+<div id="tabset-2-1" class="tab-pane active" role="tabpanel" aria-labelledby="tabset-2-1-tab">
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb4"><pre class="sourceCode numberSource json number-lines code-with-copy"><code class="sourceCode json"><span id="cb4-1"><a href="#cb4-1"></a><span class="fu">{</span></span>
+<span id="cb4-2"><a href="#cb4-2"></a>  <span class="dt">"@context"</span><span class="fu">:</span> <span class="st">"https://linked.art/ns/v1/linked-art.json"</span><span class="fu">,</span></span>
+<span id="cb4-3"><a href="#cb4-3"></a>  <span class="dt">"id"</span><span class="fu">:</span> <span class="st">"https://example.org/object/zb-cfm-k-955"</span><span class="fu">,</span></span>
+<span id="cb4-4"><a href="#cb4-4"></a>  <span class="dt">"type"</span><span class="fu">:</span> <span class="st">"HumanMadeObject"</span><span class="fu">,</span></span>
+<span id="cb4-5"><a href="#cb4-5"></a>  <span class="dt">"_label"</span><span class="fu">:</span> <span class="st">"Sous les étoiles (ZB Zürich, CFM K 955)"</span><span class="fu">,</span></span>
+<span id="cb4-6"><a href="#cb4-6"></a>  <span class="dt">"subject_of"</span><span class="fu">:</span> <span class="ot">[</span></span>
+<span id="cb4-7"><a href="#cb4-7"></a>    <span class="fu">{</span></span>
+<span id="cb4-8"><a href="#cb4-8"></a>      <span class="dt">"type"</span><span class="fu">:</span> <span class="st">"LinguisticObject"</span><span class="fu">,</span></span>
+<span id="cb4-9"><a href="#cb4-9"></a>      <span class="dt">"digitally_carried_by"</span><span class="fu">:</span> <span class="ot">[</span></span>
+<span id="cb4-10"><a href="#cb4-10"></a>        <span class="fu">{</span></span>
+<span id="cb4-11"><a href="#cb4-11"></a>          <span class="dt">"type"</span><span class="fu">:</span> <span class="st">"DigitalObject"</span><span class="fu">,</span></span>
+<span id="cb4-12"><a href="#cb4-12"></a>          <span class="dt">"access_point"</span><span class="fu">:</span> <span class="ot">[</span></span>
+<span id="cb4-13"><a href="#cb4-13"></a>            <span class="fu">{</span> <span class="dt">"id"</span><span class="fu">:</span> <span class="st">"https://www.e-rara.ch/i3f/v20/30561631/manifest"</span><span class="fu">,</span> <span class="dt">"type"</span><span class="fu">:</span> <span class="st">"DigitalObject"</span> <span class="fu">}</span></span>
+<span id="cb4-14"><a href="#cb4-14"></a>          <span class="ot">]</span><span class="fu">,</span></span>
+<span id="cb4-15"><a href="#cb4-15"></a>          <span class="dt">"conforms_to"</span><span class="fu">:</span> <span class="ot">[</span></span>
+<span id="cb4-16"><a href="#cb4-16"></a>            <span class="fu">{</span> <span class="dt">"id"</span><span class="fu">:</span> <span class="st">"http://iiif.io/api/presentation/"</span><span class="fu">,</span> <span class="dt">"type"</span><span class="fu">:</span> <span class="st">"InformationObject"</span> <span class="fu">}</span></span>
+<span id="cb4-17"><a href="#cb4-17"></a>          <span class="ot">]</span><span class="fu">,</span></span>
+<span id="cb4-18"><a href="#cb4-18"></a>          <span class="dt">"format"</span><span class="fu">:</span> <span class="st">"application/ld+json;profile='http://iiif.io/api/presentation/2/context.json'"</span></span>
+<span id="cb4-19"><a href="#cb4-19"></a>        <span class="fu">}</span></span>
+<span id="cb4-20"><a href="#cb4-20"></a>      <span class="ot">]</span></span>
+<span id="cb4-21"><a href="#cb4-21"></a>    <span class="fu">}</span></span>
+<span id="cb4-22"><a href="#cb4-22"></a>  <span class="ot">]</span></span>
+<span id="cb4-23"><a href="#cb4-23"></a><span class="fu">}</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>The description points to the Manifest with <code>subject_of</code>. Model: <a href="https://linked.art/model/digital/" class="uri">https://linked.art/model/digital/</a></p>
+</div>
+<div id="tabset-2-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-2-2-tab">
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb5"><pre class="sourceCode numberSource json number-lines code-with-copy"><code class="sourceCode json"><span id="cb5-1"><a href="#cb5-1"></a><span class="fu">{</span></span>
+<span id="cb5-2"><a href="#cb5-2"></a>  <span class="dt">"@context"</span><span class="fu">:</span> <span class="st">"http://iiif.io/api/presentation/3/context.json"</span><span class="fu">,</span></span>
+<span id="cb5-3"><a href="#cb5-3"></a>  <span class="dt">"id"</span><span class="fu">:</span> <span class="st">"https://example.org/iiif/sous-les-etoiles/manifest"</span><span class="fu">,</span></span>
+<span id="cb5-4"><a href="#cb5-4"></a>  <span class="dt">"type"</span><span class="fu">:</span> <span class="st">"Manifest"</span><span class="fu">,</span></span>
+<span id="cb5-5"><a href="#cb5-5"></a>  <span class="dt">"label"</span><span class="fu">:</span> <span class="fu">{</span> <span class="dt">"fr"</span><span class="fu">:</span> <span class="ot">[</span> <span class="st">"Sous les étoiles : poésies"</span> <span class="ot">]</span> <span class="fu">},</span></span>
+<span id="cb5-6"><a href="#cb5-6"></a>  <span class="dt">"seeAlso"</span><span class="fu">:</span> <span class="ot">[</span></span>
+<span id="cb5-7"><a href="#cb5-7"></a>    <span class="fu">{</span></span>
+<span id="cb5-8"><a href="#cb5-8"></a>      <span class="dt">"id"</span><span class="fu">:</span> <span class="st">"https://example.org/object/zb-cfm-k-955"</span><span class="fu">,</span></span>
+<span id="cb5-9"><a href="#cb5-9"></a>      <span class="dt">"type"</span><span class="fu">:</span> <span class="st">"Dataset"</span><span class="fu">,</span></span>
+<span id="cb5-10"><a href="#cb5-10"></a>      <span class="dt">"label"</span><span class="fu">:</span> <span class="fu">{</span> <span class="dt">"fr"</span><span class="fu">:</span> <span class="ot">[</span> <span class="st">"Description Linked Art"</span> <span class="ot">]</span> <span class="fu">},</span></span>
+<span id="cb5-11"><a href="#cb5-11"></a>      <span class="dt">"format"</span><span class="fu">:</span> <span class="st">"application/ld+json"</span><span class="fu">,</span></span>
+<span id="cb5-12"><a href="#cb5-12"></a>      <span class="dt">"profile"</span><span class="fu">:</span> <span class="st">"https://linked.art/ns/terms"</span></span>
+<span id="cb5-13"><a href="#cb5-13"></a>    <span class="fu">}</span></span>
+<span id="cb5-14"><a href="#cb5-14"></a>  <span class="ot">]</span><span class="fu">,</span></span>
+<span id="cb5-15"><a href="#cb5-15"></a>  <span class="dt">"items"</span><span class="fu">:</span> <span class="ot">[</span> <span class="ot">]</span></span>
+<span id="cb5-16"><a href="#cb5-16"></a><span class="fu">}</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>The Manifest points to the semantic description with <code>seeAlso</code>. Recipe: <a href="https://iiif.io/api/cookbook/recipe/0053-seeAlso/" class="uri">https://iiif.io/api/cookbook/recipe/0053-seeAlso/</a></p>
+</div>
+</div>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://julsraemy.ch/prezi/assets/IIIF-LA.svg" class="img-fluid figure-img"></p>
+<figcaption>Linked Art Digital Integration (with IIIF)</figcaption>
+</figure>
+</div>
+</section>
+<section id="linked-art-in-practice" class="level2">
+<h2 class="anchored" data-anchor-id="linked-art-in-practice">Linked Art in Practice</h2>
+<div class="showcase-grid">
+<div class="showcase-card">
+<video src="https://julsraemy.ch/prezi/assets/lux-demo.mp4" controls="" loop="" muted="" playsinline="">
+</video>
+<div class="card-body">
+<p>LUX: Yale Collections Discovery</p>
+<p>Unified access to more than 42 million resources from Yale’s museums, archives and libraries, built on Linked Art and IIIF <span class="citation" data-cites="metcalfehurstLUXYaleCollections2023">(<a href="#ref-metcalfehurstLUXYaleCollections2023" role="doc-biblioref">Metcalfe Hurst, 2023</a>)</span>. Every record is also available as Linked Art JSON-LD.</p>
+<p><a href="https://lux.collections.yale.edu/view/object/a6b227ab-ce9c-49af-bcc4-0d2c7b63ced3">HTML</a> · <a href="https://lux.collections.yale.edu/data/object/a6b227ab-ce9c-49af-bcc4-0d2c7b63ced3">Linked Art</a></p>
+</div>
+</div>
+<div class="showcase-card">
+<p><img src="https://julsraemy.ch/prezi/assets/euromed2026/iiif-photoalbum-workflow.svg" class="img-fluid" alt="Workflow from a spreadsheet to IIIF Manifests and a Linked Art description"></p>
+<div class="card-body">
+<p>A Swiss photo album, IIIF ↔︎ Linked Art</p>
+<p>The Manifests of a 1926-1928 album link to its <a href="https://julsraemy.ch/hostiiing/objects/SGV_10A_00031.json">Linked Art description</a> with <code>seeAlso</code>, which links back to the three Manifests with <code>subject_of</code>. A spreadsheet filled in by curators is enough: the rest is generated and validated <span class="citation" data-cites="cornutRethinkingPhotoAlbum2026">(<a href="#ref-cornutRethinkingPhotoAlbum2026" role="doc-biblioref">Cornut &amp; Raemy, 2026</a>)</span>.</p>
+<p><a href="https://github.com/Participatory-Image-Archives/iiif-photoalbum">iiif-photoalbum</a></p>
+</div>
+</div>
+</div>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-1-contents" aria-controls="callout-1" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Example: a Linked Art Digital Object (Harvard Art Museums)
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-1" class="callout-1-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb6"><pre class="sourceCode numberSource json number-lines code-with-copy"><code class="sourceCode json"><span id="cb6-1"><a href="#cb6-1"></a><span class="fu">{</span></span>
+<span id="cb6-2"><a href="#cb6-2"></a>  <span class="dt">"@context"</span><span class="fu">:</span> <span class="st">"https://linked.art/ns/v1/linked-art.json"</span><span class="fu">,</span></span>
+<span id="cb6-3"><a href="#cb6-3"></a>  <span class="dt">"id"</span><span class="fu">:</span> <span class="st">"https://linked.art/example/digital/0"</span><span class="fu">,</span></span>
+<span id="cb6-4"><a href="#cb6-4"></a>  <span class="dt">"type"</span><span class="fu">:</span> <span class="st">"DigitalObject"</span><span class="fu">,</span></span>
+<span id="cb6-5"><a href="#cb6-5"></a>  <span class="dt">"_label"</span><span class="fu">:</span> <span class="st">"Digital Image of Self-Portrait of Van Gogh"</span><span class="fu">,</span></span>
+<span id="cb6-6"><a href="#cb6-6"></a>  <span class="dt">"classified_as"</span><span class="fu">:</span> <span class="ot">[</span></span>
+<span id="cb6-7"><a href="#cb6-7"></a>    <span class="fu">{</span></span>
+<span id="cb6-8"><a href="#cb6-8"></a>      <span class="dt">"id"</span><span class="fu">:</span> <span class="st">"http://vocab.getty.edu/aat/300215302"</span><span class="fu">,</span></span>
+<span id="cb6-9"><a href="#cb6-9"></a>      <span class="dt">"type"</span><span class="fu">:</span> <span class="st">"Type"</span><span class="fu">,</span></span>
+<span id="cb6-10"><a href="#cb6-10"></a>      <span class="dt">"_label"</span><span class="fu">:</span> <span class="st">"Digital Image"</span></span>
+<span id="cb6-11"><a href="#cb6-11"></a>    <span class="fu">}</span></span>
+<span id="cb6-12"><a href="#cb6-12"></a>  <span class="ot">]</span><span class="fu">,</span></span>
+<span id="cb6-13"><a href="#cb6-13"></a>  <span class="dt">"identified_by"</span><span class="fu">:</span> <span class="ot">[</span></span>
+<span id="cb6-14"><a href="#cb6-14"></a>    <span class="fu">{</span></span>
+<span id="cb6-15"><a href="#cb6-15"></a>      <span class="dt">"type"</span><span class="fu">:</span> <span class="st">"Name"</span><span class="fu">,</span></span>
+<span id="cb6-16"><a href="#cb6-16"></a>      <span class="dt">"content"</span><span class="fu">:</span> <span class="st">"Self-Portrait Dedicated to Paul Gauguin"</span></span>
+<span id="cb6-17"><a href="#cb6-17"></a>    <span class="fu">}</span><span class="ot">,</span></span>
+<span id="cb6-18"><a href="#cb6-18"></a>    <span class="fu">{</span></span>
+<span id="cb6-19"><a href="#cb6-19"></a>      <span class="dt">"type"</span><span class="fu">:</span> <span class="st">"Identifier"</span><span class="fu">,</span></span>
+<span id="cb6-20"><a href="#cb6-20"></a>      <span class="dt">"classified_as"</span><span class="fu">:</span> <span class="ot">[</span></span>
+<span id="cb6-21"><a href="#cb6-21"></a>        <span class="fu">{</span></span>
+<span id="cb6-22"><a href="#cb6-22"></a>          <span class="dt">"id"</span><span class="fu">:</span> <span class="st">"http://vocab.getty.edu/aat/300404621"</span><span class="fu">,</span></span>
+<span id="cb6-23"><a href="#cb6-23"></a>          <span class="dt">"type"</span><span class="fu">:</span> <span class="st">"Type"</span><span class="fu">,</span></span>
+<span id="cb6-24"><a href="#cb6-24"></a>          <span class="dt">"_label"</span><span class="fu">:</span> <span class="st">"Owner-Assigned Number"</span></span>
+<span id="cb6-25"><a href="#cb6-25"></a>        <span class="fu">}</span></span>
+<span id="cb6-26"><a href="#cb6-26"></a>      <span class="ot">]</span><span class="fu">,</span></span>
+<span id="cb6-27"><a href="#cb6-27"></a>      <span class="dt">"content"</span><span class="fu">:</span> <span class="st">"47174896"</span></span>
+<span id="cb6-28"><a href="#cb6-28"></a>    <span class="fu">}</span></span>
+<span id="cb6-29"><a href="#cb6-29"></a>  <span class="ot">]</span><span class="fu">,</span></span>
+<span id="cb6-30"><a href="#cb6-30"></a>  <span class="dt">"dimension"</span><span class="fu">:</span> <span class="ot">[</span></span>
+<span id="cb6-31"><a href="#cb6-31"></a>    <span class="fu">{</span></span>
+<span id="cb6-32"><a href="#cb6-32"></a>      <span class="dt">"type"</span><span class="fu">:</span> <span class="st">"Dimension"</span><span class="fu">,</span></span>
+<span id="cb6-33"><a href="#cb6-33"></a>      <span class="dt">"classified_as"</span><span class="fu">:</span> <span class="ot">[</span></span>
+<span id="cb6-34"><a href="#cb6-34"></a>        <span class="fu">{</span></span>
+<span id="cb6-35"><a href="#cb6-35"></a>          <span class="dt">"id"</span><span class="fu">:</span> <span class="st">"http://vocab.getty.edu/aat/300055644"</span><span class="fu">,</span></span>
+<span id="cb6-36"><a href="#cb6-36"></a>          <span class="dt">"type"</span><span class="fu">:</span> <span class="st">"Type"</span><span class="fu">,</span></span>
+<span id="cb6-37"><a href="#cb6-37"></a>          <span class="dt">"_label"</span><span class="fu">:</span> <span class="st">"Height"</span></span>
+<span id="cb6-38"><a href="#cb6-38"></a>        <span class="fu">}</span></span>
+<span id="cb6-39"><a href="#cb6-39"></a>      <span class="ot">]</span><span class="fu">,</span></span>
+<span id="cb6-40"><a href="#cb6-40"></a>      <span class="dt">"value"</span><span class="fu">:</span> <span class="dv">2550</span><span class="fu">,</span></span>
+<span id="cb6-41"><a href="#cb6-41"></a>      <span class="dt">"unit"</span><span class="fu">:</span> <span class="fu">{</span></span>
+<span id="cb6-42"><a href="#cb6-42"></a>        <span class="dt">"id"</span><span class="fu">:</span> <span class="st">"http://vocab.getty.edu/aat/300266190"</span><span class="fu">,</span></span>
+<span id="cb6-43"><a href="#cb6-43"></a>        <span class="dt">"type"</span><span class="fu">:</span> <span class="st">"MeasurementUnit"</span><span class="fu">,</span></span>
+<span id="cb6-44"><a href="#cb6-44"></a>        <span class="dt">"_label"</span><span class="fu">:</span> <span class="st">"pixels"</span></span>
+<span id="cb6-45"><a href="#cb6-45"></a>      <span class="fu">}</span></span>
+<span id="cb6-46"><a href="#cb6-46"></a>    <span class="fu">}</span><span class="ot">,</span></span>
+<span id="cb6-47"><a href="#cb6-47"></a>    <span class="fu">{</span></span>
+<span id="cb6-48"><a href="#cb6-48"></a>      <span class="dt">"type"</span><span class="fu">:</span> <span class="st">"Dimension"</span><span class="fu">,</span></span>
+<span id="cb6-49"><a href="#cb6-49"></a>      <span class="dt">"classified_as"</span><span class="fu">:</span> <span class="ot">[</span></span>
+<span id="cb6-50"><a href="#cb6-50"></a>        <span class="fu">{</span></span>
+<span id="cb6-51"><a href="#cb6-51"></a>          <span class="dt">"id"</span><span class="fu">:</span> <span class="st">"http://vocab.getty.edu/aat/300055647"</span><span class="fu">,</span></span>
+<span id="cb6-52"><a href="#cb6-52"></a>          <span class="dt">"type"</span><span class="fu">:</span> <span class="st">"Type"</span><span class="fu">,</span></span>
+<span id="cb6-53"><a href="#cb6-53"></a>          <span class="dt">"_label"</span><span class="fu">:</span> <span class="st">"Width"</span></span>
+<span id="cb6-54"><a href="#cb6-54"></a>        <span class="fu">}</span></span>
+<span id="cb6-55"><a href="#cb6-55"></a>      <span class="ot">]</span><span class="fu">,</span></span>
+<span id="cb6-56"><a href="#cb6-56"></a>      <span class="dt">"value"</span><span class="fu">:</span> <span class="dv">2087</span><span class="fu">,</span></span>
+<span id="cb6-57"><a href="#cb6-57"></a>      <span class="dt">"unit"</span><span class="fu">:</span> <span class="fu">{</span></span>
+<span id="cb6-58"><a href="#cb6-58"></a>        <span class="dt">"id"</span><span class="fu">:</span> <span class="st">"http://vocab.getty.edu/aat/300266190"</span><span class="fu">,</span></span>
+<span id="cb6-59"><a href="#cb6-59"></a>        <span class="dt">"type"</span><span class="fu">:</span> <span class="st">"MeasurementUnit"</span><span class="fu">,</span></span>
+<span id="cb6-60"><a href="#cb6-60"></a>        <span class="dt">"_label"</span><span class="fu">:</span> <span class="st">"pixels"</span></span>
+<span id="cb6-61"><a href="#cb6-61"></a>      <span class="fu">}</span></span>
+<span id="cb6-62"><a href="#cb6-62"></a>    <span class="fu">}</span></span>
+<span id="cb6-63"><a href="#cb6-63"></a>  <span class="ot">]</span><span class="fu">,</span></span>
+<span id="cb6-64"><a href="#cb6-64"></a>  <span class="dt">"part_of"</span><span class="fu">:</span> <span class="ot">[</span></span>
+<span id="cb6-65"><a href="#cb6-65"></a>    <span class="fu">{</span></span>
+<span id="cb6-66"><a href="#cb6-66"></a>      <span class="dt">"id"</span><span class="fu">:</span> <span class="st">"https://iiif.harvardartmuseums.org/manifests/object/299843"</span><span class="fu">,</span></span>
+<span id="cb6-67"><a href="#cb6-67"></a>      <span class="dt">"type"</span><span class="fu">:</span> <span class="st">"DigitalObject"</span><span class="fu">,</span></span>
+<span id="cb6-68"><a href="#cb6-68"></a>      <span class="dt">"_label"</span><span class="fu">:</span> <span class="st">"IIIF Manifest"</span></span>
+<span id="cb6-69"><a href="#cb6-69"></a>    <span class="fu">}</span></span>
+<span id="cb6-70"><a href="#cb6-70"></a>  <span class="ot">]</span><span class="fu">,</span></span>
+<span id="cb6-71"><a href="#cb6-71"></a>  <span class="dt">"member_of"</span><span class="fu">:</span> <span class="ot">[</span></span>
+<span id="cb6-72"><a href="#cb6-72"></a>    <span class="fu">{</span></span>
+<span id="cb6-73"><a href="#cb6-73"></a>      <span class="dt">"id"</span><span class="fu">:</span> <span class="st">"https://linked.art/example/set/0"</span><span class="fu">,</span></span>
+<span id="cb6-74"><a href="#cb6-74"></a>      <span class="dt">"type"</span><span class="fu">:</span> <span class="st">"Set"</span><span class="fu">,</span></span>
+<span id="cb6-75"><a href="#cb6-75"></a>      <span class="dt">"_label"</span><span class="fu">:</span> <span class="st">"Images of Self-Portraits of Van Gogh"</span></span>
+<span id="cb6-76"><a href="#cb6-76"></a>    <span class="fu">}</span></span>
+<span id="cb6-77"><a href="#cb6-77"></a>  <span class="ot">]</span><span class="fu">,</span></span>
+<span id="cb6-78"><a href="#cb6-78"></a>  <span class="dt">"access_point"</span><span class="fu">:</span> <span class="ot">[</span></span>
+<span id="cb6-79"><a href="#cb6-79"></a>    <span class="fu">{</span></span>
+<span id="cb6-80"><a href="#cb6-80"></a>      <span class="dt">"id"</span><span class="fu">:</span> <span class="st">"https://ids.lib.harvard.edu/ids/iiif/47174896/full/full/0/default.jpg"</span><span class="fu">,</span></span>
+<span id="cb6-81"><a href="#cb6-81"></a>      <span class="dt">"type"</span><span class="fu">:</span> <span class="st">"DigitalObject"</span></span>
+<span id="cb6-82"><a href="#cb6-82"></a>    <span class="fu">}</span></span>
+<span id="cb6-83"><a href="#cb6-83"></a>  <span class="ot">]</span><span class="fu">,</span></span>
+<span id="cb6-84"><a href="#cb6-84"></a>  <span class="dt">"digitally_shows"</span><span class="fu">:</span> <span class="ot">[</span></span>
+<span id="cb6-85"><a href="#cb6-85"></a>    <span class="fu">{</span></span>
+<span id="cb6-86"><a href="#cb6-86"></a>      <span class="dt">"type"</span><span class="fu">:</span> <span class="st">"VisualItem"</span><span class="fu">,</span></span>
+<span id="cb6-87"><a href="#cb6-87"></a>      <span class="dt">"_label"</span><span class="fu">:</span> <span class="st">"Visual Content of Self-Portrait of Van Gogh"</span></span>
+<span id="cb6-88"><a href="#cb6-88"></a>    <span class="fu">}</span></span>
+<span id="cb6-89"><a href="#cb6-89"></a>  <span class="ot">]</span><span class="fu">,</span></span>
+<span id="cb6-90"><a href="#cb6-90"></a>  <span class="dt">"format"</span><span class="fu">:</span> <span class="st">"image/jpeg"</span><span class="fu">,</span></span>
+<span id="cb6-91"><a href="#cb6-91"></a>  <span class="dt">"digitally_available_via"</span><span class="fu">:</span> <span class="ot">[</span></span>
+<span id="cb6-92"><a href="#cb6-92"></a>    <span class="fu">{</span></span>
+<span id="cb6-93"><a href="#cb6-93"></a>      <span class="dt">"type"</span><span class="fu">:</span> <span class="st">"DigitalService"</span><span class="fu">,</span></span>
+<span id="cb6-94"><a href="#cb6-94"></a>      <span class="dt">"_label"</span><span class="fu">:</span> <span class="st">"IIIF Service"</span><span class="fu">,</span></span>
+<span id="cb6-95"><a href="#cb6-95"></a>      <span class="dt">"access_point"</span><span class="fu">:</span> <span class="ot">[</span></span>
+<span id="cb6-96"><a href="#cb6-96"></a>        <span class="fu">{</span></span>
+<span id="cb6-97"><a href="#cb6-97"></a>          <span class="dt">"id"</span><span class="fu">:</span> <span class="st">"https://ids.lib.harvard.edu/ids/iiif/47174896"</span><span class="fu">,</span></span>
+<span id="cb6-98"><a href="#cb6-98"></a>          <span class="dt">"type"</span><span class="fu">:</span> <span class="st">"DigitalObject"</span></span>
+<span id="cb6-99"><a href="#cb6-99"></a>        <span class="fu">}</span></span>
+<span id="cb6-100"><a href="#cb6-100"></a>      <span class="ot">]</span><span class="fu">,</span></span>
+<span id="cb6-101"><a href="#cb6-101"></a>      <span class="dt">"conforms_to"</span><span class="fu">:</span> <span class="ot">[</span></span>
+<span id="cb6-102"><a href="#cb6-102"></a>        <span class="fu">{</span></span>
+<span id="cb6-103"><a href="#cb6-103"></a>          <span class="dt">"id"</span><span class="fu">:</span> <span class="st">"https://iiif.io/api/image/2/context.json"</span><span class="fu">,</span></span>
+<span id="cb6-104"><a href="#cb6-104"></a>          <span class="dt">"type"</span><span class="fu">:</span> <span class="st">"InformationObject"</span></span>
+<span id="cb6-105"><a href="#cb6-105"></a>        <span class="fu">}</span></span>
+<span id="cb6-106"><a href="#cb6-106"></a>      <span class="ot">]</span></span>
+<span id="cb6-107"><a href="#cb6-107"></a>    <span class="fu">}</span></span>
+<span id="cb6-108"><a href="#cb6-108"></a>  <span class="ot">]</span><span class="fu">,</span></span>
+<span id="cb6-109"><a href="#cb6-109"></a>  <span class="dt">"created_by"</span><span class="fu">:</span> <span class="fu">{</span></span>
+<span id="cb6-110"><a href="#cb6-110"></a>    <span class="dt">"type"</span><span class="fu">:</span> <span class="st">"Creation"</span><span class="fu">,</span></span>
+<span id="cb6-111"><a href="#cb6-111"></a>    <span class="dt">"carried_out_by"</span><span class="fu">:</span> <span class="ot">[</span></span>
+<span id="cb6-112"><a href="#cb6-112"></a>      <span class="fu">{</span></span>
+<span id="cb6-113"><a href="#cb6-113"></a>        <span class="dt">"id"</span><span class="fu">:</span> <span class="st">"https://linked.art/example/group/harvardartmuseums.org"</span><span class="fu">,</span></span>
+<span id="cb6-114"><a href="#cb6-114"></a>        <span class="dt">"type"</span><span class="fu">:</span> <span class="st">"Group"</span><span class="fu">,</span></span>
+<span id="cb6-115"><a href="#cb6-115"></a>        <span class="dt">"_label"</span><span class="fu">:</span> <span class="st">"Harvard Art Museums"</span></span>
+<span id="cb6-116"><a href="#cb6-116"></a>      <span class="fu">}</span></span>
+<span id="cb6-117"><a href="#cb6-117"></a>    <span class="ot">]</span><span class="fu">,</span></span>
+<span id="cb6-118"><a href="#cb6-118"></a>    <span class="dt">"used_specific_object"</span><span class="fu">:</span> <span class="ot">[</span></span>
+<span id="cb6-119"><a href="#cb6-119"></a>      <span class="fu">{</span></span>
+<span id="cb6-120"><a href="#cb6-120"></a>        <span class="dt">"id"</span><span class="fu">:</span> <span class="st">"https://harvardartmuseums.org/collections/object/299843"</span><span class="fu">,</span></span>
+<span id="cb6-121"><a href="#cb6-121"></a>        <span class="dt">"type"</span><span class="fu">:</span> <span class="st">"HumanMadeObject"</span><span class="fu">,</span></span>
+<span id="cb6-122"><a href="#cb6-122"></a>        <span class="dt">"_label"</span><span class="fu">:</span> <span class="st">"Self-Portrait of Van Gogh"</span></span>
+<span id="cb6-123"><a href="#cb6-123"></a>      <span class="fu">}</span></span>
+<span id="cb6-124"><a href="#cb6-124"></a>    <span class="ot">]</span></span>
+<span id="cb6-125"><a href="#cb6-125"></a>  <span class="fu">}</span></span>
+<span id="cb6-126"><a href="#cb6-126"></a><span class="fu">}</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+</div>
+</div>
+</section>
+<section id="references" class="level2">
+
+
+
+
+</section>
+
+<a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a><div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" role="doc-bibliography" id="quarto-bibliography"><h2 class="anchored quarto-appendix-heading">References</h2><div id="refs" class="references csl-bib-body hanging-indent" data-entry-spacing="0" data-line-spacing="2" role="list">
+<div id="ref-cornutRethinkingPhotoAlbum2026" class="csl-entry" role="listitem">
+Cornut, M., &amp; Raemy, J. A. (2026). Rethinking <span>Photo Album Representation Through IIIF</span>. <em>11th <span>International Conference</span> on <span>Digital Heritage</span> (<span>EuroMed</span> 2026)</em>. <a href="https://doi.org/10.48620/103225">https://doi.org/10.48620/103225</a>
+</div>
+<div id="ref-metcalfehurstLUXYaleCollections2023" class="csl-entry" role="listitem">
+Metcalfe Hurst, E. (2023). <span>LUX</span>: <span>Yale Collections Discovery</span>. <em>ARLIS/NA Multimedia &amp; Technology Reviews</em>, <em>2023</em>(4), 1–4. <a href="https://doi.org/10.17613/3hy1-pv45">https://doi.org/10.17613/3hy1-pv45</a>
+</div>
+<div id="ref-raemyEnablingParticipatoryData2023Poster" class="csl-entry" role="listitem">
+Raemy, J. A., Gray, T., Collinson, A., &amp; Page, K. R. (2023, July 12). Enabling <span>Participatory Data Perspectives</span> for <span>Image Archives</span> through a <span>Linked Art Workflow</span> (<span>Poster</span>). <em>Digital <span>Humanities</span> 2023 <span>Posters</span></em>. Digital <span>Humanities</span> 2023. <a href="https://doi.org/10.5281/zenodo.7878358">https://doi.org/10.5281/zenodo.7878358</a>
+</div>
+</div></section><section class="quarto-appendix-contents" id="quarto-reuse"><h2 class="anchored quarto-appendix-heading">Reuse</h2><div class="quarto-appendix-contents"><div><a rel="license" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></div></div></section></div></main> <!-- /main -->
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var nav = document.querySelector(".principle-nav");
+  if (!nav) return;
+  var here = location.pathname.replace(/index\.html$/, "");
+  nav.querySelectorAll("a").forEach(function (a) {
+    var u = new URL(a.getAttribute("href"), location.href);
+    if (u.pathname.replace(/index\.html$/, "") === here) { a.classList.add("active"); a.setAttribute("aria-current", "page"); }
+  });
+  var header = document.getElementById("quarto-header");
+  function place() { nav.style.top = (header ? Math.max(0, header.getBoundingClientRect().bottom) : 0) + "px"; }
+  window.addEventListener("scroll", place, { passive: true });
+  window.addEventListener("resize", place);
+  place();
+});
+</script>
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const a = window.document.createElement('a');
+      a.classList.add('top-right');
+      a.classList.add('quarto-color-scheme-toggle');
+      a.href = "";
+      a.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      a.appendChild(i);
+      window.document.body.appendChild(a);
+    }
+    setColorSchemeToggle(hasAlternateSentinel())
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/julsraemy\.ch\/intro-open-data");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+            // target, if specified
+            link.setAttribute("target", "_blank");
+            if (link.getAttribute("rel") === null) {
+              link.setAttribute("rel", "noopener");
+            }
+            // default icon
+            link.classList.add("external");
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+<nav class="page-navigation column-body">
+  <div class="nav-page nav-page-previous">
+      <a href="../../sections/principles/iiif.html" class="pagination-link" aria-label="International Image Interoperability Framework (IIIF)">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">International Image Interoperability Framework (IIIF)</span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="../../sections/platforms.html" class="pagination-link" aria-label="Open Data Platforms and Organisations">
+        <span class="nav-page-text">Open Data Platforms and Organisations</span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>Julien A. Raemy | Introduction to Open Data</p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    <div class="toc-actions d-sm-block d-md-none"><ul><li><a href="https://github.com/julsraemy/intro-open-data/edit/main/sections/principles/linked-art.qmd" class="toc-action"><i class="bi bi-github"></i>Edit this page</a></li><li><a href="https://github.com/julsraemy/intro-open-data/issues/new/choose" class="toc-action"><i class="bi empty"></i>Report an issue</a></li></ul></div></div>
+    <div class="nav-footer-right">
+<p>Content is published under a Creative Commons Attribution 4.0 International licence</p>
+</div>
+  </div>
+</footer>
+
+
+
+
+</body></html>

@@ -1,0 +1,66 @@
+---
+title: "Definitions"
+authors: 
+  - name: Julien A. Raemy
+    orcid: 0000-0002-4711-5759
+    email: julien.raemy@hesge.ch
+    affiliations:
+      - docuteam SA
+      - University of Bern
+date: "2025-01-19"
+date-modified: last-modified
+license: "CC BY"
+format:
+  html:
+    toc-depth: 3
+---
+
+::: {.principle-nav}
+[Overview](../characteristics.qmd)
+[Definitions](definitions.qmd)
+[History](history.qmd)
+[Typology](typology.qmd)
+[ORD & OGD](ord-ogd.qmd)
+[Licences](licences.qmd)
+[Technical Means](technical-means.qmd)
+:::
+
+## Open(ness)
+
+The term **Open(ness)** can be defined in the following complementary ways:
+
+1. **General Definition**:
+
+> Open means anyone can freely access, use, modify, and share for any purpose (subject, at most, to requirements that preserve provenance and openness).
+
+The Open Definition according to the [Open Knowledge Network](https://opendefinition.org/).
+
+2. **Principles of Openness**:
+    - **No limitations on access**: Accessibility must not depend on cost, authentication, or privileges (national, institutional, or otherwise).
+    - **Free and open**: Open knowledge should be shared freely, without cost or barriers.
+
+Derived from the Open Knowledge Foundation's principles and scholarly interpretations.
+
+&rarr; **Key takeaway**: Knowledge funded by public mandates must benefit the public without restrictions @scholgerLegalAspectsArts2023.
+
+## Data
+
+> Data at its most basic level as the absence of uniformity, whether in the real world or in some symbolic system. Only once such data have some recognisable structure and are given some meaning can they be considered information [@floridiInformationVeryShort2010].
+
+![](https://www.researchgate.net/profile/Luciano-Floridi/publication/257666827/figure/fig2/AS:392780774952979@1470657642732/Floridis-original-information-map-redrawn-based-on-Floridi-2011.png)
+
+[@chenAnalysisInformationVisualisation2013]
+
+## Metadata
+
+> Data whose purpose is to describe and give information about other data. [@oxfordenglishdictionaryMetadata2023]
+
+> (...) there is no fixed boundary between “data” and “metadata”, and that information viewed as data in one discipline may be metadata in another.  [@alterViewPointsData2023]
+
+## Open Data
+
+> Open data and content can be freely used, modified, and shared by anyone for any purpose.
+
+The Open Definition according to the [Open Knowledge Network](https://opendefinition.org/).
+
+## References

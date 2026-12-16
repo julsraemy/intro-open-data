@@ -1,12 +1,16 @@
 project:
   type: website
   output-dir: docs
+  pre-render: scripts/export-references.py
+  resources:
+    - references/intro-open-data.bib
+    - references/intro-open-data.ris
 
 bibliography: references/open-data.bib    
 
 website:
   title: "Introduction to Open Data"
-  favicon: android-chrome-512x512.png
+  favicon: favicon.svg
   open-graph: true
   twitter-card: true
   site-url: "https://julsraemy.ch/intro-open-data"
@@ -73,9 +77,31 @@ website:
   sidebar:
     - title: "Course Navigation"
       contents:
-        - sections/characteristics.qmd
-        - sections/movements.qmd
-        - sections/principles.qmd
+        - section: "Characteristics of Open Data"
+          href: sections/characteristics.qmd
+          contents:
+            - sections/characteristics/definitions.qmd
+            - sections/characteristics/history.qmd
+            - sections/characteristics/typology.qmd
+            - sections/characteristics/ord-ogd.qmd
+            - sections/characteristics/licences.qmd
+            - sections/characteristics/technical-means.qmd
+        - section: "Associated Movements"
+          href: sections/movements.qmd
+          contents:
+            - sections/movements/open-access.qmd
+            - sections/movements/open-science.qmd
+            - sections/movements/open-source.qmd
+        - section: "Associated Principles"
+          href: sections/principles.qmd
+          contents:
+            - sections/principles/fair.qmd
+            - sections/principles/care.qmd
+            - sections/principles/collections-as-data.qmd
+            - sections/principles/linked-data.qmd
+            - sections/principles/loud.qmd
+            - sections/principles/iiif.qmd
+            - sections/principles/linked-art.qmd
         - sections/platforms.qmd
         - sections/assessment.qmd
         - sections/techniques.qmd
@@ -89,7 +115,11 @@ format:
     theme: 
       light: flatly
       dark: darkly
-    css: styles/custom.scss
+    css:
+      - styles/custom.scss
+      - styles/showcase.css
+      - styles/site.css
+    include-after-body: styles/principle-nav.html
     code-line-numbers: true
     code-link: true
     code-fold: true

@@ -1,0 +1,37 @@
+/* Navbar: deep petrol blue, matching the padlock logo and favicon */
+#quarto-header .navbar {
+  background-color: #163a54 !important;
+  border-bottom: 3px solid #f6b93b;
+}
+#quarto-header .navbar-logo { max-height: 28px; margin-right: 0.15rem; }
+#quarto-header .navbar-title { font-weight: 600; letter-spacing: 0.01em; }
+
+/* Principle switcher (Associated Principles page) */
+.principle-nav {
+  position: sticky;
+  top: 0;
+  z-index: 900;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin: 0 0 1.5rem;
+  padding: 0.6rem 0.25rem;
+  background: var(--bs-body-bg);
+  border-bottom: 1px solid var(--bs-border-color);
+  transition: top 0.2s ease;
+}
+.principle-nav a {
+  padding: 0.25rem 0.8rem;
+  border-radius: 1rem;
+  border: 1px solid var(--bs-border-color);
+  font-size: 0.85rem;
+  text-decoration: none;
+  color: var(--bs-body-color);
+  white-space: nowrap;
+}
+.principle-nav a:hover { border-color: #163a54; }
+.principle-nav a.active { background: #163a54; border-color: #163a54; color: #fff; }
+[data-bs-theme="dark"] .principle-nav a:hover,
+[data-bs-theme="dark"] .principle-nav a.active { border-color: #f6b93b; }
+[data-bs-theme="dark"] .principle-nav a.active { background: #f6b93b; color: #163a54; }
+.principle-nav > p { display: contents; }

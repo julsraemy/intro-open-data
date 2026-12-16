@@ -1,0 +1,185 @@
+---
+title: "Licences"
+authors: 
+  - name: Julien A. Raemy
+    orcid: 0000-0002-4711-5759
+    email: julien.raemy@hesge.ch
+    affiliations:
+      - docuteam SA
+      - University of Bern
+date: "2025-01-19"
+date-modified: last-modified
+license: "CC BY"
+format:
+  html:
+    toc-depth: 3
+---
+
+::: {.principle-nav}
+[Overview](../characteristics.qmd)
+[Definitions](definitions.qmd)
+[History](history.qmd)
+[Typology](typology.qmd)
+[ORD & OGD](ord-ogd.qmd)
+[Licences](licences.qmd)
+[Technical Means](technical-means.qmd)
+:::
+
+## Copyright and Copyleft
+
+### Copyright
+- Grants creators exclusive rights to control use, reproduction, and distribution.
+- Designed to protect creators' economic interests; allows monetization of work.
+
+### Copyleft
+- Allows use, modification, and distribution with the condition of keeping works and derivatives open.
+- Promotes freedom, sharing of knowledge, and collaborative improvement.
+
+For further information about licences &rarr; Competence Center in Digital Law: <https://www.ccdigitallaw.ch/> 
+
+## Anglo-Saxon Copyright vs. European Author's Rights
+
+### Anglo-Saxon Copyright
+- Focuses on economic rights; treats copyright as transferable property.
+- Duration based on set years post-creation or author's life plus years.
+
+### European Author's Rights (_droit d'auteur / Urheberrecht_)
+- Emphasises moral rights alongside economic rights.
+- Grants inalienable moral rights to creators; duration includes lifetime plus post-death period (commonly 70 years).
+
+## Creative Commons (CC)
+
+- [![](https://julsraemy.ch/prezi/assets/cc-by.svg)](https://creativecommons.org/licenses/by/4.0/) CC BY 4.0: Attribution 
+- [![](https://julsraemy.ch/prezi/assets/cc-by-sa.svg)](https://creativecommons.org/licenses/by-sa/4.0/) CC BY-SA 4.0: Attribution, Share Alike
+- [![](https://julsraemy.ch/prezi/assets/cc-by-nd.svg)](https://creativecommons.org/licenses/by-nd/4.0/) CC BY-ND 4.0: Attribution, No Deritave Works
+- [![](https://julsraemy.ch/prezi/assets/cc-by-nc.svg)](https://creativecommons.org/licenses/by-nc/4.0/) CC BY-NC 4.0: Attribution, No Commercial Use
+- [![](https://julsraemy.ch/prezi/assets/cc-by-nc-sa.svg)](https://creativecommons.org/licenses/by-nc-sa/4.0/) CC BY-NC-SA 4.0: Attribution, No Commercial Use, Share Alike
+- [![](https://julsraemy.ch/prezi/assets/cc-by-nc-nd.svg)](https://creativecommons.org/licenses/by-nc-nd/4.0/) CC BY-NC-ND 4.0: Attribution, No Commercial Use, No Derivative Works
+- [![](https://julsraemy.ch/prezi/assets/cc0.svg)](https://creativecommons.org/public-domain/cc0/) Public Domain Dedication (CC0): No Rights Reserved
+- [![](https://julsraemy.ch/prezi/assets/cc-pdm.svg)](https://creativecommons.org/public-domain/pdm/) Public Domain Mark: No Known Copyright
+
+<https://creativecommons.org/>
+
+### Spectrum
+
+![](https://upload.wikimedia.org/wikipedia/commons/e/e1/Creative_commons_license_spectrum.svg)
+
+Creative commons license spectrum [@mjlCreativeCommonsLicense2020]
+
+## Rights Statements
+
+- 12 different rights statements that can be used by cultural heritage institutions
+- Three categories
+    - **In Copyright**: statements for works that are in copyright
+    - **No Copyright**: statements for works that are not in copyright
+    - **Other**: statements for works where the copyright status is unclear
+
+<https://rightsstatements.org/>
+
+## Public Domain and Copyfraud
+
+### Three People, Three Legal Situations
+
+In Switzerland, as in the EU, an author's works are protected until 70 years after their death. The same collection can therefore hold works with very different statuses:
+
+| Person | Status | Consequence |
+|---|---|---|
+| Isabelle Kaiser (1866-1925), [Q118108](https://www.wikidata.org/entity/Q118108) | Public domain | The work can be reused freely |
+| Jean-Louis Kuffer (1947-), [Q3166832](https://www.wikidata.org/entity/Q3166832) | In copyright | Open metadata, restricted images |
+| Meret Oppenheim (1913-1985), [Q61594](https://www.wikidata.org/entity/Q61594) | In copyright until 2055 | Very well documented works, few reusable images |
+
+### Copyfraud
+
+**Copyfraud** is claiming copyright over content that belongs to the public domain [@mazzoneCopyfraud2006]. For example:
+
+- "© Museum X" notices on faithful reproductions of public domain works
+- Terms of use that restrict a reuse the law allows
+
+In the EU, reproductions of public domain works of visual art are not protected, unless the reproduction is itself an original creation ([Directive 2019/790](https://eur-lex.europa.eu/eli/dir/2019/790/oj), Art. 14). Switzerland is not bound by the directive, and since 2020 Swiss law also protects photographs without individual character ([CopA](https://www.fedlex.admin.ch/eli/cc/1993/1798_1798_1798/en), Art. 2 para. 3^bis^), which makes the status of faithful reproductions less clear-cut.
+
+::: {.callout-tip}
+## Your turn
+Look at a record such as this one from the [Carnegie Museum of Art](https://collection.carnegieart.org/objects/21c30ae4-b135-4d61-aec9-7f78286ce114): the work, its legal status, the notice displayed. Do they match?
+:::
+
+### Machine-Readable Rights
+
+A licence only helps reuse at scale if machines can read it. In a IIIF Manifest (Presentation API 3.0), for instance:
+
+```json
+"rights": "http://creativecommons.org/publicdomain/mark/1.0/",
+"requiredStatement": {
+  "label": { "en": [ "Attribution" ] },
+  "value": { "en": [ "Zentralbibliothek Zürich, CFM K 955, via e-rara" ] }
+}
+```
+
+- `rights`: a URI from [Creative Commons](https://creativecommons.org/) or [RightsStatements.org](https://rightsstatements.org/)
+- `requiredStatement`: the text that must be displayed with the resource
+
+The real e-rara Manifest of Isabelle Kaiser's book does not (yet) express its terms of use in a machine-readable way: a person can read them on the website, a script cannot. See the [IIIF page](../principles/iiif.qmd) for more on Manifests.
+
+## Open Data Commons Open Database License (ODbL)
+
+- Copyleft licence
+- Attribution and Share-Alike for Data/Databases
+
+<https://opendatacommons.org/licenses/odbl/>
+
+ODbL is somewhat equivalent to CC BY-SA [@santosDonneesRechercheCadre2020]. 
+
+## Public Domain Dedication and License (PDDL)
+
+- The PDDL places the data(base) in the public domain (waiving all rights)
+
+<https://opendatacommons.org/licenses/pddl/>
+
+## Licences for software
+
+- GNU General Public License (GPL)
+- GNU Affero General Public License (AGPL)
+- Mozilla Public License (MPL)
+- MIT License
+- Apache License
+
+And others... &rarr; see for instance <https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/licensing-a-repository>
+
+## Responsable AI Licenses (RAIL)
+
+Responsible AI Licenses (RAIL) are a class of licenses designed to encourage the responsible use of an AI artifact being licensed by including a set of use restrictions applied to AI artifact. RAILs can be more or less restrictive depending on the aims of the licensor. For instance, a license can be RAIL while being a proprietary license, or a license just allowing the use of the AI feature for research purposes and without allowing distribution of derivative versions. 
+
+In contrast, Open & Responsible AI Licenses (OpenRAIL) are a subclass of RAIL licenses that permit free-of-charge open access and re-use of AI artifacts for commercial purposes, while including usage restrictions. Note that usage restrictions in RAIL Licenses also apply to any derivatives of AI artifact. 
+
+RAILs can be used to license data (D), Apps (A), models (M), and source code (S). depending on the AI feature(s) you are licensing, you will add suffix D, A, M, or S
+
+![](https://images.squarespace-cdn.com/content/v1/5c2a6d5c45776e85d1482a7e/75c3197e-0305-4b25-9290-24691ed073b3/AIPubsLicense.png?format=2500w)
+
+- Responsible AI Pubs Licenses
+  - AIPubs Open RAIL-S
+  - AIPubs Open RAIL-M
+  - AIPubs Research-Use RAIL-S
+  - AIPubs Research-Use RAIL-M
+- Responsible AI End-User License (RAIL-A License)
+- Responsible AI Source Code License (Open RAIL-S License)
+- BigScience Open RAIL-M License (Open RAIL-M License)
+
+<https://www.licenses.ai/>
+
+## I Hate AI License (IHAIL)
+
+- Based on CC BY 4.0
+- It prohibits the use of the material with Artifical Intelligence (AI) technologies while allowing sharing, adaptation, and commercial use under certain terms.
+
+<https://ihateailicense.eu/>
+
+## Recommendations for Open (Research) Data
+
+@santosDonneesRechercheCadre2020 suggests assigning Creative Commons licenses to open datasets in the following order of preference:
+
+1. [![](https://julsraemy.ch/prezi/assets/cc0.svg)](https://creativecommons.org/public-domain/cc0/) **CC0** (to the fullest extent allowed by law, as a complete waiver is not feasible under Swiss regulations) 
+2. [![](https://julsraemy.ch/prezi/assets/cc-by.svg)](https://creativecommons.org/licenses/by/4.0/) CC BY 4.0
+3. [![](https://julsraemy.ch/prezi/assets/cc-by-sa.svg)](https://creativecommons.org/licenses/by-sa/4.0/) CC BY-SA 4.0
+
+![](https://julsraemy.ch/prezi/assets/santos-arbre.svg)
+
+## References

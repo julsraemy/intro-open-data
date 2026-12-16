@@ -1,0 +1,65 @@
+---
+title: "CARE Principles for Indigenous Data Governance"
+authors: 
+  - name: Julien A. Raemy
+    orcid: 0000-0002-4711-5759
+    email: julien.raemy@hesge.ch
+    affiliations:
+      - docuteam SA
+      - University of Bern
+date: "2025-01-30"
+date-modified: last-modified
+license: "CC BY"
+format:
+  html:
+    toc-depth: 3
+    other-links:
+      - text: "CARE Principles"
+        href: https://www.gida-global.org/careprinciples
+---
+
+::: {.principle-nav}
+[Overview](../principles.qmd)
+[FAIR](fair.qmd)
+[CARE](care.qmd)
+[Collections as Data](collections-as-data.qmd)
+[Linked Data](linked-data.qmd)
+[LOUD](loud.qmd)
+[IIIF](iiif.qmd)
+[Linked Art](linked-art.qmd)
+:::
+
+![Be FAIR and CARE](https://images.squarespace-cdn.com/content/v1/5d3799de845604000199cd24/1567592451970-2R8XFL670QNMAGDRV7ED/Be+FAIR+and+CARE.png)
+
+@carrollCAREPrinciplesIndigenous2020
+
+## Collective Benefit
+- C1. For inclusive development and innovation
+- C2. For improved governance and citizen engagement
+- C3. For equitable outcomes
+
+## Authority to Control
+
+- A1. Recognizing rights and interests 
+- A2. Data for governance
+- A3. Governance of data
+
+## Responsibility
+
+- R1. For positive relationships
+- R2. For expanding capability and capacity
+- R3. For Indigenous languages and worldviews
+
+## Ethics
+
+- E1. For minimizing harm and maximizing benefit
+- E2. For justice
+- E3. For future use
+
+## CARE and FAIR
+
+![](https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41597-021-00892-0/MediaObjects/41597_2021_892_Fig2_HTML.png)
+
+@carrollOperationalizingCAREFAIR2021
+
+## References

@@ -86,7 +86,7 @@ div.csl-indent {
 <script src="../site_libs/quarto-search/fuse.min.js"></script>
 <script src="../site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="../">
-<link href="../android-chrome-512x512.png" rel="icon" type="image/png">
+<link href="../favicon.svg" rel="icon" type="image/svg+xml">
 <script src="../site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
 <script src="../site_libs/quarto-html/axe/axe-check.js" type="module"></script>
@@ -132,6 +132,8 @@ div.csl-indent {
 
 
 <link rel="stylesheet" href="../styles/custom.scss">
+<link rel="stylesheet" href="../styles/showcase.css">
+<link rel="stylesheet" href="../styles/site.css">
 <meta property="og:title" content="Swiss Public Transportation Data – Introduction to Open Data">
 <meta property="og:description" content="Analysis of SBB’s Open Data Usage in Third-Party Applications">
 <meta property="og:image" content="https://julsraemy.ch/intro-open-data/assignments/dashboard.png">
@@ -819,6 +821,22 @@ Gassert, H. (2017, February 28). <em><span>SBB</span> open data plattform - open
 ODPCH. (n.d.). <em>General terms of use for the swiss public transport data defined as open data</em>. Retrieved March 10, 2025, from <a href="https://opentransportdata.swiss/en/terms-of-use/">https://opentransportdata.swiss/en/terms-of-use/</a>
 </div>
 </div></section><section class="quarto-appendix-contents" id="quarto-reuse"><h2 class="anchored quarto-appendix-heading">Reuse</h2><div class="quarto-appendix-contents"><div><a rel="license" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></div></div></section></div></main> <!-- /main -->
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var nav = document.querySelector(".principle-nav");
+  if (!nav) return;
+  var here = location.pathname.replace(/index\.html$/, "");
+  nav.querySelectorAll("a").forEach(function (a) {
+    var u = new URL(a.getAttribute("href"), location.href);
+    if (u.pathname.replace(/index\.html$/, "") === here) { a.classList.add("active"); a.setAttribute("aria-current", "page"); }
+  });
+  var header = document.getElementById("quarto-header");
+  function place() { nav.style.top = (header ? Math.max(0, header.getBoundingClientRect().bottom) : 0) + "px"; }
+  window.addEventListener("scroll", place, { passive: true });
+  window.addEventListener("resize", place);
+  place();
+});
+</script>
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     // Ensure there is a toggle, if there isn't float one in the top right

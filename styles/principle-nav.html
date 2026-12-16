@@ -1,0 +1,16 @@
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var nav = document.querySelector(".principle-nav");
+  if (!nav) return;
+  var here = location.pathname.replace(/index\.html$/, "");
+  nav.querySelectorAll("a").forEach(function (a) {
+    var u = new URL(a.getAttribute("href"), location.href);
+    if (u.pathname.replace(/index\.html$/, "") === here) { a.classList.add("active"); a.setAttribute("aria-current", "page"); }
+  });
+  var header = document.getElementById("quarto-header");
+  function place() { nav.style.top = (header ? Math.max(0, header.getBoundingClientRect().bottom) : 0) + "px"; }
+  window.addEventListener("scroll", place, { passive: true });
+  window.addEventListener("resize", place);
+  place();
+});
+</script>

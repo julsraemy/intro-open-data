@@ -1,0 +1,111 @@
+---
+title: "Linked Open Usable Data (LOUD)"
+authors: 
+  - name: Julien A. Raemy
+    orcid: 0000-0002-4711-5759
+    email: julien.raemy@hesge.ch
+    affiliations:
+      - docuteam SA
+      - University of Bern
+date: "2025-01-30"
+date-modified: last-modified
+license: "CC BY"
+format:
+  html:
+    toc-depth: 3
+    other-links:
+      - text: "Linked Open Usable Data (LOUD)"
+        href: https://linked.art/loud
+      - text: "Web Annotation Data Model"
+        href: https://www.w3.org/TR/annotation-model/
+---
+
+::: {.principle-nav}
+[Overview](../principles.qmd)
+[FAIR](fair.qmd)
+[CARE](care.qmd)
+[Collections as Data](collections-as-data.qmd)
+[Linked Data](linked-data.qmd)
+[LOUD](loud.qmd)
+[IIIF](iiif.qmd)
+[Linked Art](linked-art.qmd)
+:::
+
+The concept of LOUD extends LOD by emphasising not just the openness and interlinking of data but also its usability.
+
+- The term was coined by Robert Sanderson [-@sandersonShoutItOut2018;-@sandersonKeynoteStandardsCommunities2019] who has been involved in the conception and maintenance of web standards, mainly in the cultural heritage field. 
+- LOUD's goal is to achieve the Semantic Web's intent on a global scale in a usable fashion by leveraging community-driven and JSON-LD-based specifications.
+- It has five main design principles to make the data more easily accessible to software developers, who play a key role in interacting with the data and building software and services on top of it, and to some extent to academics. 
+
+## LOUD Design Principles
+
+- The right Abstraction for the audience
+- Few Barriers to entry
+- Comprehensible by introspection
+- Documentation with working examples
+- Few Exceptions, instead many consistent patterns
+
+<https://linked.art/loud/>
+
+**The principles in practice**, illustrated with IIIF:
+
+| Principle | Example |
+|---|---|
+| Abstraction | The Manifest describes what to display, not the full semantics of the object |
+| Barriers | An image is manipulated with a URL, in a plain web browser |
+| Introspection | `"type": "Manifest"`, `"label"`, `"items"`: the JSON reads almost like text |
+| Documentation | The [IIIF Cookbook](https://iiif.io/api/cookbook/): recipes tested in several viewers |
+| Exceptions | Collection → Manifest → Canvas → Annotation: the same pattern at every level |
+
+## LOUD Standards/Communities
+
+- [International Image Interoperability Framework (IIIF)](iiif.qmd)
+- [W3C Web Annotation Data Model](#web-annotation-data-model) (below)
+- [Linked Art](linked-art.qmd)
+
+The IIIF and Linked Art communities are built on a synergy of social and technical integration, with a strong focus on usability. They are unified by shared expertise and leadership, fostering collaboration across technical boundaries. These communities prioritise inclusivity and diversity of participation, ensuring that a wide range of perspectives contribute to their work. Openness and friendliness are core values, along with a strong commitment to transparency in processes and decision-making. To facilitate engagement and knowledge sharing, they organise both online and face-to-face meetings to strengthen connections across the community.
+
+[see @newburyLOUDLinkedOpen2018; @raemyCharacterisingIIIFLinked2023]
+
+
+
+## Web Annotation Data Model
+
+The Web Annotation Data Model, standardized by the World Wide Web Consortium (W3C) in 2017, provides an extensible and interoperable framework for creating and sharing annotations across different platforms. It supports a wide range of use cases, from simple annotations to linking content with multimedia data points. It leverages JSON-LD for serialization, enabling integration with the web’s structured data ecosystem while following Linked Data principles [see @haslhoferOpenAnnotationCollaboration2011; @sandersonDesigningW3COpen2013].
+
+The model follows a three-part structure:
+- **Target**: The resource being annotated.
+- **Body**: The annotation content (text, image, media, etc.).
+- **Annotation**: The entity linking the body and target.
+
+This model ensures compatibility with web architecture and facilitates cross-platform sharing of annotations.
+
+![](https://julsraemy.ch/prezi/assets/anno-model.png)
+
+**The Web Annotation Data Model in a IIIF setting**
+
+```json
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://iiif.io/api/cookbook/recipe/0269-embedded-or-referenced-annotations/annotationpage.json",
+  "type": "AnnotationPage",
+  "items": [
+    {
+      "id": "https://iiif.io/api/cookbook/recipe/0269-embedded-or-referenced-annotations/canvas-1/annopage-2/anno-1",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "language": "de",
+        "format": "text/plain",
+        "value": "Göttinger Marktplatz mit Gänseliesel Brunnen"
+      },
+      "target": "https://iiif.io/api/cookbook/recipe/0269-embedded-or-referenced-annotations/canvas-1"
+    }
+  ]
+}
+```
+
+Source: [IIIF Cookbook, Embedded or referenced Annotations](https://iiif.io/api/cookbook/recipe/0269-embedded-or-referenced-annotations/)
+
+## References

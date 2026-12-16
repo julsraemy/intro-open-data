@@ -1,0 +1,393 @@
+---
+title: "Linked Art"
+authors: 
+  - name: Julien A. Raemy
+    orcid: 0000-0002-4711-5759
+    email: julien.raemy@hesge.ch
+    affiliations:
+      - docuteam SA
+      - University of Bern
+date: "2025-01-30"
+date-modified: last-modified
+license: "CC BY"
+format:
+  html:
+    toc-depth: 3
+    other-links:
+      - text: "Linked Art"
+        href: https://linked.art
+      - text: "LUX: Yale Collections Discovery"
+        href: https://lux.collections.yale.edu/
+---
+
+::: {.principle-nav}
+[Overview](../principles.qmd)
+[FAIR](fair.qmd)
+[CARE](care.qmd)
+[Collections as Data](collections-as-data.qmd)
+[Linked Data](linked-data.qmd)
+[LOUD](loud.qmd)
+[IIIF](iiif.qmd)
+[Linked Art](linked-art.qmd)
+:::
+
+![Linked Art Logo](https://julsraemy.ch/prezi/assets/Linked_Art_logo.png){width=360}
+
+Linked Art is a community and a CIDOC (_ICOM International Committee for Documentation_) Working Group collaborating to define a metadata application profile for describing cultural heritage, and the technical means for conveniently interacting with it (the API). Where IIIF is about **showing** an object, Linked Art is about **describing** it: who made it, when, where, what it is made of, who owns it, what it depicts.
+
+<https://linked.art>
+
+## Community
+
+![Linked Art editorial meeting and outreach event in Amsterdam (2023)](https://julsraemy.ch/prezi/assets/linked-art-rijks-2023.jpeg)
+
+Linked Art is an open community initiative where participants collaborate under a shared code of conduct. Ways to engage include attending events, joining the [discussion group](https://groups.google.com/forum/#!forum/linked-art), participating in the Slack workspace, or contributing to discussions on [GitHub](https://github.com/linked-art/linked.art/issues).
+
+A wide range of institutions contribute to Linked Art, including **The Metropolitan Museum of Art**, **J. Paul Getty Trust**, **Yale University**, **Smithsonian Institution**, **Europeana**, **Canadian Heritage Information Network (CHIN)**, **Oxford University**, **Victoria and Albert Museum**, **Rijksmuseum**, **The Frick Collection**, **Museum of Modern Art (MoMA)**, and many more. Since 2019, an editorial board has overseen Linked Art, ensuring diverse representation across institutions and disciplines.
+
+## Data Model
+
+| Level | Linked Art |
+|---|---|
+| **Conceptual Model** | [CIDOC Conceptual Reference Model](https://www.cidoc-crm.org/) (CRM) |
+| **Ontology** | [RDF encoding of CRM 7.1](https://www.cidoc-crm.org/html/cidoc_crm_v7.1.2.html), plus a few extensions |
+| **Vocabulary** | [Getty Vocabularies](https://www.getty.edu/research/tools/vocabularies/), mainly the Art & Architecture Thesaurus (AAT), the Thesaurus of Geographic Names (TGN) and the Union List of Artist Names (ULAN), but also Wikidata, GND, etc. |
+| **Profile** | Object-based cultural heritage (mainly art museum oriented) |
+| **API** | [JSON-LD 1.1](https://www.w3.org/TR/json-ld11/), following REST (representational state transfer) and web patterns |
+
+![](https://julsraemy.ch/prezi/assets/la-overview.svg)
+
+**Linked Art from 50k feet**
+
+![](https://julsraemy.ch/prezi/assets/linkedart_50k_feet.svg)
+
+@raemyEnablingParticipatoryData2023Poster
+
+## A Worked Example: Isabelle Kaiser
+
+Let us describe the book we opened in a IIIF viewer on the [IIIF page](iiif.qmd#iiif-in-switzerland): _Sous les étoiles_, poems by the Swiss writer Isabelle Kaiser (1866-1925), in the copy held by the Zentralbibliothek Zürich. Linked Art separates the **person**, the **text** (the work, which could be printed many times) and the **physical copy**.
+
+![Simplified view. Colours follow the diagrams of linked.art: people and groups in pink, physical object in brown, text in yellow, digital in light blue, events in blue, vocabularies in orange.](https://julsraemy.ch/prezi/assets/la-kaiser-graph.svg)
+
+::: {.panel-tabset}
+## The person
+
+```json
+{
+  "@context": "https://linked.art/ns/v1/linked-art.json",
+  "id": "https://example.org/person/kaiser",
+  "type": "Person",
+  "_label": "Isabelle Kaiser",
+  "identified_by": [
+    {
+      "type": "Name",
+      "content": "Isabelle Kaiser",
+      "classified_as": [
+        { "id": "http://vocab.getty.edu/aat/300404670", "type": "Type", "_label": "Primary Name" }
+      ]
+    }
+  ],
+  "equivalent": [
+    { "id": "http://www.wikidata.org/entity/Q118108", "type": "Person" },
+    { "id": "https://d-nb.info/gnd/116026650", "type": "Person" }
+  ],
+  "born": {
+    "type": "Birth",
+    "timespan": {
+      "type": "TimeSpan",
+      "begin_of_the_begin": "1866-10-01T00:00:00Z",
+      "end_of_the_end": "1866-10-02T23:59:59Z"
+    },
+    "took_place_at": [
+      { "id": "http://www.wikidata.org/entity/Q69140", "type": "Place", "_label": "Beckenried" }
+    ]
+  }
+}
+```
+
+The `equivalent` property links the person to [Wikidata](https://www.wikidata.org/wiki/Q118108) and the [GND](https://d-nb.info/gnd/116026650). Model: <https://linked.art/model/actor/>
+
+## The text
+
+```json
+{
+  "@context": "https://linked.art/ns/v1/linked-art.json",
+  "id": "https://example.org/text/sous-les-etoiles",
+  "type": "LinguisticObject",
+  "_label": "Sous les étoiles : poésies",
+  "classified_as": [
+    { "id": "http://vocab.getty.edu/aat/300055931", "type": "Type", "_label": "Poetry" }
+  ],
+  "language": [
+    { "id": "http://vocab.getty.edu/aat/300388306", "type": "Language", "_label": "French" }
+  ],
+  "created_by": {
+    "type": "Creation",
+    "carried_out_by": [
+      { "id": "https://example.org/person/kaiser", "type": "Person", "_label": "Isabelle Kaiser" }
+    ]
+  }
+}
+```
+
+Model: <https://linked.art/model/document/>
+
+## The copy
+
+```json
+{
+  "@context": "https://linked.art/ns/v1/linked-art.json",
+  "id": "https://example.org/object/zb-cfm-k-955",
+  "type": "HumanMadeObject",
+  "_label": "Sous les étoiles (ZB Zürich, CFM K 955)",
+  "classified_as": [
+    { "id": "http://vocab.getty.edu/aat/300028051", "type": "Type", "_label": "Books" }
+  ],
+  "identified_by": [
+    {
+      "type": "Identifier",
+      "content": "CFM K 955",
+      "classified_as": [
+        { "id": "http://vocab.getty.edu/aat/300311706", "type": "Type", "_label": "Call Number" }
+      ]
+    }
+  ],
+  "carries": [
+    { "id": "https://example.org/text/sous-les-etoiles", "type": "LinguisticObject", "_label": "Sous les étoiles : poésies" }
+  ],
+  "current_owner": [
+    { "id": "http://www.wikidata.org/entity/Q190260", "type": "Group", "_label": "Zentralbibliothek Zürich" }
+  ]
+}
+```
+
+Model: <https://linked.art/model/object/>
+:::
+
+_Illustrative examples (URIs on `example.org`), based on Wikidata and the GND._
+
+## Linking Description and Presentation
+
+Linked Art and IIIF are designed to work together, with links in both directions.
+
+![Simplified view of the pattern described in https://linked.art/model/digital/, applied to the ZB copy and its digitisation on e-rara](https://julsraemy.ch/prezi/assets/la-iiif-kaiser.svg)
+
+::: {.panel-tabset}
+## Linked Art → IIIF Manifest
+
+```json
+{
+  "@context": "https://linked.art/ns/v1/linked-art.json",
+  "id": "https://example.org/object/zb-cfm-k-955",
+  "type": "HumanMadeObject",
+  "_label": "Sous les étoiles (ZB Zürich, CFM K 955)",
+  "subject_of": [
+    {
+      "type": "LinguisticObject",
+      "digitally_carried_by": [
+        {
+          "type": "DigitalObject",
+          "access_point": [
+            { "id": "https://www.e-rara.ch/i3f/v20/30561631/manifest", "type": "DigitalObject" }
+          ],
+          "conforms_to": [
+            { "id": "http://iiif.io/api/presentation/", "type": "InformationObject" }
+          ],
+          "format": "application/ld+json;profile='http://iiif.io/api/presentation/2/context.json'"
+        }
+      ]
+    }
+  ]
+}
+```
+
+The description points to the Manifest with `subject_of`. Model: <https://linked.art/model/digital/>
+
+## IIIF Manifest → Linked Art
+
+```json
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://example.org/iiif/sous-les-etoiles/manifest",
+  "type": "Manifest",
+  "label": { "fr": [ "Sous les étoiles : poésies" ] },
+  "seeAlso": [
+    {
+      "id": "https://example.org/object/zb-cfm-k-955",
+      "type": "Dataset",
+      "label": { "fr": [ "Description Linked Art" ] },
+      "format": "application/ld+json",
+      "profile": "https://linked.art/ns/terms"
+    }
+  ],
+  "items": [ ]
+}
+```
+
+The Manifest points to the semantic description with `seeAlso`. Recipe: <https://iiif.io/api/cookbook/recipe/0053-seeAlso/>
+:::
+
+![Linked Art Digital Integration (with IIIF)](https://julsraemy.ch/prezi/assets/IIIF-LA.svg)
+
+## Linked Art in Practice
+
+:::: {.showcase-grid}
+::: {.showcase-card}
+<video src="https://julsraemy.ch/prezi/assets/lux-demo.mp4" controls loop muted playsinline></video>
+
+::: {.card-body}
+LUX: Yale Collections Discovery
+
+Unified access to more than 42 million resources from Yale's museums, archives and libraries, built on Linked Art and IIIF [@metcalfehurstLUXYaleCollections2023]. Every record is also available as Linked Art JSON-LD.
+
+[HTML](https://lux.collections.yale.edu/view/object/a6b227ab-ce9c-49af-bcc4-0d2c7b63ced3) · [Linked Art](https://lux.collections.yale.edu/data/object/a6b227ab-ce9c-49af-bcc4-0d2c7b63ced3)
+:::
+:::
+
+::: {.showcase-card}
+![](https://julsraemy.ch/prezi/assets/euromed2026/iiif-photoalbum-workflow.svg){fig-alt="Workflow from a spreadsheet to IIIF Manifests and a Linked Art description"}
+
+::: {.card-body}
+A Swiss photo album, IIIF ↔ Linked Art
+
+The Manifests of a 1926-1928 album link to its [Linked Art description](https://julsraemy.ch/hostiiing/objects/SGV_10A_00031.json) with `seeAlso`, which links back to the three Manifests with `subject_of`. A spreadsheet filled in by curators is enough: the rest is generated and validated [@cornutRethinkingPhotoAlbum2026].
+
+[iiif-photoalbum](https://github.com/Participatory-Image-Archives/iiif-photoalbum)
+:::
+:::
+::::
+
+::: {.callout-note collapse="true"}
+## Example: a Linked Art Digital Object (Harvard Art Museums)
+
+```json
+{
+  "@context": "https://linked.art/ns/v1/linked-art.json",
+  "id": "https://linked.art/example/digital/0",
+  "type": "DigitalObject",
+  "_label": "Digital Image of Self-Portrait of Van Gogh",
+  "classified_as": [
+    {
+      "id": "http://vocab.getty.edu/aat/300215302",
+      "type": "Type",
+      "_label": "Digital Image"
+    }
+  ],
+  "identified_by": [
+    {
+      "type": "Name",
+      "content": "Self-Portrait Dedicated to Paul Gauguin"
+    },
+    {
+      "type": "Identifier",
+      "classified_as": [
+        {
+          "id": "http://vocab.getty.edu/aat/300404621",
+          "type": "Type",
+          "_label": "Owner-Assigned Number"
+        }
+      ],
+      "content": "47174896"
+    }
+  ],
+  "dimension": [
+    {
+      "type": "Dimension",
+      "classified_as": [
+        {
+          "id": "http://vocab.getty.edu/aat/300055644",
+          "type": "Type",
+          "_label": "Height"
+        }
+      ],
+      "value": 2550,
+      "unit": {
+        "id": "http://vocab.getty.edu/aat/300266190",
+        "type": "MeasurementUnit",
+        "_label": "pixels"
+      }
+    },
+    {
+      "type": "Dimension",
+      "classified_as": [
+        {
+          "id": "http://vocab.getty.edu/aat/300055647",
+          "type": "Type",
+          "_label": "Width"
+        }
+      ],
+      "value": 2087,
+      "unit": {
+        "id": "http://vocab.getty.edu/aat/300266190",
+        "type": "MeasurementUnit",
+        "_label": "pixels"
+      }
+    }
+  ],
+  "part_of": [
+    {
+      "id": "https://iiif.harvardartmuseums.org/manifests/object/299843",
+      "type": "DigitalObject",
+      "_label": "IIIF Manifest"
+    }
+  ],
+  "member_of": [
+    {
+      "id": "https://linked.art/example/set/0",
+      "type": "Set",
+      "_label": "Images of Self-Portraits of Van Gogh"
+    }
+  ],
+  "access_point": [
+    {
+      "id": "https://ids.lib.harvard.edu/ids/iiif/47174896/full/full/0/default.jpg",
+      "type": "DigitalObject"
+    }
+  ],
+  "digitally_shows": [
+    {
+      "type": "VisualItem",
+      "_label": "Visual Content of Self-Portrait of Van Gogh"
+    }
+  ],
+  "format": "image/jpeg",
+  "digitally_available_via": [
+    {
+      "type": "DigitalService",
+      "_label": "IIIF Service",
+      "access_point": [
+        {
+          "id": "https://ids.lib.harvard.edu/ids/iiif/47174896",
+          "type": "DigitalObject"
+        }
+      ],
+      "conforms_to": [
+        {
+          "id": "https://iiif.io/api/image/2/context.json",
+          "type": "InformationObject"
+        }
+      ]
+    }
+  ],
+  "created_by": {
+    "type": "Creation",
+    "carried_out_by": [
+      {
+        "id": "https://linked.art/example/group/harvardartmuseums.org",
+        "type": "Group",
+        "_label": "Harvard Art Museums"
+      }
+    ],
+    "used_specific_object": [
+      {
+        "id": "https://harvardartmuseums.org/collections/object/299843",
+        "type": "HumanMadeObject",
+        "_label": "Self-Portrait of Van Gogh"
+      }
+    ]
+  }
+}
+```
+:::
+
+## References

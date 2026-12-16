@@ -1,0 +1,1407 @@
+TY  - JOUR
+ID  - alterViewPointsData2023
+TI  - View points on data points: A shared vocabulary for cross-domain conversations on data and metadata
+AU  - Alter, George
+AU  - Rizzolo, Flavio
+AU  - Schleidt, Kathi
+PY  - 2023
+DA  - 2023/03/30
+T2  - IASSIST Quarterly
+VL  - 47
+IS  - 1
+SP  - 1
+EP  - 39
+SN  - 2331-4141
+DO  - 10.29173/iq1051
+UR  - https://iassistquarterly.com/index.php/iassist/article/view/1051
+LA  - en-US
+AB  - Sharing data across scientific domains is often impeded by differences in the language used to describe data and metadata. We argue that disagreements over the boundary between data and metadata are a common source of confusion. Information appearing as data in one domain may be considered metadata in another domain, a process that we call “semantic transposition.” To promote greater understanding, we develop new terminology for describing how data and metadata are structured, and we show how it can be applied to a variety of widely used data formats. Our approach builds upon previous work, such as the Observations and Measurements (ISO 19156) data model. We rely on tools from the Data Documentation Initiative’s Cross Domain Integration (DDI-CDI) to illustrate how the same data can be represented in different ways, and how information considered data in one format can become metadata in another format.
+KW  - data interoperability
+KW  - data sharing
+KW  - metadata
+ER  -
+
+TY  - ELEC
+ID  - aymonLomasPlatformConfidential2024
+TI  - Lomas: A Platform for Confidential Analysis of Private Data
+AU  - Aymon, Damien
+AU  - Lam, Dan-Thuy
+AU  - Marti, Lancelot
+AU  - Maury-Laribière, Pauline
+AU  - Choirat, Christine
+AU  - Fondeville, Raphaël
+PY  - 2024
+DA  - 2024
+ET  - 1
+DO  - 10.48550/ARXIV.2406.17087
+UR  - https://arxiv.org/abs/2406.17087
+AB  - Public services collect massive volumes of data to fulfill their missions. These data fuel the generation of regional, national, and international statistics across various sectors. However, their immense potential remains largely untapped due to strict and legitimate privacy regulations. In this context, Lomas is a novel open-source platform designed to realize the full potential of the data held by public administrations. It enables authorized users, such as approved researchers and government analysts, to execute algorithms on confidential datasets without directly accessing the data. The Lomas platform is designed to operate within a trusted computing environment, such as governmental IT infrastructure. Authorized users access the platform remotely to submit their algorithms for execution on private datasets. Lomas executes these algorithms without revealing the data to the user and returns the results protected by Differential Privacy, a framework that introduces controlled noise to the results, rendering any attempt to extract identifiable information unreliable. Differential Privacy allows for the mathematical quantification and control of the risk of disclosure while allowing for a complete transparency regarding how data is protected and utilized. The contributions of this project will significantly transform how data held by public services are used, unlocking valuable insights from previously inaccessible data. Lomas empowers research, informing policy development, e.g., public health interventions, and driving innovation across sectors, all while upholding the highest data confidentiality standards.
+KW  - Cryptography and Security (cs.CR)
+KW  - FOS: Computer and information sciences
+ER  -
+
+TY  - ELEC
+ID  - beigelCartographiesInclusiveOpen2024
+TI  - Cartographies for an inclusive Open Science
+AU  - Beigel, Fernanda
+PY  - 2024
+DA  - 2024/10/31
+DO  - 10.1590/SciELOPreprints.10286
+UR  - https://preprints.scielo.org/index.php/scielo/preprint/view/10286
+LA  - en-US
+AB  - The Call for the STI Conference held in September 2024, in Berlin, argues that there is a variety of processes of openness among different communities and stakeholders which pose questions about the interaction of openness and closedness. It stimulates the participants to ask how much closedness is embedded in openness and vice versa and how to measure these intertwined phenomena. This keynote has been framed in these basic concerns and intends to advance towards the intersection with inclusiveness, considering that openness is necessary but not sufficient to achieve a more equitable and effective scholarly communication globally. In the convergence of field approach and structural heterogeneity, we build a conceptual framework to assess the combinations observed in the space of open science, and the stakeholders that represent forces towards inclusiveness or exclusiveness. Exploring the main indicators of inclusive openness, 7 cartographies are proposed for a global mapping and the discussion of the main issues at stake towards a just transition to open science: 1) a comparison between the distribution by country of repositories of published output and primary data repositories, 2) a mapping of the Current Information systems (CRIS) and their different developments at the national and institutional level, 3) a cartography of persistent identifiers of digital resources comparing DOI and ARK, 4) a cartography of persistent identifiers for active researchers (ORCID) by country and its weak representation of the national research communities, 5) a comparison of the coverage of identifiers of research organizations (ROR) with a national database of organizations, 6) a cartography of indexed journals with no-fee for publishing or reading and 7) a mapping of multilingualism in scholarly publishing, by platform. Finally, some study cases are discussed to show examples of the limited inclusiveness of the current state of open infrastructures and publishing platforms.
+KW  - cartographies
+KW  - commercial exclusiveness
+KW  - Inclusive open science
+KW  - multilingualism
+KW  - no-fee journals
+KW  - open infrastructures
+ER  -
+
+TY  - SLIDE
+ID  - beigelInclusiveOpenScience2025
+TI  - Towards an Inclusive Open Science
+AU  - Beigel, Fernanda
+PY  - 2025
+DA  - 2025/11/21
+T2  - Infoclio.ch Conference 2025: Open Science in History - From Enlightenment to Artificial Intelligence
+CY  - Bern, Switzerland
+ER  -
+
+TY  - ELEC
+ID  - berners-leeLinkedData2006
+TI  - Linked Data
+AU  - Berners-Lee, Tim
+PY  - 2006
+DA  - 2006/07/27
+PB  - W3C
+UR  - https://www.w3.org/DesignIssues/LinkedData.html
+ER  -
+
+TY  - ELEC
+ID  - berners-leeWorldWideWebExecutiveSummary1991
+TI  - WorldWideWeb - executive summary
+AU  - Berners-Lee, Tim
+PY  - 1991
+DA  - 1991/08/06
+PB  - archive.md
+UR  - https://archive.md/Lfopj
+ER  -
+
+TY  - JOUR
+ID  - candelaBrowsingLinkedOpen2024
+TI  - Browsing Linked Open Data in Cultural Heritage: A shareable visual configuration approach
+AU  - Candela, Gustavo
+PY  - 2024
+DA  - 2024/12/09
+T2  - Journal on Computing and Cultural Heritage
+SP  - 3707647
+SN  - 1556-4673, 1556-4711
+DO  - 10.1145/3707647
+UR  - https://dl.acm.org/doi/10.1145/3707647
+LA  - en-US
+AB  - Over the last decade Cultural Heritage (CH) organizations have been exploring new ways to make their content available and browsable using the Semantic Web and Linked Open Data (LOD). The objective of the present study was to introduce a framework to browse LOD in CH institutions using a shareable visual configuration approach. The framework was then applied to a selection of LOD repositories. Common features and best practices were identified. A detailed analysis, that can be useful for organizations interested in publishing and explore their datasets, is provided. Open issues requiring further work are outlined.
+ER  -
+
+TY  - JOUR
+ID  - candelaChecklistPublishCollections2023a
+TI  - A checklist to publish collections as data in GLAM institutions
+AU  - Candela, Gustavo
+AU  - Gabriëls, Nele
+AU  - Chambers, Sally
+AU  - Dobreva, Milena
+AU  - Ames, Sarah
+AU  - Ferriter, Meghan
+AU  - Fitzgerald, Neil
+AU  - Harbo, Victor
+AU  - Hofmann, Katrine
+AU  - Holownia, Olga
+AU  - Irollo, Alba
+AU  - Mahey, Mahendra
+AU  - Manchester, Eileen
+AU  - Pham, Thuy-An
+AU  - Potter, Abigail
+AU  - Van Keer, Ellen
+PY  - 2023
+DA  - 2023/01/01
+T2  - Global Knowledge, Memory and Communication
+VL  - ahead-of-print
+SN  - 2514-9342
+DO  - 10.1108/GKMC-06-2023-0195
+UR  - https://doi.org/10.1108/GKMC-06-2023-0195
+AB  - Purpose The purpose of this study is to offer a checklist that can be used for both creating and evaluating digital collections, which are also sometimes referred to as data sets as part of the collections as data movement, suitable for computational use. Design/methodology/approach The checklist was built by synthesising and analysing the results of relevant research literature, articles and studies and the issues and needs obtained in an observational study. The checklist was tested and applied both as a tool for assessing a selection of digital collections made available by galleries, libraries, archives and museums (GLAM) institutions as proof of concept and as a supporting tool for creating collections as data. Findings Over the past few years, there has been a growing interest in making available digital collections published by GLAM organisations for computational use. Based on previous work, the authors defined a methodology to build a checklist for the publication of Collections as data. The authors’ evaluation showed several examples of applications that can be useful to encourage other institutions to publish their digital collections for computational use. Originality/value While some work on making available digital collections suitable for computational use exists, giving particular attention to data quality, planning and experimentation, to the best of the authors’ knowledge, none of the work to date provides an easy-to-follow and robust checklist to publish collection data sets in GLAM institutions. This checklist intends to encourage small- and medium-sized institutions to adopt the collection as data principles in daily workflows following best practices and guidelines.
+KW  - Collections as data
+KW  - Data spaces
+KW  - Digital collections
+KW  - Digital libraries
+KW  - GLAM
+KW  - GLAM sector
+KW  - Metadata
+ER  -
+
+TY  - JOUR
+ID  - candelaPromotingComputationalAccess2025
+TI  - Promoting Computational Access to Digital Collections in the Nordic and Baltic Countries: An Icelandic Use Case
+AU  - Candela, Gustavo
+AU  - Holownia, Olga
+AU  - Odsbjerg, Max
+AU  - Cuper, Mirjam
+AU  - Gabriëls, Nele
+AU  - Hofmann, Katrine
+AU  - Gray, Edward J.
+AU  - Chambers, Sally
+AU  - Mahey, Mahendra
+PY  - 2025
+DA  - 2025/01/28
+T2  - Journal of Open Humanities Data
+VL  - 11
+SP  - 7
+SN  - 2059-481X
+DO  - 10.5334/johd.261
+UR  - http://openhumanitiesdata.metajnl.com/articles/10.5334/johd.261/
+LA  - en-US
+ER  -
+
+TY  - JOUR
+ID  - carrollCAREPrinciplesIndigenous2020
+TI  - The CARE Principles for Indigenous Data Governance
+AU  - Carroll, Stephanie Russo
+AU  - Garba, Ibrahim
+AU  - Figueroa-Rodríguez, Oscar L.
+AU  - Holbrook, Jarita
+AU  - Lovett, Raymond
+AU  - Materechera, Simeon
+AU  - Parsons, Mark
+AU  - Raseroka, Kay
+AU  - Rodriguez-Lonebear, Desi
+AU  - Rowe, Robyn
+AU  - Sara, Rodrigo
+AU  - Walker, Jennifer D.
+AU  - Anderson, Jane
+AU  - Hudson, Maui
+PY  - 2020
+DA  - 2020/11/04
+T2  - Data Science Journal
+VL  - 19
+IS  - 1
+SP  - 43
+SN  - 1683-1470
+DO  - 10.5334/dsj-2020-043
+UR  - https://datascience.codata.org/articles/10.5334/dsj-2020-043
+LA  - en-US
+AB  - Concerns about secondary use of data and limited opportunities for benefit-sharing have focused attention on the tension that Indigenous communities feel between (1) protecting Indigenous rights and interests in Indigenous data (including traditional knowledges) and (2) supporting open data, machine learning, broad data sharing, and big data initiatives. The International Indigenous Data Sovereignty Interest Group (within the Research Data Alliance) is a network of nation-state based Indigenous data sovereignty networks and individuals that developed the “CARE Principles for Indigenous Data Governance” (Collective Benefit, Authority to Control, Responsibility, and Ethics) in consultation with Indigenous Peoples, scholars, non-profit organizations, and governments. The CARE Principles are people– and purpose-oriented, reflecting the crucial role of data in advancing innovation, governance, and self-determination among Indigenous Peoples. The Principles complement the existing data-centric approach represented in the “FAIR Guiding Principles for scientific data management and stewardship” (Findable, Accessible, Interoperable, Reusable). The CARE Principles build upon earlier work by the Te Mana Raraunga Maori Data Sovereignty Network, US Indigenous Data Sovereignty Network, Maiam nayri Wingara Aboriginal and Torres Strait Islander Data Sovereignty Collective, and numerous Indigenous Peoples, nations, and communities. The goal is that stewards and other users of Indigenous data will “Be FAIR and CARE.” In this first formal publication of the CARE Principles, we articulate their rationale, describe their relation to the FAIR Principles, and present examples of their application.
+ER  -
+
+TY  - JOUR
+ID  - carrollOperationalizingCAREFAIR2021
+TI  - Operationalizing the CARE and FAIR Principles for Indigenous data futures
+AU  - Carroll, Stephanie Russo
+AU  - Herczog, Edit
+AU  - Hudson, Maui
+AU  - Russell, Keith
+AU  - Stall, Shelley
+PY  - 2021
+DA  - 2021/04/16
+T2  - Scientific Data
+VL  - 8
+IS  - 1
+SP  - 108
+SN  - 2052-4463
+DO  - 10.1038/s41597-021-00892-0
+UR  - https://www.nature.com/articles/s41597-021-00892-0
+LA  - en-US
+AB  - As big data, open data, and open science advance to increase access to complex and large datasets for innovation, discovery, and decision-making, Indigenous Peoples’ rights to control and access their data within these data environments remain limited. Operationalizing the FAIR Principles for scientific data with the CARE Principles for Indigenous Data Governance enhances machine actionability and brings people and purpose to the fore to resolve Indigenous Peoples’ rights to and interests in their data across the data lifecycle.
+KW  - Ethics
+KW  - Institutions
+KW  - Policy
+ER  -
+
+TY  - JOUR
+ID  - chenAnalysisInformationVisualisation2013
+TI  - An analysis of information visualisation
+AU  - Chen, Min
+AU  - Floridi, Luciano
+PY  - 2013
+DA  - 2013/11/01
+T2  - Synthese
+VL  - 190
+IS  - 16
+SP  - 3421
+EP  - 3438
+SN  - 1573-0964
+DO  - 10.1007/s11229-012-0183-y
+UR  - https://doi.org/10.1007/s11229-012-0183-y
+LA  - en-US
+AB  - Philosophers have relied on visual metaphors to analyse ideas and explain their theories at least since Plato. Descartes is famous for his system of axes, and Wittgenstein for his first design of truth table diagrams. Today, visualisation is a form of “computer-aided seeing” information in data. Hence, information is the fundamental “currency” exchanged through a visualisation pipeline. In this article, we examine the types of information that may occur at different stages of a general visualization pipeline. We do so from a quantitative and a qualitative perspective. The quantitative analysis is developed on the basis of Shannon’s information theory. The qualitative analysis is developed on the basis of Floridi’s taxonomy in the philosophy of information. We then discuss in detail how the condition of the “data processing inequality” can be broken in a visualisation pipeline. This theoretic finding underlines the usefulness and importance of visualisation in dealing with the increasing problem of data deluge. We show that the subject of visualisation should be studied using both qualitative and quantitative approaches, preferably in an interdisciplinary synergy between information theory and the philosophy of information.
+KW  - Information map
+KW  - Information theory
+KW  - Philosophy of information
+KW  - Visualisation
+ER  -
+
+TY  - RPRT
+ID  - concordatworkinggroupConcordatOpenResearch2016
+TI  - Concordat on Open Research Data
+AU  - Concordat Working Group
+PY  - 2016
+DA  - 2016/07/28
+PB  - UK Research and Innovation
+CY  - London, UK
+UR  - https://www.ukri.org/wp-content/uploads/2020/10/UKRI-020920-ConcordatonOpenResearchData.pdf
+ER  -
+
+TY  - STAT
+ID  - confederationsuisseLoiFederaleUtilisation2023
+TI  - Loi fédérale sur l’utilisation des moyens électroniques pour l’exécution des tâches des autorités (LMETA)
+AU  - Confédération suisse
+PY  - 2023
+DA  - 2023/03/17
+T2  - Confédération suisse. Secrétariat général DFF
+IS  - FF 2023 787
+UR  - https://fedlex.data.admin.ch/eli/fga/2023/787
+LA  - fr-FR
+ER  -
+
+TY  - JOUR
+ID  - cornutAnnotationsKnowledgePractices2023
+TI  - Annotations as knowledge practices in image archives: Application of linked open usable data and machine learning
+AU  - Cornut, Murielle
+AU  - Raemy, Julien Antoine
+AU  - Spiess, Florian
+PY  - 2023
+DA  - 2023/11/16
+T2  - Journal on Computing and Cultural Heritage
+T3  - Applying innovative technologies to digitised and born-digital archives
+VL  - 16
+IS  - 4
+SP  - 1
+EP  - 19
+SN  - 1556-4673
+DO  - 10.1145/3625301
+UR  - https://dl.acm.org/doi/10.1145/3625301
+AB  - We reflect on some of the preliminary findings of the Participatory Knowledge Practices in Analogue and Digital Image Archives (PIA) research project around annotations of photographic archives from the Swiss Society for Folklore Studies (SSFS) as knowledge practices, the underlying technological decisions, and their impact. The aim is not only to seek more information but to find new approaches of understanding the way in which people’s memory relate to the collective, public form of archival memory and ultimately how users figure in and shape the digital archive. We provide a proof-of-concept workflow based on automatically generated annotations comprising 53,481 photos that were subjected to object detection using Faster R-CNN Inception ResNet V2. Of the detected objects, 184,609 have a detection score greater than 0.5, 123,529 have a score greater than 0.75, and 88,442 have a score greater than 0.9. A threshold of 0.75 was set for the dissemination of our annotations, compatible with the W3C Web Annotation Data Model (WADM) and embedded in our IIIF Manifests. In the near future, the workflow will be upgraded to allow for the co-existence of various, and occasionally conflicting, assertions made by both human and machine users. We believe that Linked Open Usable Data (LOUD) standards should be used to improve the sustainability of such an ecosystem and to foster collaboration between actors in cultural heritage.
+KW  - Citizen Science
+KW  - Cultural Anthropology
+KW  - Cultural Heritage
+KW  - Digital Materiality
+KW  - International Image Interoperability Framework
+KW  - Linked Art
+KW  - Linked Open Usable Data
+KW  - Machine Learning
+KW  - Memory
+KW  - Object Detection
+KW  - Participatory Knowledge Practices in Analogue and Digital Image Archives
+KW  - Web Annotation Data Model
+ER  -
+
+TY  - CPAPER
+ID  - cornutRethinkingPhotoAlbum2026
+TI  - Rethinking Photo Album Representation Through IIIF
+AU  - Cornut, Murielle
+AU  - Raemy, Julien Antoine
+PY  - 2026
+DA  - 2026
+T2  - 11th International Conference on Digital Heritage (EuroMed 2026)
+DO  - 10.48620/103225
+UR  - https://doi.org/10.48620/103225
+LA  - en-US
+ER  -
+
+TY  - JOUR
+ID  - disliCopyrightLicencingCultural2025
+TI  - Copyright and Licencing for Cultural Heritage Collections As Data
+AU  - Dişli, Meltem
+AU  - Candela, Gustavo
+PY  - 2025
+DA  - 2025/02/05
+T2  - Journal of Open Humanities Data
+VL  - 11
+SP  - 11
+SN  - 2059-481X
+DO  - 10.5334/johd.263
+UR  - http://openhumanitiesdata.metajnl.com/articles/10.5334/johd.263/
+LA  - en-US
+ER  -
+
+TY  - JOUR
+ID  - disliExploringAdoptionCollections2025
+TI  - Exploring the adoption of collections as data in the GLAM context
+AU  - Dişli, Meltem
+AU  - Gabriëls, Nele
+AU  - Chambers, Sally
+AU  - Ames, Sarah
+AU  - Knazook, Beth
+AU  - Candela, Gustavo
+PY  - 2025
+DA  - 2025/05/19
+T2  - Information Research an international electronic journal
+VL  - 30
+SP  - 65
+EP  - 77
+SN  - 1368-1613
+DO  - 10.47989/ir30CoLIS52252
+UR  - https://publicera.kb.se/ir/article/view/52252
+LA  - en-US
+AB  - Introduction. This research investigates the adoption of collections as data in GLAM institutions, aiming to highlight best practices for computational use and machine-readable sharing of digital collections. Method. Drawing on the existing literature regarding collections as data, this research identifies key aspects that should be considered and assesses selected datasets based on these aspects. Analysis. The selected datasets were analysed based on key aspects to identify best practices and gaps. Results. The findings revealed areas needing improvement, including impact, ethical rights, citation and limitation information. Conclusion. The work has identified key aspects and provided examples of best practices. Future work includes the inclusion of additional aspects to analyse the publication of collections as data such as sustainability and discoverability.
+KW  - Collections as data
+KW  - Computational access
+KW  - Digital collections
+KW  - Digital heritage
+KW  - GLAM collections
+KW  - Library studies
+ER  -
+
+TY  - JOUR
+ID  - disliLinkedOpenData2025
+TI  - From Linked Open Data to Collections as Data: A Reproducible Framework Using Federated Queries
+AU  - Dişli, Meltem
+AU  - Osti, Giulia
+AU  - Candela, Gustavo
+AU  - Zijdeman, Richard
+PY  - 2025
+DA  - 2025/12/15
+T2  - Information Technology and Libraries
+VL  - 44
+IS  - 4
+SN  - 2163-5226
+DO  - 10.5860/ital.v44i4.17432
+UR  - https://ital.corejournals.org/index.php/ital/article/view/17432
+LA  - en-US
+AB  - Libraries are adopting Linked Open Data (LOD) and Collections as Data (CaD) approaches to present their collections as datasets for direct computational use. However, research focused on federated and reproducible access to these datasets is limited. This work aims to develop a federated and reproducible approach for extracting CaD from LOD repositories. In this context, data extracted from the single authors Jorge Juan y Santacilia and María de Zayas y Sotomayor, as well as from multiple authors from the Spanish Golden Age movement (1492–1659), are used as examples. Federated and reproducible queries are conducted using the Wikidata SPARQL public endpoint and three institutional LOD repositories on Jupyter Notebooks. The data are exported in a format compatible with computational tools (e.g., CSV) by focusing on works of a single author or works from a specific movement. Additionally, the work allows for the visualization of the queries. The results of this work provide a valuable framework for both digital humanities researchers working on datasets and libraries aiming to present their collections as accessible data for computational analysis.
+KW  - collections as data
+KW  - cultural heritage
+KW  - digital collections
+KW  - federated queries
+KW  - libraries
+KW  - linked open data
+KW  - reproducible framework
+ER  -
+
+TY  - JOUR
+ID  - ebnerInformationModelManaging2014
+TI  - An information model for managing resources and their metadata
+AU  - Ebner, Hannes
+AU  - Palmér, Matthias
+PY  - 2014
+DA  - 2014
+T2  - Semantic Web
+VL  - 5
+IS  - 3
+SP  - 237
+EP  - 255
+SN  - 15700844
+DO  - 10.3233/SW-120090
+UR  - https://journals.sagepub.com/doi/full/10.3233/SW-120090
+ER  -
+
+TY  - JOUR
+ID  - felsingCommunityInteroperabilityCore2023
+TI  - Community and Interoperability at the Core of Sustaining Image Archives
+AU  - Felsing, Ulrike
+AU  - Fornaro, Peter
+AU  - Frischknecht, Max
+AU  - Raemy, Julien Antoine
+PY  - 2023
+DA  - 2023/10/10
+T2  - Digital Humanities in the Nordic and Baltic Countries Publications
+VL  - 5
+IS  - 1
+SP  - 40
+EP  - 54
+SN  - 2704-1441
+DO  - 10.5617/dhnbpub.10649
+UR  - https://journals.uio.no/dhnbpub/article/view/10649
+LA  - en-US
+AB  - In our paper, we discuss how the digital domain extends the sustainability of analogue archives through communication with the public. Our interdisciplinary research project “Participatory Knowledge Practices in Analogue and Digital Image Archives” (PIA) is funded by the Swiss National Science Foundation (2021–2025) and developed in cooperation with the photographic archives of the Swiss Society for Folklore Studies (SSFS). It aims to increase the use of image-based research data by developing participatory tools and deploying shared application programming interfaces (APIs) such as standards that adhere to the Linked Open Usable Data (LOUD) design principles. By involving the public, the project aims to increase the overall use of image-based research data. This makes data more sustainable in interaction with the analogue archive and increases the attractiveness of digital infrastructures.
+ER  -
+
+TY  - BOOK
+ID  - floridiInformationVeryShort2010
+TI  - Information: A very short introduction
+AU  - Floridi, Luciano
+PY  - 2010
+DA  - 2010
+T3  - Very short introductions
+PB  - Oxford University Press
+CY  - Oxford ; New York
+SN  - 978-0-19-955137-8
+KW  - Knowledge
+KW  - Sociology of
+KW  - Einführung
+ER  -
+
+TY  - ENCYC
+ID  - fosterOpenScience2019
+TI  - Open Science
+AU  - FOSTER
+PY  - 2019
+DA  - 2019
+T2  - Foster Taxonomy
+PB  - FACILITATE OPEN SCIENCE TRAINING FOR EUROPEAN RESEARCH
+CY  - EU
+UR  - https://www.fosteropenscience.eu/taxonomy/term/100
+ER  -
+
+TY  - SLIDE
+ID  - gantetTransparenceOuvertureOu2025
+TI  - Transparence et ouverture ou fermeture : Pratiques et publics de la science, 1660-1800
+AU  - Gantet, Claire
+PY  - 2025
+DA  - 2025/11/21
+T2  - Infoclio.ch Conference 2025: Open Science in History - From Enlightenment to Artificial Intelligence
+CY  - Bern, Switzerland
+UR  - https://www.infoclio.ch/fr/node/191149
+ER  -
+
+TY  - CPAPER
+ID  - haslhoferOpenAnnotationCollaboration2011
+TI  - The Open Annotation Collaboration (OAC) Model
+AU  - Haslhofer, Bernhard
+AU  - Simon, Rainer
+AU  - Sanderson, Robert
+AU  - Sompel, Herbert Van
+PY  - 2011
+DA  - 2011/09
+T2  - 2011 Workshop on Multimedia on the Web
+SP  - 5
+EP  - 9
+DO  - 10.1109/MMWeb.2011.21
+UR  - https://ieeexplore.ieee.org/abstract/document/6167821
+AB  - Annotations allow users to associate additional information with existing resources. Using proprietary and closed systems on the Web, users are already able to annotate multimedia resources such as images, audio and video. So far, however, this information is almost always kept locked up and inaccessible to the Web of Data. We believe that an important step to take is the integration of multimedia annotations and the Linked Data principles. This should allow clients to easily publish and consume, thus exchange annotations about resources via commonWeb standards.We first present the current status of the Open Annotation Collaboration, an international initiative that is currently working on annotation interoperability specifications based on best practices from the Linked Data effort. Then we present two use cases and early prototypes that make use of the proposed annotation model and present lessons learned and discuss yet open technical issues.
+ER  -
+
+TY  - ELEC
+ID  - idehenSemanticWebLayer2017
+TI  - Semantic Web Layer Cake Tweak, Explained
+AU  - Idehen, Kingsley Uyi
+PY  - 2017
+DA  - 2017/07/24
+PB  - OpenLink Software Blog
+UR  - https://medium.com/openlink-software-blog/semantic-web-layer-cake-tweak-explained-6ba5c6ac3fab
+LA  - en-US
+AB  - Tweak to the W3C’s Semantic Web Layer Cake illustration motivated by current usage
+ER  -
+
+TY  - CHAP
+ID  - jullienHistoricalAnalysisEmergence2009
+TI  - A Historical Analysis of the Emergence of Free Cooperative Software Production:
+AU  - Jullien, Nicolas
+A2  - Pagani, Margherita
+PY  - 2009
+DA  - 2009
+T2  - Encyclopedia of Multimedia Technology and Networking, Second Edition
+PB  - IGI Global
+SP  - 605
+EP  - 612
+SN  - 978-1-60566-014-1 978-1-60566-015-8
+UR  - https://doi.org/10.4018/978-1-60566-014-1.ch081
+AB  - Whatever its name, Free/Libre or Open Source Software (FLOSS), diffusion represents one of the main evolutions of the Information Technology (IT) industry in recent years. Operating System Linux, or Web server Apache (more than 60% market share on its market), database MySQL or PHP languages are some examples of broadly-used FLOSS programs. One of the most original characteristics of this movement is its collective, cooperative software development organization in which a growing number of firms is involved (some figures in Lakhani & Wolf (2005)). Of course, programs, because they are codified information, are quite easy to exchange, and make the cooperation easier than in other industries. But, as pointed out by Stallman (1998), if sharing pieces of software within firms was a dominant practice in the 1950’s, it declined in the 1970’s, and almost disappeared in the 1980’s, before regaining and booming today. This article aims at explaining the evolution (and the comeback) of a cooperative, non-market production. In the first part, we explain the decrease of cooperation as a consequence of the evolution of the computer users, of their demand, and of the industrial organization constructed to meet this demand. This theoretical and historical framework is used in the second part to understand the renewal of a cooperative organization, the FLOSS phenomenon, first among computer-literate users, and then within the industry.
+ER  -
+
+TY  - CHAP
+ID  - kirsteinPiveauLargeScaleOpen2020
+TI  - Piveau: A Large-Scale Open Data Management Platform Based on Semantic Web Technologies
+AU  - Kirstein, Fabian
+AU  - Stefanidis, Kyriakos
+AU  - Dittwald, Benjamin
+AU  - Dutkowski, Simon
+AU  - Urbanek, Sebastian
+AU  - Hauswirth, Manfred
+A2  - Harth, Andreas
+A2  - Kirrane, Sabrina
+A2  - Ngonga Ngomo, Axel-Cyrille
+A2  - Paulheim, Heiko
+A2  - Rula, Anisa
+A2  - Gentile, Anna Lisa
+A2  - Haase, Peter
+A2  - Cochez, Michael
+PY  - 2020
+DA  - 2020
+T2  - The Semantic Web
+PB  - Springer International Publishing
+CY  - Cham
+VL  - 12123
+SP  - 648
+EP  - 664
+SN  - 978-3-030-49460-5 978-3-030-49461-2
+DO  - 10.1007/978-3-030-49461-2_38
+UR  - http://link.springer.com/10.1007/978-3-030-49461-2_38
+LA  - en-US
+ER  -
+
+TY  - JOUR
+ID  - knochelmannDemocratisationMythOpen2021
+TI  - The Democratisation Myth: Open Access and the Solidification of Epistemic Injustices
+AU  - Knöchelmann, Marcel
+PY  - 2021
+DA  - 2021/02/19
+T2  - Science & Technology Studies
+VL  - 34
+IS  - 2
+SP  - 65
+EP  - 89
+SN  - 2243-4690
+DO  - 10.23987/sts.94964
+UR  - https://sciencetechnologystudies.journal.fi/article/view/94964
+LA  - en-US
+AB  - Open access (OA) in the Global North is considered to solve an accessibility problem in scholarly communication. But this accessibility is restricted to the consumption of knowledge. Epistemic injustices inhering in the scholarly communication of a global production of knowledge remain unchanged. This underscores that the commercial or big deal OA dominating Europe and North America have little revolutionary potential to democratise knowledge. Academia in the Global North, driven by politics of progressive neoliberalism, can even reinforce its hegemonic power by solidifying and legitimating contemporary hierarchies of scholarly communication through OA. In a critique of the notion of a democratisation of knowledge, I showcase manifestations of OA as either allowing consumption of existing discourse or as active participation of discourse in the making. The latter comes closer to being the basis for a democratisation of knowledge. I discuss this as I issue a threefold conceptualisation of epistemic injustices comprising of testimonial injustice, hermeneutical injustice, and epistemic objectification. As these injustices prevail, the notion of a democratisation of knowledge through OA is but another form of technological determinism that neglects the intricacies of culture and hegemony.
+ER  -
+
+TY  - SLIDE
+ID  - knochelmannMissedRevolutionOpen2025
+TI  - A Missed Revolution: Open Humanities and the Unforced Force of the Better Argument
+AU  - Knöchelmann, Marcel
+PY  - 2025
+DA  - 2025/11/21
+T2  - Infoclio.ch Conference 2025: Open Science in History - From Enlightenment to Artificial Intelligence
+CY  - Bern, Switzerland
+UR  - https://www.infoclio.ch/en/missed-revolution-open-humanities-and-unforced-force-better-argument
+ER  -
+
+TY  - JOUR
+ID  - knochelmannOpenScienceHumanities2019
+TI  - Open Science in the Humanities, or: Open Humanities?
+AU  - Knöchelmann, Marcel
+PY  - 2019
+DA  - 2019/12
+T2  - Publications
+VL  - 7
+IS  - 4
+SP  - 65
+SN  - 2304-6775
+DO  - 10.3390/publications7040065
+UR  - https://www.mdpi.com/2304-6775/7/4/65
+LA  - en-US
+AB  - Open science refers to both the practices and norms of more open and transparent communication and research in scientific disciplines and the discourse on these practices and norms. There is no such discourse dedicated to the humanities. Though the humanities appear to be less coherent as a cluster of scholarship than the sciences are, they do share unique characteristics which lead to distinct scholarly communication and research practices. A discourse on making these practices more open and transparent needs to take account of these characteristics. The prevalent scientific perspective in the discourse on more open practices does not do so, which confirms that the discourse’s name, open science, indeed excludes the humanities so that talking about open science in the humanities is incoherent. In this paper, I argue that there needs to be a dedicated discourse for more open research and communication practices in the humanities, one that integrates several elements currently fragmented into smaller, unconnected discourses (such as on open access, preprints, or peer review). I discuss three essential elements of open science—preprints, open peer review practices, and liberal open licences—in the realm of the humanities to demonstrate why a dedicated open humanities discourse is required.
+KW  - digital humanities
+KW  - open humanities
+KW  - open science
+KW  - peer review
+KW  - scholarly communication
+ER  -
+
+TY  - RPRT
+ID  - maxplancksocietyBerlinDeclarationOpen2003
+TI  - Berlin Declaration on Open Access to Knowledge in the Sciences and Humanities
+AU  - Max Planck Society
+AU  - European Cultural Heritage Online
+PY  - 2003
+DA  - 2003/10/22
+PB  - Max Planck Society
+CY  - Berlin, Germany
+UR  - https://openaccess.mpg.de/Berlin-Declaration
+ER  -
+
+TY  - JOUR
+ID  - mazzoneCopyfraud2006
+TI  - Copyfraud
+AU  - Mazzone, Jason
+PY  - 2006
+DA  - 2006
+T2  - New York University Law Review
+VL  - 81
+IS  - 3
+SP  - 1026
+EP  - 1100
+LA  - en-US
+ER  -
+
+TY  - JOUR
+ID  - metcalfehurstLUXYaleCollections2023
+TI  - LUX: Yale Collections Discovery
+AU  - Metcalfe Hurst, Emma
+A2  - Wratschko, Karina
+PY  - 2023
+DA  - 2023/12
+T2  - ARLIS/NA Multimedia & Technology Reviews
+VL  - 2023
+IS  - 4
+SP  - 1
+EP  - 4
+SN  - 2474-6673
+DO  - 10.17613/3hy1-pv45
+ER  -
+
+TY  - ART
+ID  - mjlCreativeCommonsLicense2020
+TI  - Creative commons license spectrum
+AU  - MJL
+PY  - 2020
+DA  - 2020/06/08
+UR  - https://commons.wikimedia.org/wiki/File:Creative_commons_license_spectrum.svg
+ER  -
+
+TY  - SLIDE
+ID  - mooreMorphingOpenScience2025
+TI  - “Morphing” Open Science for the Humanities and Social Sciences
+AU  - Moore, Samuel
+PY  - 2025
+DA  - 2025/11/21
+T2  - Infoclio.ch Conference 2025: Open Science in History - From Enlightenment to Artificial Intelligence
+CY  - Bern, Switzerland
+UR  - https://www.infoclio.ch/en/morphing-open-science-humanities-and-social-sciences
+ER  -
+
+TY  - BOOK
+ID  - moorePublishingMarketOpen2025
+TI  - Publishing Beyond the Market: Open Access, Care, and the Commons
+AU  - Moore, Samuel
+PY  - 2025
+DA  - 2025
+PB  - University of Michigan Press
+CY  - Ann Arbor, MI
+SN  - 978-0-472-05763-4 978-0-472-90522-5
+DO  - 10.3998/mpub.11781635
+UR  - https://doi.org/10.3998/mpub.11781635
+LA  - en-US
+ER  -
+
+TY  - ART
+ID  - morrisonRedrawnSlidePresentation2021
+TI  - Redrawn slide from presentation of Ana Persic, Division of Science Policy and Capacity-Building (SC/PCB), UNESCO (France) presentation to Open Science Conference 2021, ZBW — Leibniz Information Centre for Economics, Germany.
+AU  - Morrison, Robbie
+PY  - 2021
+DA  - 2021/02/20
+UR  - https://commons.wikimedia.org/wiki/File:Osc2021-unesco-open-science-no-gray.png
+ER  -
+
+TY  - CPAPER
+ID  - mrgeeDayClosingMultitude2023
+TI  - Day 2 Closing – A multitude of tools
+AU  - Mr Gee
+PY  - 2023
+DA  - 2023/10/12
+T2  - EuropeanaTech 2023
+CY  - The Hague, Netherlands
+UR  - https://youtu.be/pOX9CrvAG7I
+LA  - en-US
+AB  - For a better understanding of the past, Our images have to be enhanced, A new dialogue in three dimensions, Must have openness at its heart, For somewhere within the archive Of our aggregated minds Are a multitude of questions And a multitude of answers, Simply awaiting to be found.
+KW  - AI
+KW  - crowdsourcing
+KW  - machine learning
+KW  - research
+KW  - volunteer enrichment
+ER  -
+
+TY  - CPAPER
+ID  - newburyLOUDLinkedOpen2018
+TI  - LOUD: Linked Open Usable Data and linked.art
+AU  - Newbury, David
+PY  - 2018
+DA  - 2018/09/15
+T2  - 2018 CIDOC Conference
+PB  - International Council of Museums
+CY  - Heraklion, Greece
+SP  - 1
+EP  - 11
+UR  - https://cidoc.mini.icom.museum/wp-content/uploads/sites/6/2021/03/CIDOC2018_paper_153.pdf
+ER  -
+
+TY  - RPRT
+ID  - ofsMasterplanOpenGovernment2023
+TI  - Masterplan Open Government Data 2024-2027
+AU  - OFS
+PY  - 2023
+DA  - 2023
+PB  - Office fédérale de la statistique
+CY  - Neuchâtel, Suisse
+SP  - 24
+M3  - Masterplan OGD
+UR  - https://www.newsd.admin.ch/newsd/message/attachments/84864.pdf
+LA  - fr-FR
+ER  -
+
+TY  - ELEC
+ID  - openknowledgeOpenDataHandbook2016
+TI  - The Open Data Handbook
+AU  - Open Knowledge
+PY  - 2016
+DA  - 2016
+PB  - Open Data Handbook
+UR  - https://opendatahandbook.org/
+ER  -
+
+TY  - RPRT
+ID  - opensciencedelegationSwissNationalOpen2021
+TI  - Swiss National Open Research Data Strategy
+AU  - Open Science Delegation
+PY  - 2021
+DA  - 2021/04/23
+PB  - swissuniversities
+CY  - Bern, Switzerland
+SP  - 11
+UR  - https://www.swissuniversities.ch/fileadmin/swissuniversities/Dokumente/Hochschulpolitik/ORD/Swiss_National_ORD_Strategy_en.pdf
+ER  -
+
+TY  - RPRT
+ID  - opensciencedelegationSwissNationalStrategy2021
+TI  - Swiss National Strategy Open Research Data: Action Plan
+AU  - Open Science Delegation
+PY  - 2021
+DA  - 2021/11/17
+PB  - swissuniversities
+CY  - Bern, Switzerland
+SP  - 11
+UR  - https://www.swissuniversities.ch/fileadmin/swissuniversities/Dokumente/Hochschulpolitik/ORD/ActionPlanV1.0_December_2021_def.pdf
+ER  -
+
+TY  - ENCYC
+ID  - oxfordenglishdictionaryInfrastructure2023
+TI  - Infrastructure
+AU  - Oxford English Dictionary
+PY  - 2023
+DA  - 2023/09
+T2  - Oxford English Dictionary (OED)
+PB  - Oxford University Press
+CY  - Oxford, UK
+UR  - https://doi.org/10.1093/OED/1206711036
+ER  -
+
+TY  - ENCYC
+ID  - oxfordenglishdictionaryMetadata2023
+TI  - Metadata
+AU  - Oxford English Dictionary
+PY  - 2023
+DA  - 2023/07
+T2  - Oxford English Dictionary (OED)
+PB  - Oxford University Press
+CY  - Oxford, UK
+UR  - https://doi.org/10.1093/OED/7968104326
+ER  -
+
+TY  - JOUR
+ID  - padillaAlwaysAlreadyComputational2017
+TI  - Always Already Computational: Collections as Data
+AU  - Padilla, Thomas
+AU  - Allen, Laurie
+AU  - Frost, Hannah
+AU  - Potvin, Sarah
+AU  - Russey Roke, Elisabeth
+AU  - Varner, Stewart
+PY  - 2017
+DA  - 2017/03/08
+T2  - Collections as Data
+DO  - 10.17605/OSF.IO/MX6UK
+UR  - https://osf.io/mx6uk/
+LA  - en-US
+AB  - From 2016-2018, Always Already Computational: Collections as Data documented, iterated on, and shared current and potential approaches to developing cultural heritage collections that support computationally-driven research and teaching. With funding from the Institute of Museum and Library Services, Always Already Computational held two national forums, organized multiple workshops, shared project outcomes in disciplinary and professional conferences, and generated nearly a dozen deliverables meant to guide institutions as they consider development of collections as data. Hosted on the Open Science Framework
+ER  -
+
+TY  - RPRT
+ID  - padillaCollectionsDataPart2023
+TI  - Collections as Data: Part to Whole
+AU  - Padilla, Thomas
+AU  - Scates Kettler, Hannah
+AU  - Shorish, Yasmeen
+PY  - 2023
+DA  - 2023/11
+PB  - Always Already Computational - Collections as Data
+SP  - 19
+M3  - Final Report
+UR  - https://doi.org/10.5281/zenodo.10161976
+LA  - en-US
+AB  - In what follows, we, the authors, share lessons learned from our work on the Mellon Foundation supported Collections as Data: Part to Whole, with a focus on opportunities for growth of the work at local and global scale.
+ER  -
+
+TY  - RPRT
+ID  - padillaVancouverStatementCollections2023
+TI  - Vancouver Statement on Collections as Data
+AU  - Padilla, Thomas
+AU  - Scates Kettler, Hannah
+AU  - Varner, Stewart
+AU  - Shorish, Yasmeen
+PY  - 2023
+DA  - 2023/09
+PB  - Internet Archive Canada
+CY  - Vancouver, Canada
+M3  - White paper
+UR  - https://doi.org/10.5281/zenodo.8341519
+LA  - en-US
+AB  - Arabic translation Spanish translation French translation Since the Santa Barbara Statement on Collections as Data (2017) was published, engagement with collections-as-data has grown internationally. Institutions large and small, individually and collectively, have invested in developing, providing access to, and supporting responsible computational use of collections as data. An updated statement was needed in light of increased community implementation of collections as data in context of an ever more complex data landscape. The Vancouver Statement suggests a set of principles for thinking through questions that collections-as-data work produces, as part of an expanding global, interprofessional, and interdisciplinary effort to empower memory, knowledge, and data stewards (e.g., practitioners and scholars) who aim to support responsible development and computational use of collections as data. This stewardship role only grows in importance as artificial intelligence applications, trained on vast amounts of data, including collections as data, impact our lives ever more pervasively. The Vancouver Statement is the product of diverse contributions from the participants of the working event, Collections as Data: State of the Field and Future Directions, held April 25-26, 2023 at Internet Archive Canada in addition to asynchronous community feedback. Professional translation of the Vancouver Statement was provided by Transolution. Special thanks go to Gimena del Rio Riande and Gaëlle Béquet for additional review of statement translations.
+KW  - archives
+KW  - artificial intelligence
+KW  - collections as data
+KW  - libraries
+KW  - machine learning
+KW  - museums
+ER  -
+
+TY  - RPRT
+ID  - page2023OpenData2023
+TI  - 2023 Open Data Maturity Report
+AU  - Page, Martin
+AU  - Hajduk, Emir
+AU  - Lincklaen Arriëns, Eline N.
+AU  - Cecconi, Gianfranco
+AU  - Brinkhuis, Suzan
+PY  - 2023
+DA  - 2023/12
+PB  - European Union
+CY  - Luxembourg
+M3  - ODM Report
+UR  - https://doi.org/10.2830/384422
+ER  -
+
+TY  - RPRT
+ID  - page2024OpenData2024
+TI  - 2024 Open Data Maturity Report
+AU  - Page, Martin
+AU  - Behrooz, Arman
+AU  - Moro, Maddalena
+PY  - 2024
+DA  - 2024/12
+PB  - European Union
+CY  - Luxembourg
+M3  - ODM Report
+UR  - https://doi.org/10.2830/8656811
+ER  -
+
+TY  - RPRT
+ID  - pageAssessmentMethodology20242024
+TI  - Assessment Methodology - 2024 Open Data Maturity Report
+AU  - Page, Martin
+AU  - Behrooz, Arman
+AU  - Moro, Maddalena
+PY  - 2024
+DA  - 2024/12
+PB  - European Union
+CY  - Luxembourg
+UR  - https://doi.org/10.2830/7084880
+ER  -
+
+TY  - MPCT
+ID  - persicBuildingGlobalConsensus2021
+TI  - Building a Global Consensus on Open Science – the future UNESCO Recommendation on Open Science
+AU  - Persic, Ana
+PY  - 2021
+DA  - 2021/02
+CY  - Online
+UR  - https://doi.org/10.5446/53434
+LA  - en-US
+AB  - The Open Science Conference 2021 is the 8th international conference of the Leibniz Research Alliance Open Science. The annual conference is dedicated to the Open Science movement and provides a unique forum for researchers, librarians, practitioners, infrastructure providers, policy makers, and other important stakeholders to discuss the latest and future developments in Open Science.
+KW  - Other
+ER  -
+
+TY  - ELEC
+ID  - pichotdamonTablePeriodiqueFacteurs2024
+TI  - Table périodique : Les facteurs de succès d’un projet d’open data
+AU  - Pichot Damon, Etienne
+PY  - 2024
+DA  - 2024/01/12
+PB  - open Datactivist
+UR  - https://open.datactivist.coop/docs/tableau-periodique
+AB  - Une infographie sous la forme d’une table périodique qui représente tous les facteurs de succès d’un projet d’open data
+ER  -
+
+TY  - SLIDE
+ID  - pievatoloScienceProblemNot2025
+TI  - Science as “A Problem Not Yet Fully Resolved”: Universities and the Public Use of Reason Between Kant and Humboldt
+AU  - Pievatolo, Maria Chiara
+PY  - 2025
+DA  - 2025/11/21
+T2  - Infoclio.ch Conference 2025: Open Science in History - From Enlightenment to Artificial Intelligence
+CY  - Bern, Switzerland
+UR  - https://doi.org/10.5281/zenodo.18070386
+ER  -
+
+TY  - ELEC
+ID  - raemyAnalysisUsabilityAutomatically2023
+TI  - Analysis of the Usability of Automatically Enriched Cultural Heritage Data
+AU  - Raemy, Julien Antoine
+AU  - Sanderson, Robert
+PY  - 2023
+DA  - 2023/09/28
+DO  - 10.48550/arXiv.2309.16635
+UR  - http://arxiv.org/abs/2309.16635
+AB  - This chapter presents the potential of interoperability and standardised data publication for cultural heritage resources, with a focus on community-driven approaches and web standards for usability. The Linked Open Usable Data (LOUD) design principles, which rely on JSON-LD as lingua franca, serve as the foundation. We begin by exploring the significant advances made by the International Image Interoperability Framework (IIIF) in promoting interoperability for image-based resources. The principles and practices of IIIF have paved the way for Linked Art, which expands the use of linked data by demonstrating how it can easily facilitate the integration and sharing of semantic cultural heritage data across portals and institutions. To provide a practical demonstration of the concepts discussed, the chapter highlights the implementation of LUX, the Yale Collections Discovery platform. LUX serves as a compelling case study for the use of linked data at scale, demonstrating the real-world application of automated enrichment in the cultural heritage domain. Rooted in empirical study, the analysis presented in this chapter delves into the broader context of community practices and semantic interoperability. By examining the collaborative efforts and integration of diverse cultural heritage resources, the research sheds light on the potential benefits and challenges associated with LOUD.
+KW  - Computer Science - Digital Libraries
+KW  - D.2.12
+KW  - H.1.0
+KW  - J.5
+ER  -
+
+TY  - RPRT
+ID  - raemyCharacterisingIIIFLinked2023
+TI  - Characterising the IIIF and Linked Art Communities: Survey report
+AU  - Raemy, Julien Antoine
+PY  - 2023
+DA  - 2023/07/15
+PB  - University of Basel
+CY  - Basel, Switzerland
+SP  - 29
+M3  - Report
+DO  - 10.5451/unibas-ep95340
+UR  - https://hal.science/hal-04162572
+LA  - en-US
+AB  - This report presents the findings and analysis of a survey conducted between 24 March and 7 May 2023, exploring the socio-technical characteristics of two prevalent community-driven initiatives in Digital Humanities, namely the International Image Interoperability Framework (IIIF) and Linked Art. With 79 participants, the survey investigates the practices and activities of individuals involved in these initiatives, which focus on developing and maintaining shared application programming interfaces (APIs) for enhanced interoperability and access to cultural heritage resources. It also seeks to situate these initiatives within a broader discourse of scholarly movements and principles. Additionally, it serves as a preliminary means of exploring the prospective impact of Linked Open Usable Data (LOUD) and its underlying design principles in the cultural heritage field.
+ER  -
+
+TY  - CPAPER
+ID  - raemyEnablingParticipatoryData2023Poster
+TI  - Enabling Participatory Data Perspectives for Image Archives through a Linked Art Workflow (Poster)
+AU  - Raemy, Julien Antoine
+AU  - Gray, Tanya
+AU  - Collinson, Alwyn
+AU  - Page, Kevin R.
+PY  - 2023
+DA  - 2023/07/12
+T2  - Digital Humanities 2023 Posters
+PB  - Alliance of Digital Humanities Organizations (ADHO)
+CY  - Graz, Austria
+DO  - 10.5281/zenodo.7878358
+UR  - https://zenodo.org/records/7878358
+LA  - en-US
+AB  - Abstract A collaboration between the Linked Art II project and Participatory Knowledge Practices in Analogue and Digital Image Archives (PIA) has led to a reconfigurable Python-based workflow to transform cultural heritage data, initially photographic collections, into Linked Open Usable Data (LOUD), as a foundation for varied participatory interfaces supporting scholarship and beyond. Motivation PIA, led by the University of Basel and the Bern Academy of the Arts, aims to encourage participation from scholars and the wider public through three collections from the photographic archives of the Swiss Society for Folklore Studies (SSFS): The Atlas of Swiss Folklore, Ernst Brunner, and Kreis Family. PIA aims to create multiple interfaces reflecting diverse perspectives by deploying community-developed LOUD specifications such as the International Image Interoperability Framework (IIIF) and Linked Art, an RDF application profile (JSON-LD) based on CIDOC-CRM to describe object-based cultural heritage. In collaboration with the University of Oxford via the Linked Art II project, PIA has transformed their cultural heritage collection data into Linked Art using templates, which encapsulate the data characteristics and cataloguing practices. A Linked Art API will provide an additional entry point, as a means of conveying semantically enriched events and as a benchmark against other collections leveraging this model. Python-based Workflow To generate Linked Art files for the combined PIA collection a data transformation workflow has been created through which PIA templates were encoded in Python for a given Linked Art API entity endpoint, currently: DigitalObject HumanMadeObject and Set. The workflow, described in a use case example with a photograph from the Ernst Brunner collection, provides a three-step software process for transforming data into Linked Art. Query: The first Python script extracts collection data from the (legacy) PIA JSON API. YAML front matters are used for script variables. The filepath for the relevant .yaml file is specified as a script argument throughout the workflow. For our example, the script queried data for all images looking for DigitalObject entities (one of the variables) and the object’s metadata that are stored come specifically from https://json.participatory-archives.ch/api/v1/images/12033} Map: Templates are used to map collection data to an intermediate JSON data format. The intermediate JSON data format means that the later transformation script that creates Linked Art JSON-LD does not necessarily need to be modified if a new data source is introduced. Transform: The intermediate JSON data format is transformed to Linked Art with Python functions that define “patterns” (for example classified_as) for representing different aspects of photographic collection data as Linked Art. Future Work The SSFS will migrate its database into the DaSCH Service Platform (DSP) and amend their data model which will affect PIA, requiring an upgrade of its infrastructure and APIs. The workflow for creating Linked Art representations will have to be reconfigured and repurposed with different data sources. After the migration of the SSFS database, the PIA team will investigate remaining issues in the GitHub repository regarding the correct mapping of Linked Art entities and attribution of IDs. The team will work to ensure that the appropriate Linked Art modelling is achieved through the workflow. Conclusion The reconfigurable Python-based workflow is able to transform cultural heritage data, initially photographic collections, into LOUD, as a foundation for varied participatory interfaces supporting scholarship and beyond. The adaptability and extensibility of the workflow allows for potential future transformations of data from other collections to Linked Art. Acknowledgements This work has been supported by the PIA research project which is funded by the Swiss National Science Foundation (SNSF) as part of the Sinergia funding scheme (contract no. CRSII5_193788) and by the Linked Art II project at the University of Oxford (Principal Investigator: Dr. Kevin R. Page, Oxford e-Research Centre) funded by the UK Arts and Humanities Research Council (AHRC project reference AH/T013117/1).
+ER  -
+
+TY  - RPRT
+ID  - raemyIIIFSwitzerlandLandscape2026
+TI  - IIIF in Switzerland: A Landscape of Compatible Platforms and Engaged Institutions
+AU  - Raemy, Julien Antoine
+PY  - 2026
+DA  - 2026
+PB  - University of Bern
+CY  - Bern, Switzerland
+ET  - 1.2
+M3  - Report
+DO  - 10.5281/zenodo.24721205
+UR  - https://doi.org/10.5281/zenodo.24721205
+LA  - en-US
+ER  -
+
+TY  - GEN
+ID  - raemyInterviewExplorerEnseigner2025
+TI  - Interview — Explorer et enseigner l’Open Data avec Julien Raemy
+PY  - 2025
+DA  - 2025/08/22
+UR  - https://www.bfs.admin.ch/content/bfs/fr/home/services/ogd/blog/2025-08-julien-raemy.html
+LA  - fr-FR
+AB  - Interview avec Julien Raemy, spécialiste de l’open data, qui partage sa vision d’une connaissance ouverte, éthique et collaborative en Suisse.
+ER  -
+
+TY  - SLIDE
+ID  - raemyIntroductionOpenData2024
+TI  - Introduction to Open Data (2023-2024)
+AU  - Raemy, Julien Antoine
+PY  - 2024
+DA  - 2024/03/12
+CY  - Geneva, Switzerland
+M3  - Course
+UR  - https://doi.org/10.5281/zenodo.10807519
+LA  - en-US
+AB  - Introduction to Open Data 16-hour course on open data, held in the spring semester 2023-2024 as part of the Bachelor of Information Science curriculum at the HES-SO University of Applied Sciences and Arts, Haute école de gestion de Genève. The HTML version is available at https://julsraemy.ch/prezi/intro-open-data-2024.html. A new version in the form of a Quarto-based website is available at the following URL: https://julsraemy.ch/intro-open-data/
+KW  - CARE
+KW  - Collections as Data
+KW  - Data Science
+KW  - FAIR
+KW  - Information Science
+KW  - Linked Open Data
+KW  - Linked Open Usable Data
+KW  - Open Access
+KW  - Open Data
+KW  - Open Scholarship
+KW  - Open Science
+ER  -
+
+TY  - THES
+ID  - raemyLinkedOpenUsable2024a
+TI  - Linked Open Usable Data for Cultural Heritage: Perspectives on Community Practices and Semantic Interoperability
+AU  - Raemy, Julien Antoine
+PY  - 2024
+DA  - 2024
+PB  - University of Basel
+CY  - Basel, Switzerland
+M3  - Doctoral Thesis
+UR  - https://hdl.handle.net/20.500.14716/148352
+LA  - en-US
+AB  - Digital technologies have fundamentally transformed the ways in which Cultural Heritage (CH) collections are accessed and engaged with. Linked Open Usable Data (LOUD) specifications, including the International Image Interoperability Framework (IIIF) Presentation API 3.0, Linked Art, and the Web Annotation Data Model (WADM), have emerged as web standards to facilitate the description and dissemination of these valuable resources. Despite the widespread adoption of IIIF, the implementation of LOUD specifications, especially in combination, remains challenging. This is particularly true in the development and assessment of infrastructures, or sites of assemblage, that support these standards. The research is guided by two perspectives, namely community practices and semantic interoperability. The former aims to assess how organisations, individuals, and apparatuses engage with and contribute to the consensus-making processes surrounding LOUD. By examining community practices, the social fabrics of the LOUD ecosystem can be better understood. The latter perspective explores how data can be made meaningful to machines in a standardised and interoperable approach that promotes the exchange of well-formed information. This work is grounded as part of the SNSF-funded research project Participatory Knowledge Practices in Analogue and Digital Image Archives (PIA) (2021-2025), which aims to develop a citizen science platform around three photographic collections from the Cultural Anthropology Switzerland (CAS) archives. The theoretical framework is firmly rooted in Actor-Network Theory (ANT), as one of the aims of the thesis is to describe the collaborative structures of the LOUD ecosystem and to highlight the importance of non-human actors. Beyond the implementation of LOUD standards within the PIA research project, the empirical research includes an analysis of the social fabrics of the IIIF and Linked Art communities, as well as an investigation of LUX, Yale Collections Discovery platform. The research aims to identify the socio-technical requirements for developing specifications consistent with LOUD design principles. It also seeks to understand how the implementation of LOUD standards within PIA contributes to recognising their potential benefits and limitations in terms of facilitating data reuse and wider participation. The thesis further examines the implementation strategies, challenges, and outcomes of Yale University’s large-scale deployment of LOUD standards, focusing on how ensuring the consistency of Linked Art and IIIF resources within the LUX platform contributes to the CH domain. The core methodology of this thesis is an actor- and practice-centred inquiry, focusing on the detailed examination of specific cosmologies within LOUD-driven communities, PIA, and LUX. This approach aims to unravel the intricate web of cultural processes and constellations through a micro-perspective, rich in empirical evidence. Key empirical findings indicate that LOUD improves the discoverability and integration of data in CH, which requires community-driven consensus on model interoperability. Significant challenges include engaging marginalised groups, sustaining long-term engagement, and balancing technological and social considerations. The strategic use of technology and the capture of digital materiality are critical, yet LOUD presents challenges in terms of resource investment, data consistency, and the wider implementation of complex patterns. LOUD should clearly lead efforts to improve the accessibility and usability of CH data. The community-driven methodology of IIIF and Linked Art inherently promotes collaboration and transparency, making these standards critical tools in the ongoing evolution of data management. Even for projects and institutions that do not adopt these specifications, LOUD’s socio-technical practices provide crucial insights into effective digital stewardship and community engagement strategies.
+ER  -
+
+TY  - CPAPER
+ID  - raemyLinkedOpenUsable2025
+TI  - Linked Open Usable Data for Cultural Heritage: Community Building and Semantic Interoperability in Practice
+AU  - Raemy, Julien A.
+PY  - 2025
+DA  - 2025/11
+T2  - 17th Semantic Web in Libraries Conference (SWIB25)
+DO  - 10.48620/92261
+UR  - https://boris-portal.unibe.ch/handle/20.500.12422/222942
+LA  - en-US
+AB  - This paper presents an extended transcript of a talk given online on 18 November 2025 for the 17th Semantic Web in Libraries Conference (SWIB25). It shares key findings from my PhD thesis on Linked Open Usable Data (LOUD) for cultural heritage. My research examined how LOUD specifications like IIIF APIs and Linked Art fostered collaborative knowledge creation, focusing on implementations in both the Participatory Knowledge Practices in Analogue and Digital Image Archives (PIA) project and Yale’s LUX platform. Using a framework based on Actor-Network Theory (ANT), the analysis revealed three critical dimensions. First, sustainable development required continuous engagement beyond implementation, with community-led practices providing the socio-technical foundation for specification maintenance. Second, demographic homogeneity perpetuated biases that marginalised diverse perspectives, requiring the transformation of inclusion frameworks. Third, LOUD improved the discoverability of heritage data while requiring investment in accessibility paradigms that acknowledged technological differences. The research demonstrates that LOUD methodologies foster collaborative knowledge production through community engagement, confront power dynamics in inclusion frameworks, and provide mechanisms for democratising heritage access while accounting for technological disparities.
+ER  -
+
+TY  - ELEC
+ID  - raemyPedagogieLouvertureEnseigner2025
+TI  - Pédagogie de l’ouverture : Enseigner l’Open Data à la HEG Genève
+AU  - Raemy, Julien Antoine
+PY  - 2025
+DA  - 2025/04/11
+PB  - infoclio.ch: le portail suisse pour les sciences historiques
+UR  - https://www.infoclio.ch/fr/p%C3%A9dagogie-de-louverture-enseigner-lopen-data-%C3%A0-la-heg-gen%C3%A8ve
+LA  - fr-FR
+AB  - Ce billet de blog a été rédigé par Julien Raemy, Data Scientist aux Archives fédérales suisses et chargé de cours à la HEG Genève. Il fait partie d’une série de billets consacrée à l’actualité de l’Open Data dans les sciences humaines et sociales en Suisse, produite à l’occasion du colloque infoclio.ch 2025 «Historiciser l’Open Science».
+ER  -
+
+TY  - ELEC
+ID  - sajdakReconcilierAvecOpenRefine2024
+TI  - Réconcilier avec OpenRefine
+AU  - Sajdak, Cécile
+PY  - 2024
+DA  - 2024
+PB  - Biblissima+
+UR  - https://doc.biblissima.fr/api/openrefine/
+ER  -
+
+TY  - CPAPER
+ID  - sandersonDesigningW3COpen2013
+TI  - Designing the W3C open annotation data model
+AU  - Sanderson, Robert
+AU  - Ciccarese, Paolo
+AU  - Van de Sompel, Herbert
+PY  - 2013
+DA  - 2013/05/02
+T2  - Proceedings of the 5th Annual ACM Web Science Conference
+T3  - WebSci ’13
+PB  - Association for Computing Machinery
+CY  - New York, NY, USA
+SP  - 366
+EP  - 375
+SN  - 978-1-4503-1889-1
+DO  - 10.1145/2464464.2464474
+UR  - https://doi.org/10.1145/2464464.2464474
+AB  - The Open Annotation Core Data Model specifies an interoperable framework for creating associations between related resources, called annotations, using a methodology that conforms to the Architecture of the World Wide Web. Open Annotations can easily be shared between platforms, with sufficient richness of expression to satisfy complex requirements while remaining simple enough to also allow for the most common use cases, such as attaching a piece of text to a single web resource. This paper presents the W3C Open Annotation Community Group specification and the rationale behind the scoping and technical decisions that were made. It also motivates interoperable Annotations via use cases, and provides a brief analysis of the advantages over previous specifications.
+KW  - annotation
+KW  - interoperability
+KW  - web architecture
+ER  -
+
+TY  - JOUR
+ID  - sandersonImplementingLinkedArt2024
+TI  - Implementing Linked Art in a Multi-Modal Database for Cross-Collection Discovery
+AU  - Sanderson, Robert
+PY  - 2024
+DA  - 2024/07/03
+T2  - Open Library of Humanities
+VL  - 10
+IS  - 2
+SN  - 2056-6700
+DO  - 10.16995/olh.15407
+UR  - https://olh.openlibhums.org/article/id/15407/
+LA  - en-US
+AB  - Yale University has implemented a knowledge graph based discovery system that brings together the various art, natural history, archival, conservation and bibliographic collections using Linked Open Usable Data standards such as Linked Art and IIIF. This system comprises more than 41 million records, which would expand to more than 2 billion RDF triples, and is thus at a similar scale to Europeana. This paper presents the lessons learned from the five year effort around the usability of linked data structures across the organization, the technologies needed to make use of the knowledge in a performant way, and the appropriate design paradigms for front end applications which make the graph easily and intuitively accessible to researchers and the public, including the necessity of consistency in data modeling, that records are an essential concept to maintain through multi-modal systems, and the use of hypertext and web caches to maintain the separation between systems.
+ER  -
+
+TY  - CPAPER
+ID  - sandersonKeynoteStandardsCommunities2019
+TI  - Keynote: Standards and Communities: Connected People, Consistent Data, Usable Applications
+AU  - Sanderson, Robert
+PY  - 2019
+DA  - 2019/06
+T2  - 2019 ACM/IEEE Joint Conference on Digital Libraries (JCDL)
+PB  - IEEE
+CY  - Urbana-Champaign, Illinois, USA
+SP  - 28
+DO  - 10.1109/JCDL.2019.00009
+AB  - Provides an abstract of the keynote presentation and may include a brief professional biography of the presenter. The complete presentation was not made available for publication as part of the conference proceedings.
+KW  - Global communication
+KW  - ISO Standards
+KW  - Legged locomotion
+KW  - Libraries
+KW  - Production
+KW  - Technical requirements
+KW  - W3C
+ER  -
+
+TY  - SLIDE
+ID  - sandersonLinkedDataEnlightenment2024
+TI  - Linked Data Enlightenment: Lessons Learned through LUX
+AU  - Sanderson, Robert
+PY  - 2024
+DA  - 2024/03/01
+T2  - Information Access Seminar
+CY  - UC Berkeley School of Information, Berkeley, CA, USA
+UR  - https://doi.org/10.5281/zenodo.10759740
+LA  - en-US
+AB  - Presentation given for the UC Berkeley School of Information on March 1st, 2024 about the linked data lessons learned through the design and implementation of LUX, Yale’s discovery portal, that provides unified digital access to the collections of its museums, libraries and archives. It features 12 lessons learned, in the categories of data usability, technology and data modeling. Several of the lessons run counter to popular theory, including not having a SPARQL endpoint, that inference is dangerous, and that reuse of predicates across ontologies is both illogical and impractical. LUX: https://lux.collections.yale.edu/
+KW  - conceptual modeling
+KW  - lessons learned
+KW  - linked art
+KW  - linked data
+KW  - linked open usable data
+KW  - lux
+KW  - multi-modal database
+ER  -
+
+TY  - SLIDE
+ID  - sandersonShoutItOut2018
+TI  - Shout it Out: LOUD
+AU  - Sanderson, Robert
+PY  - 2018
+DA  - 2018/05/15
+T2  - EuropeanaTech Conference 2018
+CY  - Rotterdam, the Netherlands
+UR  - https://www.slideshare.net/Europeana/shout-it-out-loud-by-rob-sanderson-europeanatech-conference-2018
+ER  -
+
+TY  - SLIDE
+ID  - sandersonUnderstandingLinkedArt2023
+TI  - Understanding Linked Art
+AU  - Sanderson, Robert
+PY  - 2023
+DA  - 2023/10/13
+T2  - Linked Art face-to-face meeting
+CY  - Amsterdam, The Netherlands
+UR  - https://www.slideshare.net/azaroth42/understanding-linked-art
+ER  -
+
+TY  - THES
+ID  - santosDonneesRechercheCadre2020
+TI  - Données de la recherche : cadre juridique et licences
+AU  - Santos, Anouk
+PY  - 2020
+DA  - 2020
+PB  - HES-SO University of Applied Sciences and Arts, Haute école de gestion de Genève
+CY  - Carouge, Suisse
+M3  - Mémoire de master
+UR  - https://doi.org/10.5281/zenodo.3967402
+LA  - fr-FR
+AB  - The SONAR project aims to create a scholarly archive that collects, promotes and preserves the publications of authors affiliated with Swiss public research institutions.
+ER  -
+
+TY  - SLIDE
+ID  - scholgerLegalAspectsArts2023
+TI  - Legal Aspects of Arts and Humanities Data
+AU  - Scholger, Walter
+PY  - 2023
+DA  - 2023/10/20
+T2  - DARIAH-CH Study Day 2023
+CY  - Bern, Switzerland
+UR  - https://www.dariah.ch/_files/ugd/8756fc_af72e01542284294ac0b7cf5c6064160.pdf
+ER  -
+
+TY  - ELEC
+ID  - schoolofdataMethodologyDataPipeline
+TI  - Methodology: The Data Pipeline
+AU  - School of Data
+PY  - 2021
+DA  - 2021
+PB  - School of Data
+UR  - https://web.archive.org/web/20210305220846/https://schoolofdata.org/methodology/
+LA  - en-US
+ER  -
+
+TY  - CPAPER
+ID  - snydmanInternationalImageInteroperability2015
+TI  - The International Image Interoperability Framework (IIIF): A community & technology approach for web-based images
+AU  - Snydman, Stuart
+AU  - Sanderson, Robert
+AU  - Cramer, Tom
+PY  - 2015
+DA  - 2015/05
+T2  - Archiving Conference
+PB  - Society for Imaging Science and Technology
+CY  - Los Angeles, CA, USA
+VL  - 12
+SP  - 16
+EP  - 21
+DO  - 10.2352/issn.2168-3204.2015.12.1.art00005
+UR  - https://purl.stanford.edu/df650pk4327
+KW  - DH
+KW  - IIIF
+KW  - Interface
+ER  -
+
+TY  - JOUR
+ID  - starEthnographyInfrastructure1999
+TI  - The Ethnography of Infrastructure
+AU  - Star, Susan Leigh
+PY  - 1999
+DA  - 1999
+T2  - American Behavioral Scientist
+VL  - 43
+IS  - 3
+SP  - 377
+EP  - 391
+DO  - 10.1177/00027649921955326
+UR  - https://journals.sagepub.com/doi/10.1177/00027649921955326
+ER  -
+
+TY  - JOUR
+ID  - starInstitutionalEcologyTranslations1989
+TI  - Institutional Ecology, ’Translations’ and Boundary Objects: Amateurs and Professionals in Berkeley’s Museum of Vertebrate Zoology, 1907-39
+AU  - Star, Susan Leigh
+AU  - Griesemer, James R.
+PY  - 1989
+DA  - 1989
+T2  - Social Studies of Science
+PB  - Sage Publications, Ltd.
+VL  - 19
+IS  - 3
+SP  - 387
+EP  - 420
+SN  - 0306-3127
+UR  - https://www.jstor.org/stable/285080
+AB  - Scientific work is heterogeneous, requiring many different actors and viewpoints. It also requires cooperation. The two create tension between divergent viewpoints and the need for generalizable findings. We present a model of how one group of actors managed this tension. It draws on the work of amateurs, professionals, administrators and others connected to the Museum of Vertebrate Zoology at the University of California, Berkeley, during its early years. Extending the Latour-Callon model of interessement, two major activities are central for translating between viewpoints: standardization of methods, and the development of ’boundary objects’. Boundary objects are both adaptable to different viewpoints and robust enough to maintain identity across them. We distinguish four types of boundary objects: repositories, ideal types, coincident boundaries and standardized forms.
+ER  -
+
+TY  - CPAPER
+ID  - sturmerMeasuringPromiseOpen2016
+TI  - Measuring the promise of open data: Development of the Impact Monitoring Framework
+AU  - Stürmer, Matthias Emmanuel
+PY  - 2016
+DA  - 2016/05
+T2  - Conference for eDemocracy & Open Government
+CY  - Krems an der Donau, Austria
+SP  - 1
+EP  - 12
+UR  - https://doi.org/10.7892/boris.75031
+LA  - en-US
+AB  - It is a challenge to measure the impact of releasing data to the public since the effects may not be directly linked to particular open data activities or substantial impact may only occur several years after publishing the data. This paper proposes a framework to assess the impact of releasing open data by applying the Social Return on Investment (SROI) approach. SROI was developed for organizations intended to generate social and environmental benefits thus fitting the purpose of most open data initiatives. We link the four steps of SROI (input, output, outcome, impact) with the 14 high-value data categories of the G8 Open Data Charter to create a matrix of open data examples, activities, and impacts in each of the data categories. This Impact Monitoring Framework helps data providers to navigate the impact space of open data laying out the conceptual basis for further research.
+ER  -
+
+TY  - RPRT
+ID  - tennantTaleTwoOpens2020
+TI  - A tale of two ’opens’: Intersections between Free and Open Source Software and Open Scholarship
+AU  - Tennant, Jonathan
+AU  - Agarwal, Ritwik
+AU  - Baždarić, Ksenija
+AU  - Brassard, David
+AU  - Crick, Tom
+AU  - Dunleavy, Daniel J.
+AU  - Evans, Thomas Rhys
+AU  - Gardner, Nicholas
+AU  - Gonzalez-Marquez, Monica
+AU  - Graziotin, Daniel
+AU  - Greshake Tzovaras, Bastian
+AU  - Gunnarsson, Daniel
+AU  - Havemann, Johanna
+AU  - Hosseini, Mohammad
+AU  - Katz, Daniel S.
+AU  - Knöchelmann, Marcel
+AU  - Madan, Christopher R
+AU  - Manghi, Paolo
+AU  - Marocchino, Alberto
+AU  - Masuzzo, Paola
+AU  - Murray-Rust, Peter
+AU  - Narayanaswamy, Sanjay
+AU  - Nilsonne, Gustav
+AU  - Pacheco-Mendoza, Josmel
+AU  - Penders, Bart
+AU  - Pourret, Olivier
+AU  - Rera, Michael
+AU  - Samuel, John
+AU  - Steiner, Tobias
+AU  - Stojanovski, Jadranka
+AU  - Uribe-Tirado, Alejandro
+AU  - Vos, Rutger
+AU  - Worthington, Simon
+AU  - Yarkoni, Tal
+PY  - 2020
+DA  - 2020/03/06
+PB  - SocArXiv
+M3  - preprint
+DO  - 10.31235/osf.io/2kxq8
+UR  - https://osf.io/2kxq8
+AB  - There is no clear-cut boundary between Free and Open Source Software and Open Scholarship, and the histories, practices, and fundamental principles between the two remain complex. In this study, we critically appraise the intersections and differences between the two movements. Based on our thematic comparison here, we conclude several key things. First, there is substantial scope for new communities of practice to form within scholarly communities that place sharing and collaboration/open participation at their focus. Second, Both the principles and practices of FOSS can be more deeply ingrained within scholarship, asserting a balance between pragmatism and social ideology. Third, at the present, Open Scholarship risks being subverted and compromised by commercial players. Fourth, the shift and acceleration towards a system of Open Scholarship will be greatly enhanced by a concurrent shift in recognising a broader range of practices and outputs beyond traditional peer review and research articles. In order to achieve this, we propose the formulation of a new type of institutional mandate. We believe that there is substantial need for research funders to invest in sustainable open scholarly infrastructure, and the communities that support them, to avoid the capture and enclosure of key research services that would prevent optimal researcher behaviours. Such a shift could ultimately lead to a healthier scientific culture, and a system where competition is replaced by collaboration, resources (including time and people) are shared and acknowledged more efficiently, and the research becomes inherently more rigorous, verified, and reproducible.
+ER  -
+
+TY  - BOOK
+ID  - unesco.culturefordevelopmentindicatorsMethodologyManual2014
+TI  - Methodology Manual
+AU  - UNESCO. Culture for Development Indicators
+PY  - 2014
+DA  - 2014
+PB  - United Nations Educational, Scientific and Cultural Organization
+CY  - Paris, France
+SN  - 978-92-3-001227-4
+UR  - https://n2t.net/ark:/48223/pf0000229608
+LA  - en-US
+ER  -
+
+TY  - ELEC
+ID  - wielStakeholderEngagementSustainable2024
+TI  - Stakeholder Engagement for Sustainable Open Research Data Support Services: Insights from Interviews and Surveys in Switzerland
+AU  - Wiel, Hester
+AU  - Garassino, Francesco
+AU  - Li, Zhixuan
+AU  - Fraga-González, Gorka
+AU  - Furrer, Eva
+AU  - Held, Leonhard
+PY  - 2024
+DA  - 2024/12/23
+DO  - 10.31222/osf.io/3d5we
+UR  - https://osf.io/3d5we
+LA  - en-US
+AB  - Over the past years, the concept of Open Research Data (ORD) has gained traction as part of broader Open Science initiatives. The benefits of ORD, such as increased cost-effectiveness, transparency, and visibility, are well documented. However, researchers often face barriers, which may be perceived rather than real, hindering the adoption of ORD practices. To address this challenge, we propose using ORD support services as sustainable enablers to stimulate cultural change around ORD. We engaged stakeholders across the University of Zurich and the larger Swiss ORD community to identify which services would best serve as sustainable enablers. After defining ORD support services and categorizing them into six key areas, we conducted surveys and interviews to gather insights on service preferences and barriers to ORD adoption. Our findings reveal a strong preference for simpler, lower-resource services among researchers, highlighting the need for user-friendly and easily accessible support. Experts emphasized the importance of professional data stewardship, robust Research Data Management practices, and customized support to address discipline-specific needs. By combining survey and interview results, we additionally provide a detailed overview of stakeholders’ ideas and suggestions for each proposed support area. Our study results in three recommendations for academic institutions aiming to stimulate a cultural shift towards ORD. By focusing on findable, accessible, and user-friendly services, equipping researchers with fundamental RDM skills, and moving towards the professionalization of data stewardship to provide customized support, institutions can foster the adoption of ORD practices. Ultimately, these measures can enhance the impact and reproducibility of scientific research.
+KW  - Cultural change
+KW  - Institutional policy
+KW  - Open Research Data
+KW  - Stakeholder engagement
+KW  - Sustainable enablers
+ER  -
+
+TY  - JOUR
+ID  - wilkinsonFAIRGuidingPrinciples2016
+TI  - The FAIR Guiding Principles for scientific data management and stewardship
+AU  - Wilkinson, Mark D.
+AU  - Dumontier, Michel
+AU  - Aalbersberg, IJsbrand Jan
+AU  - Appleton, Gabrielle
+AU  - Axton, Myles
+AU  - Baak, Arie
+AU  - Blomberg, Niklas
+AU  - Boiten, Jan-Willem
+AU  - Silva Santos, Luiz Bonino
+AU  - Bourne, Philip E.
+AU  - Bouwman, Jildau
+AU  - Brookes, Anthony J.
+AU  - Clark, Tim
+AU  - Crosas, Mercè
+AU  - Dillo, Ingrid
+AU  - Dumon, Olivier
+AU  - Edmunds, Scott
+AU  - Evelo, Chris T.
+AU  - Finkers, Richard
+AU  - Gonzalez-Beltran, Alejandra
+AU  - Gray, Alasdair J. G.
+AU  - Groth, Paul
+AU  - Goble, Carole
+AU  - Grethe, Jeffrey S.
+AU  - Heringa, Jaap
+AU  - Hoen, Peter A.C
+AU  - Hooft, Rob
+AU  - Kuhn, Tobias
+AU  - Kok, Ruben
+AU  - Kok, Joost
+AU  - Lusher, Scott J.
+AU  - Martone, Maryann E.
+AU  - Mons, Albert
+AU  - Packer, Abel L.
+AU  - Persson, Bengt
+AU  - Rocca-Serra, Philippe
+AU  - Roos, Marco
+AU  - Schaik, Rene
+AU  - Sansone, Susanna-Assunta
+AU  - Schultes, Erik
+AU  - Sengstag, Thierry
+AU  - Slater, Ted
+AU  - Strawn, George
+AU  - Swertz, Morris A.
+AU  - Thompson, Mark
+AU  - Lei, Johan
+AU  - Mulligen, Erik
+AU  - Velterop, Jan
+AU  - Waagmeester, Andra
+AU  - Wittenburg, Peter
+AU  - Wolstencroft, Katherine
+AU  - Zhao, Jun
+AU  - Mons, Barend
+PY  - 2016
+DA  - 2016/03/15
+T2  - Scientific Data
+VL  - 3
+SP  - 160018
+SN  - 2052-4463
+DO  - 10.1038/sdata.2016.18
+UR  - https://www.nature.com/articles/sdata201618
+ER  -
