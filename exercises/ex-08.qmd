@@ -216,25 +216,45 @@ The [Revolution Crossroads Explorer](https://revolutioncrossroads-revxroads-expl
 
 16. How might the outputs of a tool like the Illustration Detector or GlamScribe be published as structured open data alongside the source IIIF manifest?
 
+17. The _Statement of Principles and Best Practices for Responsible AI Use in Libraries, Archives, and Museums_ asks institutions to clearly label all AI-generated or AI-enhanced content, noting why AI was used and the extent of human review [@pattersonStatementPrinciplesBest2026]. If you published the illustrations you detected in Part E as Web Annotations, how would you signal that they were produced by a machine, with which model and confidence threshold, and whether a person checked them? Does GlamScribe do this for its text?
+
 ::: {.callout-tip collapse="true"}
 ## Hints for Part G
 
 - **Q15**: Think about interoperability — IIIF means a pipeline written once can consume images from the BSB, the BnF, or e-codices without institution-specific code. What does that enable at scale?
 - **Q16**: Detected regions can be encoded as [W3C Web Annotations](https://www.w3.org/TR/annotation-model/) and attached to IIIF canvases via the `annotations` property. Have a look at the [IIIF Cookbook](https://iiif.io/api/cookbook/) for annotation examples.
+- **Q17**: The Web Annotation Data Model lets you describe who made an annotation: `creator` can be an agent of type `Software`, not only a `Person`, and `created` records when. For example:
+
+  ```json
+  {
+    "type": "Annotation",
+    "motivation": "tagging",
+    "creator": {
+      "id": "https://huggingface.co/spaces/small-models-for-glam/iiif-illustration-detector",
+      "type": "Software",
+      "name": "IIIF Illustration Detector (confidence threshold 0.9)"
+    },
+    "created": "2027-03-03T10:00:00Z",
+    "body": { "type": "TextualBody", "value": "illustration" },
+    "target": "https://example.org/iiif/canvas/1#xywh=120,340,800,600"
+  }
+  ```
+
+  What is still missing to tell a user whether a person reviewed it? Think about a second annotation, a `label`, or the Manifest's `summary`. See also the [responsible AI section](../sections/characteristics/licences.qmd#beyond-licences-responsible-ai-in-libraries-archives-and-museums) of the course.
 :::
 
 ### Bonus: Run Your Own Local IIIF Server
 
 [tiny-iiif](https://github.com/rsimon/tiny-iiif) is a lightweight, Docker-based tool for hosting your own IIIF Image API server and generating IIIF Presentation API 3.0 manifests automatically from uploaded images.
 
-17. **Get the repository** — clone it or download the ZIP:
+18. **Get the repository** — clone it or download the ZIP:
 
     ```bash
     git clone https://github.com/rsimon/tiny-iiif.git
     cd tiny-iiif
     ```
 
-18. **Configure** — copy the example environment file:
+19. **Configure** — copy the example environment file:
 
     ```bash
     cp .env.example .env
@@ -242,15 +262,15 @@ The [Revolution Crossroads Explorer](https://revolutioncrossroads-revxroads-expl
 
     Default credentials: `tiny / tiny`. IIPImage is used by default; Cantaloupe is available via `COMPOSE_PROFILE=cantaloupe` in `.env`.
 
-19. **Start the server**:
+20. **Start the server**:
 
     ```bash
     docker compose up --build
     ```
 
-20. Open the admin interface at <http://localhost/tiny>, log in, and upload a few images via drag-and-drop — they are automatically converted to pyramidal TIFFs. Create a folder, add your images, and inspect the auto-generated manifest.
+21. Open the admin interface at <http://localhost/tiny>, log in, and upload a few images via drag-and-drop — they are automatically converted to pyramidal TIFFs. Create a folder, add your images, and inspect the auto-generated manifest.
 
-21. **Open the manifest** in Mirador (<https://projectmirador.org/demo/>) or Universal Viewer (<https://www.universalviewer.dev/>). As an extension: can you run the Illustration Detector (Part E) on the manifest your local server just generated?
+22. **Open the manifest** in Mirador (<https://projectmirador.org/demo/>) or Universal Viewer (<https://www.universalviewer.dev/>). As an extension: can you run the Illustration Detector (Part E) on the manifest your local server just generated?
 
 ::: {.callout-tip collapse="true"}
 ## Hints for the Bonus
@@ -273,3 +293,5 @@ The [Revolution Crossroads Explorer](https://revolutioncrossroads-revxroads-expl
 - GlamScribe: <https://glamscribe.com/>
 - Revolution Crossroads Explorer: <https://revolutioncrossroads-revxroads-explorer.static.hf.space/?theme=si>
 - tiny-iiif on GitHub: <https://github.com/rsimon/tiny-iiif>
+
+## References

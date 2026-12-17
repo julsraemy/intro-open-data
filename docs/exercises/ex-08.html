@@ -56,7 +56,27 @@ div.sourceCode
 @media screen {
 pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
 }
-</style>
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+  margin-bottom: 0em;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
 
 
 <script src="../site_libs/quarto-nav/quarto-nav.js"></script>
@@ -429,6 +449,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   <li><a href="#bonus-run-your-own-local-iiif-server" id="toc-bonus-run-your-own-local-iiif-server" class="nav-link" data-scroll-target="#bonus-run-your-own-local-iiif-server">Bonus: Run Your Own Local IIIF Server</a></li>
   </ul></li>
   <li><a href="#additional-resources" id="toc-additional-resources" class="nav-link" data-scroll-target="#additional-resources">Additional Resources</a></li>
+  <li><a href="#references" id="toc-references" class="nav-link" data-scroll-target="#references">References</a></li>
   </ul>
 <div class="toc-actions"><ul><li><a href="https://github.com/julsraemy/intro-open-data/edit/main/exercises/ex-08.qmd" class="toc-action"><i class="bi bi-github"></i>Edit this page</a></li><li><a href="https://github.com/julsraemy/intro-open-data/issues/new/choose" class="toc-action"><i class="bi empty"></i>Report an issue</a></li></ul></div></nav>
     </div>
@@ -472,7 +493,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
     <div>
     <div class="quarto-title-meta-heading">Modified</div>
     <div class="quarto-title-meta-contents">
-      <p class="date-modified">December 16, 2026</p>
+      <p class="date-modified">December 17, 2026</p>
     </div>
   </div>
     
@@ -861,6 +882,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <ol start="15" type="1">
 <li><p>What advantages do the IIIF specifications offer when building ML pipelines across multiple cultural heritage institutions?</p></li>
 <li><p>How might the outputs of a tool like the Illustration Detector or GlamScribe be published as structured open data alongside the source IIIF manifest?</p></li>
+<li><p>The <em>Statement of Principles and Best Practices for Responsible AI Use in Libraries, Archives, and Museums</em> asks institutions to clearly label all AI-generated or AI-enhanced content, noting why AI was used and the extent of human review <span class="citation" data-cites="pattersonStatementPrinciplesBest2026">(<a href="#ref-pattersonStatementPrinciplesBest2026" role="doc-biblioref">Patterson et al., 2026</a>)</span>. If you published the illustrations you detected in Part E as Web Annotations, how would you signal that they were produced by a machine, with which model and confidence threshold, and whether a person checked them? Does GlamScribe do this for its text?</p></li>
 </ol>
 <div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-11-contents" aria-controls="callout-11" aria-expanded="false" aria-label="Toggle callout">
@@ -875,8 +897,22 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <div id="callout-11" class="callout-11-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <ul>
-<li><strong>Q15</strong>: Think about interoperability — IIIF means a pipeline written once can consume images from the BSB, the BnF, or e-codices without institution-specific code. What does that enable at scale?</li>
-<li><strong>Q16</strong>: Detected regions can be encoded as <a href="https://www.w3.org/TR/annotation-model/">W3C Web Annotations</a> and attached to IIIF canvases via the <code>annotations</code> property. Have a look at the <a href="https://iiif.io/api/cookbook/">IIIF Cookbook</a> for annotation examples.</li>
+<li><p><strong>Q15</strong>: Think about interoperability — IIIF means a pipeline written once can consume images from the BSB, the BnF, or e-codices without institution-specific code. What does that enable at scale?</p></li>
+<li><p><strong>Q16</strong>: Detected regions can be encoded as <a href="https://www.w3.org/TR/annotation-model/">W3C Web Annotations</a> and attached to IIIF canvases via the <code>annotations</code> property. Have a look at the <a href="https://iiif.io/api/cookbook/">IIIF Cookbook</a> for annotation examples.</p></li>
+<li><p><strong>Q17</strong>: The Web Annotation Data Model lets you describe who made an annotation: <code>creator</code> can be an agent of type <code>Software</code>, not only a <code>Person</code>, and <code>created</code> records when. For example:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode numberSource json number-lines code-with-copy"><code class="sourceCode json"><span id="cb1-1"><a href="#cb1-1"></a><span class="fu">{</span></span>
+<span id="cb1-2"><a href="#cb1-2"></a>  <span class="dt">"type"</span><span class="fu">:</span> <span class="st">"Annotation"</span><span class="fu">,</span></span>
+<span id="cb1-3"><a href="#cb1-3"></a>  <span class="dt">"motivation"</span><span class="fu">:</span> <span class="st">"tagging"</span><span class="fu">,</span></span>
+<span id="cb1-4"><a href="#cb1-4"></a>  <span class="dt">"creator"</span><span class="fu">:</span> <span class="fu">{</span></span>
+<span id="cb1-5"><a href="#cb1-5"></a>    <span class="dt">"id"</span><span class="fu">:</span> <span class="st">"https://huggingface.co/spaces/small-models-for-glam/iiif-illustration-detector"</span><span class="fu">,</span></span>
+<span id="cb1-6"><a href="#cb1-6"></a>    <span class="dt">"type"</span><span class="fu">:</span> <span class="st">"Software"</span><span class="fu">,</span></span>
+<span id="cb1-7"><a href="#cb1-7"></a>    <span class="dt">"name"</span><span class="fu">:</span> <span class="st">"IIIF Illustration Detector (confidence threshold 0.9)"</span></span>
+<span id="cb1-8"><a href="#cb1-8"></a>  <span class="fu">},</span></span>
+<span id="cb1-9"><a href="#cb1-9"></a>  <span class="dt">"created"</span><span class="fu">:</span> <span class="st">"2027-03-03T10:00:00Z"</span><span class="fu">,</span></span>
+<span id="cb1-10"><a href="#cb1-10"></a>  <span class="dt">"body"</span><span class="fu">:</span> <span class="fu">{</span> <span class="dt">"type"</span><span class="fu">:</span> <span class="st">"TextualBody"</span><span class="fu">,</span> <span class="dt">"value"</span><span class="fu">:</span> <span class="st">"illustration"</span> <span class="fu">},</span></span>
+<span id="cb1-11"><a href="#cb1-11"></a>  <span class="dt">"target"</span><span class="fu">:</span> <span class="st">"https://example.org/iiif/canvas/1#xywh=120,340,800,600"</span></span>
+<span id="cb1-12"><a href="#cb1-12"></a><span class="fu">}</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>What is still missing to tell a user whether a person reviewed it? Think about a second annotation, a <code>label</code>, or the Manifest’s <code>summary</code>. See also the <a href="../sections/characteristics/licences.html#beyond-licences-responsible-ai-in-libraries-archives-and-museums">responsible AI section</a> of the course.</p></li>
 </ul>
 </div>
 </div>
@@ -885,15 +921,15 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <section id="bonus-run-your-own-local-iiif-server" class="level3">
 <h3 class="anchored" data-anchor-id="bonus-run-your-own-local-iiif-server">Bonus: Run Your Own Local IIIF Server</h3>
 <p><a href="https://github.com/rsimon/tiny-iiif">tiny-iiif</a> is a lightweight, Docker-based tool for hosting your own IIIF Image API server and generating IIIF Presentation API 3.0 manifests automatically from uploaded images.</p>
-<ol start="17" type="1">
+<ol start="18" type="1">
 <li><p><strong>Get the repository</strong> — clone it or download the ZIP:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode numberSource bash number-lines code-with-copy"><code class="sourceCode bash"><span id="cb1-1"><a href="#cb1-1"></a><span class="fu">git</span> clone https://github.com/rsimon/tiny-iiif.git</span>
-<span id="cb1-2"><a href="#cb1-2"></a><span class="bu">cd</span> tiny-iiif</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div></li>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2"><pre class="sourceCode numberSource bash number-lines code-with-copy"><code class="sourceCode bash"><span id="cb2-1"><a href="#cb2-1"></a><span class="fu">git</span> clone https://github.com/rsimon/tiny-iiif.git</span>
+<span id="cb2-2"><a href="#cb2-2"></a><span class="bu">cd</span> tiny-iiif</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div></li>
 <li><p><strong>Configure</strong> — copy the example environment file:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2"><pre class="sourceCode numberSource bash number-lines code-with-copy"><code class="sourceCode bash"><span id="cb2-1"><a href="#cb2-1"></a><span class="fu">cp</span> .env.example .env</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb3"><pre class="sourceCode numberSource bash number-lines code-with-copy"><code class="sourceCode bash"><span id="cb3-1"><a href="#cb3-1"></a><span class="fu">cp</span> .env.example .env</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p>Default credentials: <code>tiny / tiny</code>. IIPImage is used by default; Cantaloupe is available via <code>COMPOSE_PROFILE=cantaloupe</code> in <code>.env</code>.</p></li>
 <li><p><strong>Start the server</strong>:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb3"><pre class="sourceCode numberSource bash number-lines code-with-copy"><code class="sourceCode bash"><span id="cb3-1"><a href="#cb3-1"></a><span class="ex">docker</span> compose up <span class="at">--build</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div></li>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb4"><pre class="sourceCode numberSource bash number-lines code-with-copy"><code class="sourceCode bash"><span id="cb4-1"><a href="#cb4-1"></a><span class="ex">docker</span> compose up <span class="at">--build</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div></li>
 <li><p>Open the admin interface at <a href="http://localhost/tiny" class="uri">http://localhost/tiny</a>, log in, and upload a few images via drag-and-drop — they are automatically converted to pyramidal TIFFs. Create a folder, add your images, and inspect the auto-generated manifest.</p></li>
 <li><p><strong>Open the manifest</strong> in Mirador (<a href="https://projectmirador.org/demo/" class="uri">https://projectmirador.org/demo/</a>) or Universal Viewer (<a href="https://www.universalviewer.dev/" class="uri">https://www.universalviewer.dev/</a>). As an extension: can you run the Illustration Detector (Part E) on the manifest your local server just generated?</p></li>
 </ol>
@@ -934,11 +970,19 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <li>Revolution Crossroads Explorer: <a href="https://revolutioncrossroads-revxroads-explorer.static.hf.space/?theme=si" class="uri">https://revolutioncrossroads-revxroads-explorer.static.hf.space/?theme=si</a></li>
 <li>tiny-iiif on GitHub: <a href="https://github.com/rsimon/tiny-iiif" class="uri">https://github.com/rsimon/tiny-iiif</a></li>
 </ul>
+</section>
+<section id="references" class="level2">
+
+
 
 
 </section>
 
-<a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a><div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" id="quarto-reuse"><h2 class="anchored quarto-appendix-heading">Reuse</h2><div class="quarto-appendix-contents"><div><a rel="license" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></div></div></section></div></main> <!-- /main -->
+<a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a><div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" role="doc-bibliography" id="quarto-bibliography"><h2 class="anchored quarto-appendix-heading">References</h2><div id="refs" class="references csl-bib-body hanging-indent" data-entry-spacing="0" data-line-spacing="2" role="list">
+<div id="ref-pattersonStatementPrinciplesBest2026" class="csl-entry" role="listitem">
+Patterson, B., Chapel, J., Manton, J., &amp; Shetenhelm, S. (2026). <em>Statement of <span>Principles</span> and <span>Best Practices</span> for <span>Responsible AI Use</span> in <span>Libraries</span>, <span>Archives</span>, and <span>Museums</span></em> (Version 1.0) [Statement]. Zenodo. <a href="https://doi.org/10.5281/zenodo.25305635">https://doi.org/10.5281/zenodo.25305635</a>
+</div>
+</div></section><section class="quarto-appendix-contents" id="quarto-reuse"><h2 class="anchored quarto-appendix-heading">Reuse</h2><div class="quarto-appendix-contents"><div><a rel="license" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></div></div></section></div></main> <!-- /main -->
 <script>
 document.addEventListener("DOMContentLoaded", function () {
   var nav = document.querySelector(".principle-nav");

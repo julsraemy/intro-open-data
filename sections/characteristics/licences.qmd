@@ -144,7 +144,7 @@ ODbL is somewhat equivalent to CC BY-SA [@santosDonneesRechercheCadre2020].
 
 And others... &rarr; see for instance <https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/licensing-a-repository>
 
-## Responsable AI Licenses (RAIL)
+## Responsible AI Licenses (RAIL)
 
 Responsible AI Licenses (RAIL) are a class of licenses designed to encourage the responsible use of an AI artifact being licensed by including a set of use restrictions applied to AI artifact. RAILs can be more or less restrictive depending on the aims of the licensor. For instance, a license can be RAIL while being a proprietary license, or a license just allowing the use of the AI feature for research purposes and without allowing distribution of derivative versions. 
 
@@ -168,9 +168,22 @@ RAILs can be used to license data (D), Apps (A), models (M), and source code (S)
 ## I Hate AI License (IHAIL)
 
 - Based on CC BY 4.0
-- It prohibits the use of the material with Artifical Intelligence (AI) technologies while allowing sharing, adaptation, and commercial use under certain terms.
+- It prohibits the use of the material with Artificial Intelligence (AI) technologies while allowing sharing, adaptation, and commercial use under certain terms.
 
 <https://ihateailicense.eu/>
+
+## Beyond Licences: Responsible AI in Libraries, Archives and Museums
+
+Licences such as RAIL or IHAIL set conditions on reuse, but they do not tell an institution how to use AI itself. The _Statement of Principles and Best Practices for Responsible AI Use in Libraries, Archives, and Museums_, written by practitioners from the University of Utah, Boston Public Library and Yale Library with the AI4LAM community, proposes twelve principles under three pillars [@pattersonStatementPrinciplesBest2026]:
+
+| Trust | Agency | Sustainability |
+|---|---|---|
+| Community | Autonomy | Environmental Impact |
+| Accountability | Assessment | Knowledge and Labor |
+| Transparency | Infrastructure | Standards |
+| Equity of Access | Interoperability | Fiscal Responsibility |
+
+It covers both established machine-learning tools (OCR, handwritten text recognition, speech-to-text) and generative AI, and starts from a simple question: is AI the right tool for the purpose at all? Two best practices relate directly to licensing and reuse: institutions should **refuse terms that grant exclusive rights to collections** or enable their extraction for commercial AI development without reciprocity, and they should **clearly label AI-generated or AI-enhanced content**, noting why AI was used and the extent of human review.
 
 ## Recommendations for Open (Research) Data
 

@@ -62,4 +62,15 @@ format:
 
 @carrollOperationalizingCAREFAIR2021
 
+## CARE and AI
+
+Many of the CARE concerns reappear when cultural heritage institutions use artificial intelligence. The _Statement of Principles and Best Practices for Responsible AI Use in Libraries, Archives, and Museums_ [@pattersonStatementPrinciplesBest2026] echoes them in several best practices:
+
+- **Governance with communities** (Collective Benefit, Authority to Control): AI decisions should be taken in governance structures that include patrons, community members and staff at all levels
+- **A right to refuse**: users should be able to opt out of AI use of materials depicting their community
+- **Local infrastructure for sensitive collections** (Authority to Control): sensitive, restricted or culturally sovereign collections should stay on local infrastructure whenever possible, rather than be sent to external commercial services
+- **Attention to bias** (Responsibility, Ethics): AI-generated metadata and descriptions should be checked for bias, with priority given to communities that have been underrepresented or misrepresented
+
+The statement also notes a tension that CARE helps to think through: **greater representation can also mean greater exposure** to surveillance and misuse, a risk institutions should weigh with the communities concerned.
+
 ## References
