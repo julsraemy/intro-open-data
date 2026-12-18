@@ -44,131 +44,9 @@ IIIF (pronounced "triple-eye-eff") is two things at once [@snydmanInternationalI
 
 ![From silos to an ecosystem of interoperable repositories](https://julsraemy.ch/assets/images/silos_to_iiif.gif)
 
-## IIIF Around the World
+## What IIIF Makes Possible
 
-```{=html}
-<div class="embed-frame">
-  <iframe src="https://julsraemy.ch/prezi/assets/iiif-map.html" title="Map of institutions implementing IIIF and of IIIF Consortium members" loading="lazy" allowfullscreen></iframe>
-</div>
-<p class="embed-caption">Drag to pan, use the + and − buttons to zoom, click a category in the legend to hide it, or search for an institution. Data from the IIIF community map (<a href="https://bit.ly/iiifmap">https://bit.ly/iiifmap</a>) and the <a href="https://iiif.io/community/consortium/">IIIF Consortium</a> members page.</p>
-```
-
-- **State and National Libraries**: Bavarian State Library, French National Library (BnF), British Library, Library of Congress, National Library of Wales, National Library of Scotland, Vatican Library, Zentralbibliothek Zürich, etc.
-- **Archives**: Swiss Federal Archives, Swedish National Archives, Internet Archive, Indigenous Digital Archive, etc.
-- **Museums & Galleries**: Art Institute of Chicago, J. Paul Getty Trust, Rijksmuseum, Smithsonian, Victoria & Albert Museum, National Gallery of Art, Yale Center for British Art, etc.
-- **Universities & Research Institutions**: Cambridge, Harvard, Oxford, Stanford, Yale, Kyoto University, Swiss National Data and Service Center for the Humanities (DaSCH), etc.
-- **Aggregators/Facilitators**: Europeana, Digital Public Library of America (DPLA), Cultural Japan, OCLC CONTENTdm, etc.
-
-The [IIIF Consortium](https://iiif.io/community/consortium/) (73 members in 2026) funds and coordinates the community, but the specifications are developed openly and anyone can take part in the [community groups](https://iiif.io/community/groups/).
-
-## IIIF in Switzerland
-
-In 2019, a white paper produced as part of the TICKS project (_Towards IIIF-Compliance Knowledge in Switzerland_, HEG Genève) set out measures for deploying IIIF in Swiss cultural heritage institutions. The question is no longer whether IIIF has a place in Switzerland, but where it is already in use, and at which level of the specifications. The report _IIIF in Switzerland_ surveys the Swiss platforms that publish IIIF resources meeting explicit compatibility criteria [@raemyIIIFSwitzerlandLandscape2026].
-
-:::: {.stat-row}
-::: {.stat}
-28
-
-platforms surveyed
-:::
-::: {.stat}
-21
-
-publish Presentation API resources
-:::
-::: {.stat}
-8 / 12
-
-on Presentation API 3.0 / still on 2.x
-:::
-::: {.stat}
-650k+
-
-interoperable Manifests
-:::
-::::
-
-The platforms are run by national and cantonal libraries, municipal and federal archives, universities, research infrastructures, museums and foundations. A selection:
-
-| Platform | Operator | Content | Image API | Presentation API | Manifests |
-|---|---|---|---|---|---|
-| [e-codices](https://www.e-codices.ch/) | University of Fribourg | Medieval and early modern manuscripts | 2.1 | 2.x | >3,000 |
-| [e-manuscripta](https://www.e-manuscripta.ch/) | Zentralbibliothek Zürich and partners | Manuscripts and archival material | 2.1 | 2.x | ~200,000 |
-| [e-rara](https://www.e-rara.ch/) | ETH Library and partner libraries | Printed books | 2.1 | 2.x | ~150,000 |
-| [Fragmentarium](https://fragmentarium.ms/) | Fragmentarium, Fribourg | Medieval manuscript fragments | 2.1 | 2.x | >8,000 |
-| [Books as Data](https://books-as-data.ch/en) | UB Basel, ZB Zürich, ZHB Luzern | Digitised books as research data | 3.0 | 3.0 | >180,000 |
-| [Minutes of the Federal Council](https://www.chgov.bar.admin.ch/) | Swiss Federal Archives | Minutes of the Federal Council, 1848-1975 | 2.1 | 3.0 | >10,000 |
-| [PARC](https://www.parc-portal.org/) | University of Basel | Portal for African Research Collections | 3.0 | 3.0 | >95,000 |
-| [Swiss Performing Arts Platform](https://www.performing-arts.ch/) | SAPA | Theatre and dance heritage | 3.0 | 3.0 | >1,800 |
-| [SKKG Digital Collection](https://digital.skkg.ch/) | SKKG, Winterthur | Art, culture and history collection | 3.0 | 3.0 | >60,000 |
-| [Hedera](https://hedera.unige.ch/) | University of Geneva | Research and cultural heritage data | 3.0 | 3.0 | >18,000 |
-| [Kunstmuseum Basel](https://iiif.kumu.swiss/) | Kunstmuseum Basel | Art collection | 3.0 | Image API only | n/a |
-| [PTT Archives & Museum of Communication](https://mfk.rechercheonline.ch/) | Museum of Communication, Bern | Communication history, PTT records | 3.0 | Image API only | n/a |
-
-: Selected Swiss IIIF platforms, from version 1.2 of the report [@raemyIIIFSwitzerlandLandscape2026]. The full list of 28 platforms is available as a CSV file on [Zenodo](https://doi.org/10.5281/zenodo.24721205).
-
-A few things to notice:
-
-- **The pioneers are still on version 2.x.** The long-standing shared library portals (e-codices, e-manuscripta, e-rara, e-periodica, Fragmentarium) adopted IIIF early, which is precisely why they still publish Presentation API 2.x. Newer platforms (Books as Data, SAPA, SKKG, PARC, Hedera) start directly with 3.0.
-- **Image API alone is not enough.** Seven platforms are listed for their Image API only: their images can be zoomed and reused, but without Manifests they cannot be opened as complete objects in another viewer.
-- **Compatibility is a matter of detail.** Several platforms declare services that do not respond, or Manifests that download instead of opening. Other Swiss implementations exist but are not (fully) compatible with the specifications.
-
-**A Swiss example in a IIIF viewer.** Isabelle Kaiser's _Sous les étoiles_ (1890), held by the Zentralbibliothek Zürich and published on e-rara, opened from its Manifest in Clover, a viewer developed by Northwestern University:
-
-```{=html}
-<div class="embed-frame">
-  <iframe src="https://julsraemy.ch/prezi/assets/clover.html?iiif-content=https://www.e-rara.ch/i3f/v20/30561631/manifest" title="Isabelle Kaiser, Sous les étoiles (1890), e-rara, in the Clover IIIF viewer" loading="lazy" allowfullscreen></iframe>
-</div>
-<p class="embed-caption">Kaiser, Isabelle. <em>Sous les étoiles : poésies</em>. Genève : H. Georg, 1890. Zentralbibliothek Zürich, CFM K 955. <a href="https://doi.org/10.3931/e-rara-139152">https://doi.org/10.3931/e-rara-139152</a>. Manifest: <a href="https://www.e-rara.ch/i3f/v20/30561631/manifest">https://www.e-rara.ch/i3f/v20/30561631/manifest</a></p>
-```
-
-:::: {.showcase-grid}
-::: {.showcase-card}
-![](https://iiif.ptt-archiv.ch/iiif/3/P-38-2-1851-08.jp2/full/600,/0/default.jpg){fig-alt="Swiss postal routes map of 1851, PTT Archives"}
-
-::: {.card-body}
-PTT Archives
-
-The 1851 map of Swiss postal routes, served by an Image API 3.0 server. The image above is just a URL: `…/full/600,/0/default.jpg`.
-
-[info.json](https://iiif.ptt-archiv.ch/iiif/3/P-38-2-1851-08.jp2/info.json) · [record](https://mfk.rechercheonline.ch/pttarchiv:188028)
-:::
-:::
-
-::: {.showcase-card}
-::: {.card-body}
-Minutes of the Federal Council
-
-The Swiss Federal Archives publish the minutes of the Federal Council (1848-1975) with Presentation API 3.0 and Content Search: you can search the full text from within the viewer.
-
-[Platform](https://www.chgov.bar.admin.ch/) · [Top Collection](https://api.chgov.bar.admin.ch/manifests/root.json)
-:::
-:::
-
-::: {.showcase-card}
-<video src="https://julsraemy.ch/prezi/assets/mirador-album-layers.mp4" controls loop muted playsinline></video>
-
-::: {.card-body}
-A photo album, several layers
-
-Album 31 of the Kreis family (1926-1928), Cultural Anthropology Switzerland (CAS), Basel: one Canvas per page, with or without protective tissue, in a single Manifest [@cornutRethinkingPhotoAlbum2026].
-
-[Manifest](https://julsraemy.ch/hostiiing/manifests/SGV_10A_00031_layers.json)
-:::
-:::
-::::
-
-**Swiss members of the IIIF Consortium** include the DaSCH (University of Basel) and the University of Bern. See the report for the full list and for pointers to implementation resources [@raemyIIIFSwitzerlandLandscape2026].
-
-## Practices
-
-![](https://julsraemy.ch/prezi/assets/use_cases-specifications-1.svg)
-
-@raemyLinkedOpenUsable2024a
-
-## Showcases
-
-What does IIIF make possible? Each example below relies on the same open APIs, which is why the content can also be opened in other viewers.
+Before looking at how IIIF works, here is what it lets you do. Each example relies on the same open APIs, which is why the content can also be opened in other viewers.
 
 :::: {.showcase-grid}
 ::: {.showcase-card}
@@ -308,6 +186,122 @@ An output of the Revolution Crossroads project (Library of Congress, NARA, Smith
 :::
 ::::
 
+## IIIF Around the World
+
+```{=html}
+<div class="embed-frame">
+  <iframe src="https://julsraemy.ch/prezi/assets/iiif-map.html" title="Map of institutions implementing IIIF and of IIIF Consortium members" loading="lazy" allowfullscreen></iframe>
+</div>
+<p class="embed-caption">Drag to pan, use the + and − buttons to zoom, click a category in the legend to hide it, or search for an institution. Data from the IIIF community map (<a href="https://bit.ly/iiifmap">https://bit.ly/iiifmap</a>) and the <a href="https://iiif.io/community/consortium/">IIIF Consortium</a> members page.</p>
+```
+
+- **State and National Libraries**: Bavarian State Library, French National Library (BnF), British Library, Library of Congress, National Library of Wales, National Library of Scotland, Vatican Library, Zentralbibliothek Zürich, etc.
+- **Archives**: Swiss Federal Archives, Swedish National Archives, Internet Archive, Indigenous Digital Archive, etc.
+- **Museums & Galleries**: Art Institute of Chicago, J. Paul Getty Trust, Rijksmuseum, Smithsonian, Victoria & Albert Museum, National Gallery of Art, Yale Center for British Art, etc.
+- **Universities & Research Institutions**: Cambridge, Harvard, Oxford, Stanford, Yale, Kyoto University, Swiss National Data and Service Center for the Humanities (DaSCH), etc.
+- **Aggregators/Facilitators**: Europeana, Digital Public Library of America (DPLA), Cultural Japan, OCLC CONTENTdm, etc.
+
+The [IIIF Consortium](https://iiif.io/community/consortium/) (73 members in 2026) funds and coordinates the community, but the specifications are developed openly and anyone can take part in the [community groups](https://iiif.io/community/groups/).
+
+## IIIF in Switzerland
+
+In 2019, a white paper produced as part of the TICKS project (_Towards IIIF-Compliance Knowledge in Switzerland_, HEG Genève) set out measures for deploying IIIF in Swiss cultural heritage institutions. The question is no longer whether IIIF has a place in Switzerland, but where it is already in use, and at which level of the specifications. The report _IIIF in Switzerland_ surveys the Swiss platforms that publish IIIF resources meeting explicit compatibility criteria [@raemyIIIFSwitzerlandLandscape2026].
+
+:::: {.stat-row}
+::: {.stat}
+28
+
+platforms surveyed
+:::
+::: {.stat}
+21
+
+publish Presentation API resources
+:::
+::: {.stat}
+8 / 12
+
+on Presentation API 3.0 / still on 2.x
+:::
+::: {.stat}
+650k+
+
+interoperable Manifests
+:::
+::::
+
+The platforms are run by national and cantonal libraries, municipal and federal archives, universities, research infrastructures, museums and foundations. A selection:
+
+| Platform | Operator | Content | Image API | Presentation API | Manifests |
+|---|---|---|---|---|---|
+| [e-codices](https://www.e-codices.ch/) | University of Fribourg | Medieval and early modern manuscripts | 2.1 | 2.x | >3,000 |
+| [e-manuscripta](https://www.e-manuscripta.ch/) | Zentralbibliothek Zürich and partners | Manuscripts and archival material | 2.1 | 2.x | ~200,000 |
+| [e-rara](https://www.e-rara.ch/) | ETH Library and partner libraries | Printed books | 2.1 | 2.x | ~150,000 |
+| [Fragmentarium](https://fragmentarium.ms/) | Fragmentarium, Fribourg | Medieval manuscript fragments | 2.1 | 2.x | >8,000 |
+| [Books as Data](https://books-as-data.ch/en) | UB Basel, ZB Zürich, ZHB Luzern | Digitised books as research data | 3.0 | 3.0 | >180,000 |
+| [Minutes of the Federal Council](https://www.chgov.bar.admin.ch/) | Swiss Federal Archives | Minutes of the Federal Council, 1848-1975 | 2.1 | 3.0 | >10,000 |
+| [PARC](https://www.parc-portal.org/) | University of Basel | Portal for African Research Collections | 3.0 | 3.0 | >95,000 |
+| [Swiss Performing Arts Platform](https://www.performing-arts.ch/) | SAPA | Theatre and dance heritage | 3.0 | 3.0 | >1,800 |
+| [SKKG Digital Collection](https://digital.skkg.ch/) | SKKG, Winterthur | Art, culture and history collection | 3.0 | 3.0 | >60,000 |
+| [Hedera](https://hedera.unige.ch/) | University of Geneva | Research and cultural heritage data | 3.0 | 3.0 | >18,000 |
+| [Kunstmuseum Basel](https://iiif.kumu.swiss/) | Kunstmuseum Basel | Art collection | 3.0 | Image API only | n/a |
+| [PTT Archives & Museum of Communication](https://mfk.rechercheonline.ch/) | Museum of Communication, Bern | Communication history, PTT records | 3.0 | Image API only | n/a |
+
+: Selected Swiss IIIF platforms, from version 1.2 of the report [@raemyIIIFSwitzerlandLandscape2026]. The full list of 28 platforms is available as a CSV file on [Zenodo](https://doi.org/10.5281/zenodo.24721205).
+
+A few things to notice:
+
+- **The pioneers are still on version 2.x.** The long-standing shared library portals (e-codices, e-manuscripta, e-rara, e-periodica, Fragmentarium) adopted IIIF early, which is precisely why they still publish Presentation API 2.x. Newer platforms (Books as Data, SAPA, SKKG, PARC, Hedera) start directly with 3.0.
+- **Image API alone is not enough.** Seven platforms are listed for their Image API only: their images can be zoomed and reused, but without Manifests they cannot be opened as complete objects in another viewer.
+- **Compatibility is a matter of detail.** Several platforms declare services that do not respond, or Manifests that download instead of opening. Other Swiss implementations exist but are not (fully) compatible with the specifications.
+
+**A Swiss example in a IIIF viewer.** Isabelle Kaiser's _Sous les étoiles_ (1890), held by the Zentralbibliothek Zürich and published on e-rara, opened from its Manifest in Clover, a viewer developed by Northwestern University:
+
+```{=html}
+<div class="embed-frame">
+  <iframe src="https://julsraemy.ch/prezi/assets/clover.html?iiif-content=https://www.e-rara.ch/i3f/v20/30561631/manifest" title="Isabelle Kaiser, Sous les étoiles (1890), e-rara, in the Clover IIIF viewer" loading="lazy" allowfullscreen></iframe>
+</div>
+<p class="embed-caption">Kaiser, Isabelle. <em>Sous les étoiles : poésies</em>. Genève : H. Georg, 1890. Zentralbibliothek Zürich, CFM K 955. <a href="https://doi.org/10.3931/e-rara-139152">https://doi.org/10.3931/e-rara-139152</a>. Manifest: <a href="https://www.e-rara.ch/i3f/v20/30561631/manifest">https://www.e-rara.ch/i3f/v20/30561631/manifest</a></p>
+```
+
+:::: {.showcase-grid}
+::: {.showcase-card}
+![](https://iiif.ptt-archiv.ch/iiif/3/P-38-2-1851-08.jp2/full/600,/0/default.jpg){fig-alt="Swiss postal routes map of 1851, PTT Archives"}
+
+::: {.card-body}
+PTT Archives
+
+The 1851 map of Swiss postal routes, served by an Image API 3.0 server. The image above is just a URL: `…/full/600,/0/default.jpg`.
+
+[info.json](https://iiif.ptt-archiv.ch/iiif/3/P-38-2-1851-08.jp2/info.json) · [record](https://mfk.rechercheonline.ch/pttarchiv:188028)
+:::
+:::
+
+::: {.showcase-card}
+::: {.card-body}
+Minutes of the Federal Council
+
+The Swiss Federal Archives publish the minutes of the Federal Council (1848-1975) with Presentation API 3.0 and Content Search: you can search the full text from within the viewer.
+
+[Platform](https://www.chgov.bar.admin.ch/) · [Top Collection](https://api.chgov.bar.admin.ch/manifests/root.json)
+:::
+:::
+
+::: {.showcase-card}
+<video src="https://julsraemy.ch/prezi/assets/mirador-album-layers.mp4" controls loop muted playsinline></video>
+
+::: {.card-body}
+A photo album, several layers
+
+Album 31 of the Kreis family (1926-1928), Cultural Anthropology Switzerland (CAS), Basel: one Canvas per page, with or without protective tissue, in a single Manifest [@cornutRethinkingPhotoAlbum2026].
+
+[Manifest](https://julsraemy.ch/hostiiing/manifests/SGV_10A_00031_layers.json)
+:::
+:::
+::::
+
+**Swiss members of the IIIF Consortium** include the DaSCH (University of Basel) and the University of Bern. See the report for the full list and for pointers to implementation resources [@raemyIIIFSwitzerlandLandscape2026].
+
 ## Interchangeable Viewers
 
 The same Manifest can be opened in any compatible viewer: the institution does not have to choose for its users.
@@ -365,6 +359,8 @@ A well-defined interface makes the building blocks interchangeable: you can chan
 
 ## IIIF Specifications
 
+All of this rests on six APIs, each with a specific role. The Presentation API also has [registered extensions](https://iiif.io/api/extension/) for more specialised needs: [navPlace](https://iiif.io/api/extension/navplace/) (geographic coordinates), [Text Granularity](https://iiif.io/api/extension/text-granularity/) (whether a transcription covers a page, a line or a word) and [Georeference](https://iiif.io/api/extension/georef/) (placing a digitised map on a modern one).
+
 | **Application programming interface (API)** | **Description** |
 |---|---|
 | Image API | The IIIF Image API specifies a web service that returns an image in response to a standard HTTP(S) request. The URI can specify the region, size, rotation, quality characteristics and format of the requested image. |
@@ -376,11 +372,13 @@ A well-defined interface makes the building blocks interchangeable: you can chan
 
 <https://iiif.io/api>
 
-_The Image and Presentation APIs are referred to as the core IIIF APIs_
+### The Core APIs
 
-![](https://julsraemy.ch/prezi/assets/mirador-coreapis.png)
+The Image and Presentation APIs are referred to as the core IIIF APIs: the first delivers the pixels, the second describes the structure of the object so that a viewer can display it.
 
-**IIIF Image API: a URL that says it all**
+![_Portfolio of illustrations showing the White bicycles: then and now_ (1896), Northwestern University Libraries, in the Clover viewer](https://julsraemy.ch/prezi/assets/iiif-apis-clover.png){fig-alt="The Clover viewer showing a digitised object, with the parts provided by the Image API and by the Presentation API highlighted"}
+
+### Image API: a URL That Says It All
 
 ![](https://iiif.io/api/image/3.0/img/transformation.png)
 
@@ -444,7 +442,18 @@ D
 One master image, every variant on demand: no derivatives prepared in advance, and each one can be cited by its URL. Try it yourself with the [IIIF Image Inspector](https://iiifimage.link/).
 :::
 
-**IIIF Presentation API**
+### Image API: the Tile Pyramid
+
+How can a viewer zoom smoothly into a very large image? The image is available at several resolutions, each cut into tiles, like a pyramid. The viewer reads the available sizes and tiles in the `info.json` file, then requests only the tiles needed for the current view. Zoom and pan in the image to see which level and which tiles are used:
+
+```{=html}
+<div class="embed-frame embed-tall">
+  <iframe src="https://pages.allmaps.org/iiif-pyramid/embed/?url=https%3A%2F%2Fiiif.micr.io%2FhsdOg&amp;layout=split&amp;header=1&amp;controls=1&amp;minimaps=1&amp;table=1&amp;grid=1&amp;figure=0&amp;sync=1&amp;scrollZoom=0&amp;tilt=right&amp;pyramidLayout=stacked#v=1&amp;image=0%2C0%2C1.557942287&amp;pyramid=0%2C0%2C1.128589247&amp;level=8&amp;layout=split&amp;split=50&amp;tilt=right&amp;arrangement=stacked&amp;grid=1&amp;figure=0&amp;sync=1" title="Allmaps IIIF Pyramid" loading="lazy" allowfullscreen></iframe>
+</div>
+<p class="embed-caption">Allmaps IIIF Pyramid: <a href="https://pages.allmaps.org/iiif-pyramid/">https://pages.allmaps.org/iiif-pyramid/</a></p>
+```
+
+### Presentation API
 
 The Presentation API is a JSON-LD web service that describes the structure and layout of an object or a collection, in order to drive a remote viewing experience.
 
@@ -463,7 +472,7 @@ The Presentation API is a JSON-LD web service that describes the structure and l
 
 ![](https://julsraemy.ch/prezi/assets/iiif-presentation-kaiser.svg)
 
-**Main versions of the Presentation API**
+### Presentation API: Main Versions
 
 | | [Presentation API 2.1](https://iiif.io/api/presentation/2.1/) | [Presentation API 3.0](https://iiif.io/api/presentation/3.0/) | [Presentation API 4.0](https://iiif.io/api/presentation/4.0/) (beta) |
 |---|---|---|---|
@@ -748,6 +757,14 @@ Most recent viewers read both 2.1 and 3.0; some already understand 4.0 (see the 
 
 <https://manifests.collections.yale.edu/yuag/obj/293797>
 :::
+
+### How the Specifications Are Made
+
+The specifications start from use cases brought by the community, which are discussed openly on GitHub, then reviewed and approved before publication.
+
+![](https://julsraemy.ch/prezi/assets/use_cases-specifications-1.svg)
+
+@raemyLinkedOpenUsable2024a
 
 ## Learn More
 

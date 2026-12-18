@@ -64,3 +64,4 @@
 .stat p { margin: 0; font-size: 0.85rem; }
 .stat p:first-child { font-size: 1.8rem; font-weight: 700; line-height: 1.1; color: var(--bs-primary); }
 .showcase-grid.contain img { object-fit: contain; aspect-ratio: 1 / 1; background: transparent; padding: 0.5rem; }
+.embed-frame.embed-tall { aspect-ratio: auto; height: 640px; }

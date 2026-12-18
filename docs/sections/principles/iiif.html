@@ -611,13 +611,20 @@ div.csl-indent {
     <h2 id="toc-title">On this page</h2>
    
   <ul>
-  <li><a href="#iiif-around-the-world" id="toc-iiif-around-the-world" class="nav-link active" data-scroll-target="#iiif-around-the-world">IIIF Around the World</a></li>
+  <li><a href="#what-iiif-makes-possible" id="toc-what-iiif-makes-possible" class="nav-link active" data-scroll-target="#what-iiif-makes-possible">What IIIF Makes Possible</a></li>
+  <li><a href="#iiif-around-the-world" id="toc-iiif-around-the-world" class="nav-link" data-scroll-target="#iiif-around-the-world">IIIF Around the World</a></li>
   <li><a href="#iiif-in-switzerland" id="toc-iiif-in-switzerland" class="nav-link" data-scroll-target="#iiif-in-switzerland">IIIF in Switzerland</a></li>
-  <li><a href="#practices" id="toc-practices" class="nav-link" data-scroll-target="#practices">Practices</a></li>
-  <li><a href="#showcases" id="toc-showcases" class="nav-link" data-scroll-target="#showcases">Showcases</a></li>
   <li><a href="#interchangeable-viewers" id="toc-interchangeable-viewers" class="nav-link" data-scroll-target="#interchangeable-viewers">Interchangeable Viewers</a></li>
   <li><a href="#ecosystem" id="toc-ecosystem" class="nav-link" data-scroll-target="#ecosystem">Ecosystem</a></li>
-  <li><a href="#iiif-specifications" id="toc-iiif-specifications" class="nav-link" data-scroll-target="#iiif-specifications">IIIF Specifications</a></li>
+  <li><a href="#iiif-specifications" id="toc-iiif-specifications" class="nav-link" data-scroll-target="#iiif-specifications">IIIF Specifications</a>
+  <ul class="collapse">
+  <li><a href="#the-core-apis" id="toc-the-core-apis" class="nav-link" data-scroll-target="#the-core-apis">The Core APIs</a></li>
+  <li><a href="#image-api-a-url-that-says-it-all" id="toc-image-api-a-url-that-says-it-all" class="nav-link" data-scroll-target="#image-api-a-url-that-says-it-all">Image API: a URL That Says It All</a></li>
+  <li><a href="#image-api-the-tile-pyramid" id="toc-image-api-the-tile-pyramid" class="nav-link" data-scroll-target="#image-api-the-tile-pyramid">Image API: the Tile Pyramid</a></li>
+  <li><a href="#presentation-api" id="toc-presentation-api" class="nav-link" data-scroll-target="#presentation-api">Presentation API</a></li>
+  <li><a href="#presentation-api-main-versions" id="toc-presentation-api-main-versions" class="nav-link" data-scroll-target="#presentation-api-main-versions">Presentation API: Main Versions</a></li>
+  <li><a href="#how-the-specifications-are-made" id="toc-how-the-specifications-are-made" class="nav-link" data-scroll-target="#how-the-specifications-are-made">How the Specifications Are Made</a></li>
+  </ul></li>
   <li><a href="#learn-more" id="toc-learn-more" class="nav-link" data-scroll-target="#learn-more">Learn More</a></li>
   <li><a href="#references" id="toc-references" class="nav-link" data-scroll-target="#references">References</a></li>
   </ul>
@@ -663,7 +670,7 @@ div.csl-indent {
     <div>
     <div class="quarto-title-meta-heading">Modified</div>
     <div class="quarto-title-meta-contents">
-      <p class="date-modified">December 16, 2026</p>
+      <p class="date-modified">December 18, 2026</p>
     </div>
   </div>
     
@@ -695,6 +702,104 @@ div.csl-indent {
 <figcaption>From silos to an ecosystem of interoperable repositories</figcaption>
 </figure>
 </div>
+<section id="what-iiif-makes-possible" class="level2">
+<h2 class="anchored" data-anchor-id="what-iiif-makes-possible">What IIIF Makes Possible</h2>
+<p>Before looking at how IIIF works, here is what it lets you do. Each example relies on the same open APIs, which is why the content can also be opened in other viewers.</p>
+<div class="showcase-grid">
+<div class="showcase-card">
+<p><img src="https://julsraemy.ch/prezi/assets/iiif_deepzoom.gif" class="img-fluid" alt="Deep zoom into a large Japanese map"></p>
+<div class="card-body">
+<p>Deep zoom</p>
+<p>近江國絵圖 (Ōmi Kuni-ezu), 1837, a map of 345 × 504 cm. Stanford University Libraries.</p>
+<p><a href="https://purl.stanford.edu/hs631zg4177">Record</a> · <a href="https://purl.stanford.edu/hs631zg4177/iiif/manifest">Manifest</a></p>
+</div>
+</div>
+<div class="showcase-card">
+<p><img src="https://julsraemy.ch/prezi/assets/compare.gif" class="img-fluid" alt="Comparing two letters side by side"></p>
+<div class="card-body">
+<p>Compare</p>
+<p>Letter from the Alexander Hamilton Papers (6 September 1780), Library of Congress, displayed side by side with another version.</p>
+</div>
+</div>
+<div class="showcase-card">
+<p><img src="https://julsraemy.ch/prezi/assets/biblissima-demo.gif" class="img-fluid" alt="Virtual reconstruction of a dispersed manuscript"></p>
+<div class="card-body">
+<p>Reunify</p>
+<p>Virtual reconstruction of Châteauroux, Bibliothèque municipale, ms. 5 (<em>Grandes Chroniques de France</em>), whose leaves are held in several institutions.</p>
+<p><a href="https://demos.biblissima.fr/chateauroux/demo/">Demo</a> · <a href="https://iiif.biblissima.fr/chateauroux/B360446201_MS0005/manifest.json">Manifest</a></p>
+</div>
+</div>
+<div class="showcase-card">
+<p><img src="https://julsraemy.ch/prezi/assets/content-search.gif" class="img-fluid" alt="Full-text search within a digitised book"></p>
+<div class="card-body">
+<p>Search within</p>
+<p>Franks, Kendal. <em>The Germ Theory</em> (1883). Wellcome Collection, with the Content Search API.</p>
+<p><a href="https://wellcomecollection.org/works/fcvqahh3">Record</a> · <a href="https://iiif.wellcomecollection.org/presentation/v2/b22458876">Manifest</a></p>
+</div>
+</div>
+<div class="showcase-card">
+<p><img src="https://julsraemy.ch/prezi/assets/crowdsourcing-nlw.gif" class="img-fluid" alt="Crowdsourcing interface of the National Library of Wales"></p>
+<div class="card-body">
+<p>Crowdsource</p>
+<p>The Torf project of the National Library of Wales, built with Digirati’s Madoc platform.</p>
+</div>
+</div>
+<div class="showcase-card">
+<p><img src="https://julsraemy.ch/prezi/assets/storiiies.gif" class="img-fluid" alt="Storytelling around an image with Storiiies"></p>
+<div class="card-body">
+<p>Tell a story</p>
+<p>Storiiies by Cogapp: guided narratives built on IIIF images and annotations.</p>
+<p><a href="https://www.cogapp.com/r-d/storiiies">Storiiies</a></p>
+</div>
+</div>
+<div class="showcase-card">
+<p><img src="https://julsraemy.ch/prezi/assets/Leiden_curtain_viewer.gif" class="img-fluid" alt="Curtain viewer comparing imaging techniques"></p>
+<div class="card-body">
+<p>Layers of imaging</p>
+<p>The Leiden Collection’s Curtain Viewer: visible light, infrared and X-ray images of the same painting.</p>
+<p><a href="https://www.theleidencollection.com/viewer/david-and-uriah/">Viewer</a> · <a href="https://www.theleidencollection.com/iiif/presentation/v2/2568/manifest/">Manifest</a></p>
+</div>
+</div>
+<div class="showcase-card">
+<p><img src="https://julsraemy.ch/prezi/assets/iiif-docuteam-2026/utk-iiif-av.gif" class="img-fluid" alt="Oral history video with synchronised transcript"></p>
+<div class="card-body">
+<p>Beyond images: oral history</p>
+<p>Interview with Adesola Odunayo (2020), <em>Rising from the Ashes</em>, University of Tennessee.</p>
+<p><a href="https://digital.lib.utk.edu/concern/videos/c4ef3916-8960-4f34-a56c-628605cb4c7a">Record</a> · <a href="https://digital.lib.utk.edu/concern/videos/c4ef3916-8960-4f34-a56c-628605cb4c7a/manifest">Manifest</a></p>
+</div>
+</div>
+<div class="showcase-card">
+<p><img src="https://iiif.io/assets/uploads/ddmal_section.gif" class="img-fluid" alt="Music score synchronised with a video recording"></p>
+<div class="card-body">
+<p>Beyond images: music</p>
+<p>McGill University’s IIIF AV Player: a score synchronised with a performance of Chopin’s Étude Op. 10 No.&nbsp;9.</p>
+<p><a href="https://ddmal.ca/IIIF-AV-player/">Demo</a> · <a href="https://ddmal.ca/IIIF-AV-player/samples/Chopin_Etude_Op_10_No_9_vid/manifest_chopin_etude_vid_multicanvas.json">Manifest</a></p>
+</div>
+</div>
+<div class="showcase-card">
+<p><img src="https://julsraemy.ch/prezi/assets/12sunsets.gif" class="img-fluid" alt="Exploring photographs of Sunset Boulevard"></p>
+<div class="card-body">
+<p>Explore a photo archive</p>
+<p>12 Sunsets: Ed Ruscha’s photographs of Sunset Boulevard, Getty Research Institute.</p>
+<p><a href="https://12sunsets.getty.edu/">12 Sunsets</a></p>
+</div>
+</div>
+<div class="showcase-card">
+<p><img src="https://julsraemy.ch/prezi/assets/pia_iiif_mirador.png" class="img-fluid" alt="Machine-generated annotations displayed in Mirador"></p>
+<div class="card-body">
+<p>Machine-generated annotations</p>
+<p>Object detection results from the PIA project, published as Web Annotations and displayed in Mirador <span class="citation" data-cites="cornutAnnotationsKnowledgePractices2023">(<a href="#ref-cornutAnnotationsKnowledgePractices2023" role="doc-biblioref">Cornut et al., 2023</a>)</span>.</p>
+</div>
+</div>
+<div class="showcase-card">
+<div class="card-body">
+<p>Revolution Crossroads Explorer</p>
+<p>An output of the Revolution Crossroads project (Library of Congress, NARA, Smithsonian): hundreds of thousands of people, places, battles and ships extracted by an LLM from newspapers, pension files and museum records. As all three institutions publish IIIF, every mention links directly back to the underlying document with IIIF Content State.</p>
+<p><a href="https://revolutioncrossroads-revxroads-explorer.static.hf.space/?theme=si">Explorer</a> · <a href="https://www.si.edu/revolution-crossroads">Project</a></p>
+</div>
+</div>
+</div>
+</section>
 <section id="iiif-around-the-world" class="level2">
 <h2 class="anchored" data-anchor-id="iiif-around-the-world">IIIF Around the World</h2>
 <div class="embed-frame">
@@ -882,109 +987,6 @@ div.csl-indent {
 </div>
 <p><strong>Swiss members of the IIIF Consortium</strong> include the DaSCH (University of Basel) and the University of Bern. See the report for the full list and for pointers to implementation resources <span class="citation" data-cites="raemyIIIFSwitzerlandLandscape2026">(<a href="#ref-raemyIIIFSwitzerlandLandscape2026" role="doc-biblioref">Raemy, 2026</a>)</span>.</p>
 </section>
-<section id="practices" class="level2">
-<h2 class="anchored" data-anchor-id="practices">Practices</h2>
-<p><img src="https://julsraemy.ch/prezi/assets/use_cases-specifications-1.svg" class="img-fluid"></p>
-<p><span class="citation" data-cites="raemyLinkedOpenUsable2024a">Raemy (<a href="#ref-raemyLinkedOpenUsable2024a" role="doc-biblioref">2024</a>)</span></p>
-</section>
-<section id="showcases" class="level2">
-<h2 class="anchored" data-anchor-id="showcases">Showcases</h2>
-<p>What does IIIF make possible? Each example below relies on the same open APIs, which is why the content can also be opened in other viewers.</p>
-<div class="showcase-grid">
-<div class="showcase-card">
-<p><img src="https://julsraemy.ch/prezi/assets/iiif_deepzoom.gif" class="img-fluid" alt="Deep zoom into a large Japanese map"></p>
-<div class="card-body">
-<p>Deep zoom</p>
-<p>近江國絵圖 (Ōmi Kuni-ezu), 1837, a map of 345 × 504 cm. Stanford University Libraries.</p>
-<p><a href="https://purl.stanford.edu/hs631zg4177">Record</a> · <a href="https://purl.stanford.edu/hs631zg4177/iiif/manifest">Manifest</a></p>
-</div>
-</div>
-<div class="showcase-card">
-<p><img src="https://julsraemy.ch/prezi/assets/compare.gif" class="img-fluid" alt="Comparing two letters side by side"></p>
-<div class="card-body">
-<p>Compare</p>
-<p>Letter from the Alexander Hamilton Papers (6 September 1780), Library of Congress, displayed side by side with another version.</p>
-</div>
-</div>
-<div class="showcase-card">
-<p><img src="https://julsraemy.ch/prezi/assets/biblissima-demo.gif" class="img-fluid" alt="Virtual reconstruction of a dispersed manuscript"></p>
-<div class="card-body">
-<p>Reunify</p>
-<p>Virtual reconstruction of Châteauroux, Bibliothèque municipale, ms. 5 (<em>Grandes Chroniques de France</em>), whose leaves are held in several institutions.</p>
-<p><a href="https://demos.biblissima.fr/chateauroux/demo/">Demo</a> · <a href="https://iiif.biblissima.fr/chateauroux/B360446201_MS0005/manifest.json">Manifest</a></p>
-</div>
-</div>
-<div class="showcase-card">
-<p><img src="https://julsraemy.ch/prezi/assets/content-search.gif" class="img-fluid" alt="Full-text search within a digitised book"></p>
-<div class="card-body">
-<p>Search within</p>
-<p>Franks, Kendal. <em>The Germ Theory</em> (1883). Wellcome Collection, with the Content Search API.</p>
-<p><a href="https://wellcomecollection.org/works/fcvqahh3">Record</a> · <a href="https://iiif.wellcomecollection.org/presentation/v2/b22458876">Manifest</a></p>
-</div>
-</div>
-<div class="showcase-card">
-<p><img src="https://julsraemy.ch/prezi/assets/crowdsourcing-nlw.gif" class="img-fluid" alt="Crowdsourcing interface of the National Library of Wales"></p>
-<div class="card-body">
-<p>Crowdsource</p>
-<p>The Torf project of the National Library of Wales, built with Digirati’s Madoc platform.</p>
-</div>
-</div>
-<div class="showcase-card">
-<p><img src="https://julsraemy.ch/prezi/assets/storiiies.gif" class="img-fluid" alt="Storytelling around an image with Storiiies"></p>
-<div class="card-body">
-<p>Tell a story</p>
-<p>Storiiies by Cogapp: guided narratives built on IIIF images and annotations.</p>
-<p><a href="https://www.cogapp.com/r-d/storiiies">Storiiies</a></p>
-</div>
-</div>
-<div class="showcase-card">
-<p><img src="https://julsraemy.ch/prezi/assets/Leiden_curtain_viewer.gif" class="img-fluid" alt="Curtain viewer comparing imaging techniques"></p>
-<div class="card-body">
-<p>Layers of imaging</p>
-<p>The Leiden Collection’s Curtain Viewer: visible light, infrared and X-ray images of the same painting.</p>
-<p><a href="https://www.theleidencollection.com/viewer/david-and-uriah/">Viewer</a> · <a href="https://www.theleidencollection.com/iiif/presentation/v2/2568/manifest/">Manifest</a></p>
-</div>
-</div>
-<div class="showcase-card">
-<p><img src="https://julsraemy.ch/prezi/assets/iiif-docuteam-2026/utk-iiif-av.gif" class="img-fluid" alt="Oral history video with synchronised transcript"></p>
-<div class="card-body">
-<p>Beyond images: oral history</p>
-<p>Interview with Adesola Odunayo (2020), <em>Rising from the Ashes</em>, University of Tennessee.</p>
-<p><a href="https://digital.lib.utk.edu/concern/videos/c4ef3916-8960-4f34-a56c-628605cb4c7a">Record</a> · <a href="https://digital.lib.utk.edu/concern/videos/c4ef3916-8960-4f34-a56c-628605cb4c7a/manifest">Manifest</a></p>
-</div>
-</div>
-<div class="showcase-card">
-<p><img src="https://iiif.io/assets/uploads/ddmal_section.gif" class="img-fluid" alt="Music score synchronised with a video recording"></p>
-<div class="card-body">
-<p>Beyond images: music</p>
-<p>McGill University’s IIIF AV Player: a score synchronised with a performance of Chopin’s Étude Op. 10 No.&nbsp;9.</p>
-<p><a href="https://ddmal.ca/IIIF-AV-player/">Demo</a> · <a href="https://ddmal.ca/IIIF-AV-player/samples/Chopin_Etude_Op_10_No_9_vid/manifest_chopin_etude_vid_multicanvas.json">Manifest</a></p>
-</div>
-</div>
-<div class="showcase-card">
-<p><img src="https://julsraemy.ch/prezi/assets/12sunsets.gif" class="img-fluid" alt="Exploring photographs of Sunset Boulevard"></p>
-<div class="card-body">
-<p>Explore a photo archive</p>
-<p>12 Sunsets: Ed Ruscha’s photographs of Sunset Boulevard, Getty Research Institute.</p>
-<p><a href="https://12sunsets.getty.edu/">12 Sunsets</a></p>
-</div>
-</div>
-<div class="showcase-card">
-<p><img src="https://julsraemy.ch/prezi/assets/pia_iiif_mirador.png" class="img-fluid" alt="Machine-generated annotations displayed in Mirador"></p>
-<div class="card-body">
-<p>Machine-generated annotations</p>
-<p>Object detection results from the PIA project, published as Web Annotations and displayed in Mirador <span class="citation" data-cites="cornutAnnotationsKnowledgePractices2023">(<a href="#ref-cornutAnnotationsKnowledgePractices2023" role="doc-biblioref">Cornut et al., 2023</a>)</span>.</p>
-</div>
-</div>
-<div class="showcase-card">
-<div class="card-body">
-<p>Revolution Crossroads Explorer</p>
-<p>An output of the Revolution Crossroads project (Library of Congress, NARA, Smithsonian): hundreds of thousands of people, places, battles and ships extracted by an LLM from newspapers, pension files and museum records. As all three institutions publish IIIF, every mention links directly back to the underlying document with IIIF Content State.</p>
-<p><a href="https://revolutioncrossroads-revxroads-explorer.static.hf.space/?theme=si">Explorer</a> · <a href="https://www.si.edu/revolution-crossroads">Project</a></p>
-</div>
-</div>
-</div>
-</section>
 <section id="interchangeable-viewers" class="level2">
 <h2 class="anchored" data-anchor-id="interchangeable-viewers">Interchangeable Viewers</h2>
 <p>The same Manifest can be opened in any compatible viewer: the institution does not have to choose for its users.</p>
@@ -1034,6 +1036,7 @@ div.csl-indent {
 </section>
 <section id="iiif-specifications" class="level2">
 <h2 class="anchored" data-anchor-id="iiif-specifications">IIIF Specifications</h2>
+<p>All of this rests on six APIs, each with a specific role. The Presentation API also has <a href="https://iiif.io/api/extension/">registered extensions</a> for more specialised needs: <a href="https://iiif.io/api/extension/navplace/">navPlace</a> (geographic coordinates), <a href="https://iiif.io/api/extension/text-granularity/">Text Granularity</a> (whether a transcription covers a page, a line or a word) and <a href="https://iiif.io/api/extension/georef/">Georeference</a> (placing a digitised map on a modern one).</p>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 50%">
@@ -1073,9 +1076,18 @@ div.csl-indent {
 </tbody>
 </table>
 <p><a href="https://iiif.io/api" class="uri">https://iiif.io/api</a></p>
-<p><em>The Image and Presentation APIs are referred to as the core IIIF APIs</em></p>
-<p><img src="https://julsraemy.ch/prezi/assets/mirador-coreapis.png" class="img-fluid"></p>
-<p><strong>IIIF Image API: a URL that says it all</strong></p>
+<section id="the-core-apis" class="level3">
+<h3 class="anchored" data-anchor-id="the-core-apis">The Core APIs</h3>
+<p>The Image and Presentation APIs are referred to as the core IIIF APIs: the first delivers the pixels, the second describes the structure of the object so that a viewer can display it.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://julsraemy.ch/prezi/assets/iiif-apis-clover.png" class="img-fluid figure-img" alt="The Clover viewer showing a digitised object, with the parts provided by the Image API and by the Presentation API highlighted"></p>
+<figcaption><em>Portfolio of illustrations showing the White bicycles: then and now</em> (1896), Northwestern University Libraries, in the Clover viewer</figcaption>
+</figure>
+</div>
+</section>
+<section id="image-api-a-url-that-says-it-all" class="level3">
+<h3 class="anchored" data-anchor-id="image-api-a-url-that-says-it-all">Image API: a URL That Says It All</h3>
 <p><img src="https://iiif.io/api/image/3.0/img/transformation.png" class="img-fluid"></p>
 <table class="caption-top table">
 <thead>
@@ -1188,7 +1200,17 @@ div.csl-indent {
 </div>
 </div>
 </div>
-<p><strong>IIIF Presentation API</strong></p>
+</section>
+<section id="image-api-the-tile-pyramid" class="level3">
+<h3 class="anchored" data-anchor-id="image-api-the-tile-pyramid">Image API: the Tile Pyramid</h3>
+<p>How can a viewer zoom smoothly into a very large image? The image is available at several resolutions, each cut into tiles, like a pyramid. The viewer reads the available sizes and tiles in the <code>info.json</code> file, then requests only the tiles needed for the current view. Zoom and pan in the image to see which level and which tiles are used:</p>
+<div class="embed-frame embed-tall">
+  <iframe src="https://pages.allmaps.org/iiif-pyramid/embed/?url=https%3A%2F%2Fiiif.micr.io%2FhsdOg&amp;layout=split&amp;header=1&amp;controls=1&amp;minimaps=1&amp;table=1&amp;grid=1&amp;figure=0&amp;sync=1&amp;scrollZoom=0&amp;tilt=right&amp;pyramidLayout=stacked#v=1&amp;image=0%2C0%2C1.557942287&amp;pyramid=0%2C0%2C1.128589247&amp;level=8&amp;layout=split&amp;split=50&amp;tilt=right&amp;arrangement=stacked&amp;grid=1&amp;figure=0&amp;sync=1" title="Allmaps IIIF Pyramid" loading="lazy" allowfullscreen=""></iframe>
+</div>
+<p class="embed-caption">Allmaps IIIF Pyramid: <a href="https://pages.allmaps.org/iiif-pyramid/">https://pages.allmaps.org/iiif-pyramid/</a></p>
+</section>
+<section id="presentation-api" class="level3">
+<h3 class="anchored" data-anchor-id="presentation-api">Presentation API</h3>
 <p>The Presentation API is a JSON-LD web service that describes the structure and layout of an object or a collection, in order to drive a remote viewing experience.</p>
 <ul>
 <li><strong>Collection</strong>: an ordered list of Manifests (or of other Collections)</li>
@@ -1201,7 +1223,9 @@ div.csl-indent {
 <p><img src="https://julsraemy.ch/prezi/assets/presentationapi-resources.png" class="img-fluid"></p>
 <p><strong>Applied to the Kaiser example</strong></p>
 <p><img src="https://julsraemy.ch/prezi/assets/iiif-presentation-kaiser.svg" class="img-fluid"></p>
-<p><strong>Main versions of the Presentation API</strong></p>
+</section>
+<section id="presentation-api-main-versions" class="level3">
+<h3 class="anchored" data-anchor-id="presentation-api-main-versions">Presentation API: Main Versions</h3>
 <table class="caption-top table">
 <thead>
 <tr class="header">
@@ -1531,6 +1555,13 @@ div.csl-indent {
 </div>
 </div>
 </div>
+</section>
+<section id="how-the-specifications-are-made" class="level3">
+<h3 class="anchored" data-anchor-id="how-the-specifications-are-made">How the Specifications Are Made</h3>
+<p>The specifications start from use cases brought by the community, which are discussed openly on GitHub, then reviewed and approved before publication.</p>
+<p><img src="https://julsraemy.ch/prezi/assets/use_cases-specifications-1.svg" class="img-fluid"></p>
+<p><span class="citation" data-cites="raemyLinkedOpenUsable2024a">Raemy (<a href="#ref-raemyLinkedOpenUsable2024a" role="doc-biblioref">2024</a>)</span></p>
+</section>
 </section>
 <section id="learn-more" class="level2">
 <h2 class="anchored" data-anchor-id="learn-more">Learn More</h2>
