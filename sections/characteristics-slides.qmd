@@ -4,56 +4,33 @@ subtitle: "Definitions, History, Licences & Technical Means"
 author:
   - name: |
       <strong>Julien A. Raemy</strong> (docuteam SA; University of Bern)<br>
-      <a href="https://orcid.org/0000-0002-4711-5759"><img src="https://img.shields.io/static/v1?label=ORCID&message=0000-0002-4711-5759&color=A6CE39&logo=orcid" alt="ORCID"></a>
-      <a href="https://scholar.google.ch/citations?user=pGROUG0AAAAJ&hl"><img src="https://img.shields.io/static/v1?label=Google%20Scholar&message=Julien%20A.%20Raemy&color=4285F4&logo=googlescholar" alt="Google Scholar"></a>
-      <a href="https://github.com/julsraemy"><img src="https://img.shields.io/static/v1?label=GitHub&message=julsraemy&color=181717&logo=github" alt="GitHub"></a>
-      <a href="https://hcommons.social/@julsraemy"><img src="https://img.shields.io/static/v1?label=Mastodon&message=@julsraemy@hcommons.social&color=6364FF&logo=mastodon" alt="Mastodon"></a><br>
-      HES-SO University of Applied Sciences and Arts Western Switzerland<br>
-      HEG-GE Bachelor Information Science
+      HES-SO University of Applied Sciences and Arts Western Switzerland, HEG-GE Bachelor Information Science<br>
+      <a href="https://orcid.org/0000-0002-4711-5759">ORCID</a> · <a href="https://scholar.google.ch/citations?user=pGROUG0AAAAJ&hl">Google Scholar</a> · <a href="https://github.com/julsraemy">GitHub</a> · <a href="https://hcommons.social/@julsraemy">Mastodon</a>
 format:
   revealjs:
     theme: [default, ../styles/slides.scss]
-    transition: slide
-    background-transition: fade
-    slide-number: true
+    title-slide-attributes:
+      data-background-color: "#163a54"
+    transition: none
+    slide-number: c/t
     controls: true
+    controls-layout: edges
     progress: true
     hash: true
     navigation-mode: linear
-    width: 1920
-    height: 1080
-    margin: 0.04
+    width: 1280
+    height: 720
+    margin: 0
     min-scale: 0.2
-    max-scale: 2.0
+    max-scale: 3.0
     show-notes: false
     link-external-newwindow: true
-    footer: |
-      <div class="footer-content">7C2-CT-4A Introduction to Open Data</div>
-    include-after-body:
-      text: |
-        <script>
-        document.addEventListener('DOMContentLoaded', function() {
-          // Make all external links open in new tab
-          document.querySelectorAll('a[href^="http"]').forEach(function(link) {
-            link.setAttribute('target', '_blank');
-            link.setAttribute('rel', 'noopener noreferrer');
-          });
-
-          // Add home button to top-left corner (targets parent window to break out of iframe)
-          var homeButton = document.createElement('a');
-          homeButton.href = 'characteristics.html';
-          homeButton.target = '_parent';
-          homeButton.innerHTML = '🏠 Home';
-          homeButton.style.cssText = 'position: fixed; top: 20px; left: 20px; z-index: 1000; background: rgba(70, 91, 100, 0.9); color: white; padding: 8px 15px; border-radius: 5px; text-decoration: none; font-family: "CMUSansSerif", sans-serif; font-size: 0.8em; transition: background 0.2s;';
-          homeButton.onmouseover = function() { this.style.background = 'rgba(70, 91, 100, 1)'; };
-          homeButton.onmouseout = function() { this.style.background = 'rgba(70, 91, 100, 0.9)'; };
-          document.body.appendChild(homeButton);
-        });
-        </script>
+    footer: "7C2-CT-4A Introduction to Open Data"
+    include-after-body: ../styles/slides-page.html
 ---
 
 
-## Definitions: Open(ness) {.smaller}
+## Definitions: Open(ness) {chapter="Definitions" more="characteristics/definitions.html"}
 
 > Open means anyone can freely access, use, modify, and share for any purpose (subject, at most, to requirements that preserve provenance and openness).
 
@@ -69,7 +46,7 @@ format:
 The Open Definition from the Open Knowledge Network provides the foundational understanding of what "open" means. Key takeaway: publicly funded knowledge must serve the public.
 :::
 
-## Definitions: Data & Metadata {.smaller}
+## Definitions: Data & Metadata {chapter="Definitions" more="characteristics/definitions.html"}
 
 :::: {.columns}
 ::: {.column width="50%"}
@@ -97,7 +74,7 @@ Alter & Gonzalez (2018)
 Data and metadata are foundational concepts. The boundary between them is fluid and context-dependent.
 :::
 
-## Definitions: Open Data {.smaller}
+## Definitions: Open Data {chapter="Definitions" more="characteristics/definitions.html"}
 
 > Open data and content can be freely used, modified, and shared by anyone for any purpose.
 
@@ -114,7 +91,7 @@ Data and metadata are foundational concepts. The boundary between them is fluid 
 Open data must satisfy both legal and technical openness to truly be considered open.
 :::
 
-## History {.smaller}
+## History {chapter="History and Impact" more="characteristics/history.html"}
 
 ::: {.incremental}
 - **1942**: Robert K. Merton — each researcher must contribute to the "common pot" and give up intellectual property rights to allow knowledge to move forward
@@ -128,7 +105,7 @@ Open data must satisfy both legal and technical openness to truly be considered 
 The concept of open data has deep roots in the scientific community, but the formal movement gained momentum in the 2000s.
 :::
 
-## The Sebastopol Meeting (2007) {.smaller}
+## The Sebastopol Meeting (2007) {chapter="History and Impact" more="characteristics/history.html"}
 
 In December 2007, thirty thinkers and activists met in Sebastopol, CA to define open public data.
 
@@ -157,7 +134,7 @@ Together, they created 8 principles to define and evaluate open public data.
 The Sebastopol meeting was a pivotal moment in the open data movement, leading to the 8 principles of open government data.
 :::
 
-## Impact on Disciplines {.smaller}
+## Impact on Disciplines {chapter="History and Impact" more="characteristics/history.html"}
 
 :::: {.columns}
 ::: {.column width="50%"}
@@ -181,7 +158,7 @@ The Sebastopol meeting was a pivotal moment in the open data movement, leading t
 Open data is a foundation for collaboration and innovation across disciplines.
 :::
 
-## Typology of Open Data {.smaller}
+## Typology of Open Data {chapter="Typology and Purposes" more="characteristics/typology.html"}
 
 :::: {.columns}
 ::: {.column width="50%"}
@@ -210,7 +187,46 @@ Open data is a foundation for collaboration and innovation across disciplines.
 Open data comes from a variety of sources and spans across many disciplines.
 :::
 
-## Open Research Data (ORD) {.smaller}
+## Purposes of Open Data {chapter="Typology and Purposes" more="characteristics/typology.html"}
+
+::: {.incremental}
+- Transparency and democratic control
+- Participation
+- Self-empowerment
+- Improved or new private products and services
+- Innovation
+- Improved efficiency and effectiveness of government services
+- Impact measurement of policies
+- New knowledge from combined data sources and patterns in large data volumes
+:::
+
+::: {.notes}
+Open data serves many purposes, from transparency and accountability to innovation and new knowledge creation.
+:::
+
+## OGD Principles (Sebastopol, 2007) {chapter="Typology and Purposes" more="characteristics/typology.html"}
+
+:::: {.columns}
+::: {.column width="50%"}
+1. **Complete**: All public data is made available
+2. **Primary**: Data at the source, highest granularity
+3. **Timely**: Available as quickly as necessary
+4. **Accessible**: Widest range of users and purposes
+:::
+
+::: {.column width="50%"}
+5. **Machine processable**: Structured for automated processing
+6. **Non-discriminatory**: No registration required
+7. **Non-proprietary**: Open formats only
+8. **License-free**: No copyright, patent, or trade secret restrictions
+:::
+::::
+
+::: {.notes}
+These 8 principles from the Sebastopol meeting define the characteristics that open government data should have.
+:::
+
+## Open Research Data (ORD) {chapter="ORD and OGD" more="characteristics/ord-ogd.html"}
 
 > Research data are the evidence that underpins the answer to the research question, and can be used to validate findings regardless of its form.
 
@@ -226,7 +242,7 @@ Open data comes from a variety of sources and spans across many disciplines.
 Research data is a key component of the open data ecosystem. DORA emphasises the value of datasets as research outputs.
 :::
 
-## ORD in Switzerland {.smaller}
+## ORD in Switzerland {chapter="ORD and OGD" more="characteristics/ord-ogd.html"}
 
 :::: {.columns}
 ::: {.column width="50%"}
@@ -253,7 +269,7 @@ Funded researchers must:
 Switzerland has a strong policy framework for open research data through the SNSF and the national ORD strategy.
 :::
 
-## RDM & DMP {.smaller}
+## RDM & DMP {chapter="ORD and OGD" more="characteristics/ord-ogd.html"}
 
 :::: {.columns}
 ::: {.column width="50%"}
@@ -281,7 +297,7 @@ University libraries often provide services and resources to assist researchers 
 RDM and DMP are closely linked. The DMP provides the plan, and RDM is the day-to-day execution.
 :::
 
-## Open Government Data (OGD) {.smaller}
+## Open Government Data (OGD) {chapter="ORD and OGD" more="characteristics/ord-ogd.html"}
 
 > The work of government involves collecting huge amounts of data, much of which is not confidential. The value of much of this data can be greatly enhanced by releasing it as open data.
 
@@ -297,46 +313,7 @@ RDM and DMP are closely linked. The DMP provides the plan, and RDM is the day-to
 Switzerland has a strong legal and institutional framework for open government data.
 :::
 
-## Purposes of Open Data {.smaller}
-
-::: {.incremental}
-- Transparency and democratic control
-- Participation
-- Self-empowerment
-- Improved or new private products and services
-- Innovation
-- Improved efficiency and effectiveness of government services
-- Impact measurement of policies
-- New knowledge from combined data sources and patterns in large data volumes
-:::
-
-::: {.notes}
-Open data serves many purposes, from transparency and accountability to innovation and new knowledge creation.
-:::
-
-## OGD Principles (Sebastopol, 2007) {.smaller}
-
-:::: {.columns}
-::: {.column width="50%"}
-1. **Complete**: All public data is made available
-2. **Primary**: Data at the source, highest granularity
-3. **Timely**: Available as quickly as necessary
-4. **Accessible**: Widest range of users and purposes
-:::
-
-::: {.column width="50%"}
-5. **Machine processable**: Structured for automated processing
-6. **Non-discriminatory**: No registration required
-7. **Non-proprietary**: Open formats only
-8. **License-free**: No copyright, patent, or trade secret restrictions
-:::
-::::
-
-::: {.notes}
-These 8 principles from the Sebastopol meeting define the characteristics that open government data should have.
-:::
-
-## Licences: Copyright vs. Copyleft {.smaller}
+## Licences: Copyright vs. Copyleft {chapter="Licences" more="characteristics/licences.html"}
 
 :::: {.columns}
 ::: {.column width="50%"}
@@ -361,7 +338,7 @@ These 8 principles from the Sebastopol meeting define the characteristics that o
 Understanding the distinction between copyright and copyleft is essential for working with open data licences.
 :::
 
-## Creative Commons (CC) {.smaller}
+## Creative Commons (CC) {chapter="Licences" more="characteristics/licences.html"}
 
 :::: {.columns}
 ::: {.column width="50%"}
@@ -383,7 +360,7 @@ Understanding the distinction between copyright and copyleft is essential for wo
 Creative Commons licences provide a standardised way to grant permissions for creative works and data.
 :::
 
-## CC Spectrum & Other Licences {.smaller}
+## CC Spectrum & Other Licences {.dense chapter="Licences" more="characteristics/licences.html"}
 
 :::: {.columns}
 ::: {.column width="50%"}
@@ -408,25 +385,30 @@ Creative Commons licences provide a standardised way to grant permissions for cr
 Beyond Creative Commons, there are many specialised licences for different types of data and software.
 :::
 
-## Recommendations for Open Data Licences {.smaller}
+## Recommendations for Open Data Licences {chapter="Licences" more="characteristics/licences.html"}
 
+::::: {.columns}
+::: {.column width="50%"}
 Preferred Creative Commons licences for open datasets (Santos, 2020):
 
-::: {.incremental}
+:::: {.incremental}
 1. [![](https://julsraemy.ch/prezi/assets/cc0.svg)](https://creativecommons.org/public-domain/cc0/) **CC0** — to the fullest extent allowed by law (complete waiver not feasible under Swiss regulations)
 2. [![](https://julsraemy.ch/prezi/assets/cc-by.svg)](https://creativecommons.org/licenses/by/4.0/) **CC BY 4.0**
 3. [![](https://julsraemy.ch/prezi/assets/cc-by-sa.svg)](https://creativecommons.org/licenses/by-sa/4.0/) **CC BY-SA 4.0**
+::::
+
 :::
 
-::: {.fragment}
-![](https://julsraemy.ch/prezi/assets/santos-arbre.svg){height="350"}
+::: {.column width="50%"}
+![](https://julsraemy.ch/prezi/assets/santos-arbre.svg){fig-alt="Decision tree for choosing an open data licence (Santos, 2020)"}
 :::
+:::::
 
 ::: {.notes}
 For open research data, CC0 is the recommended first choice, followed by CC BY and CC BY-SA.
 :::
 
-## Technical Means: Overview {.smaller}
+## Technical Means: Overview {chapter="Technical Means" more="characteristics/technical-means.html"}
 
 Key factors in providing structured data for machines:
 
@@ -452,7 +434,7 @@ Key factors in providing structured data for machines:
 Technical means encompass the formats, standards, and infrastructure needed to make data accessible and interoperable.
 :::
 
-## Infrastructure {.smaller}
+## Infrastructure {chapter="Technical Means" more="characteristics/technical-means.html"}
 
 > It is by definition invisible, part of the background for other kinds of work.
 
@@ -479,7 +461,7 @@ Star (1999) identifies nine dimensions:
 Infrastructure is typically invisible until it breaks down. Understanding its dimensions helps in designing robust open data systems.
 :::
 
-## Metadata Standards & DCAT {.smaller}
+## Metadata Standards & DCAT {.dense chapter="Technical Means" more="characteristics/technical-means.html"}
 
 :::: {.columns}
 ::: {.column width="50%"}
@@ -514,7 +496,7 @@ Seven main classes:
 DCAT is the standard vocabulary for describing data catalogues on the Web. Switzerland uses its own application profile.
 :::
 
-## Protocols {.smaller}
+## Protocols {chapter="Technical Means" more="characteristics/technical-means.html"}
 
 ::: {.incremental}
 - **API** — mechanism enabling two software components to communicate

@@ -18,7 +18,7 @@ toc: false
 Most of the following content can be found in presentation format: [Associated Movements and Principles (slides 74-88)](https://julsraemy.ch/prezi/intro-open-data-2024.html#74). Please note this is the 2024 version of the course and will not be kept updated.
 :::
 
-Open data is part of a broader set of movements that open up publications, research processes and software. Each movement has its own page; use the buttons at the top of each page to move from one to the other.
+Open data is part of a broader set of movements that open up publications, research processes and software. Each movement has its own page; use the buttons at the top of each page to move from one to the other, or start with the condensed slides below.
 
 :::: {.showcase-grid}
 ::: {.showcase-card}
@@ -45,3 +45,9 @@ The philosophy, criteria and licences of free and open source software.
 :::
 :::
 ::::
+
+## Condensed Slide Version
+
+::: {.slide-deck}
+<iframe src="movements-slides.html" title="Slides: Associated Movements" allow="fullscreen" allowfullscreen></iframe>
+:::

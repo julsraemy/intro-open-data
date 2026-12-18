@@ -159,7 +159,7 @@ format:
 
 ## Platforms and Organisations
 
-This page features a curated selection of open data platforms and organisations, with a particular emphasis on Switzerland. You can explore various initiatives—ranging from research data repositories like the [Registry of Research Data Repositories](https://www.re3data.org/), [SwissUbase](https://www.swissubase.ch/), and [DaSCH Service Platform](https://app.dasch.swiss/) to open government data portals such as [opendata.swiss](https://opendata.swiss/), [LINDAS](https://lindas.admin.ch) [Open Data Basel-Stadt](https://data.bs.ch/), [Stadt Zürich Open Data](https://data.stadt-zuerich.ch/), and the [Open Data Portal of Geneva Public Transport](https://opendata.tpg.ch/). 
+This page features a curated selection of open data platforms and organisations, with a particular emphasis on Switzerland. The [condensed slides](#condensed-slide-version) at the end of the page give an overview. You can explore various initiatives—ranging from research data repositories like the [Registry of Research Data Repositories](https://www.re3data.org/), [SwissUbase](https://www.swissubase.ch/), and [DaSCH Service Platform](https://app.dasch.swiss/) to open government data portals such as [opendata.swiss](https://opendata.swiss/), [LINDAS](https://lindas.admin.ch) [Open Data Basel-Stadt](https://data.bs.ch/), [Stadt Zürich Open Data](https://data.stadt-zuerich.ch/), and the [Open Data Portal of Geneva Public Transport](https://opendata.tpg.ch/). 
 
 In addition, learn more about community-driven organisations like the [Open Knowledge Network](https://okfn.org/), [Open Research Data National Strategy Council](https://openresearchdata.swiss/) [opendata.ch](https://opendata.ch/), and [Open Data Beer](https://opendatabeer.ch/).
 
@@ -175,3 +175,10 @@ For more information about OGD in Switzerland, please see this curated and exhau
 
 ::: {#platforms-orgs}
 :::
+
+## Condensed Slide Version
+
+::: {.slide-deck}
+<iframe src="platforms-slides.html" title="Slides: Open Data Platforms and Organisations" allow="fullscreen" allowfullscreen></iframe>
+:::
+

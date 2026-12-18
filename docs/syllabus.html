@@ -431,7 +431,7 @@ ul.task-list li input[type="checkbox"] {
     <div>
     <div class="quarto-title-meta-heading">Modified</div>
     <div class="quarto-title-meta-contents">
-      <p class="date-modified">November 9, 2026</p>
+      <p class="date-modified">December 18, 2026</p>
     </div>
   </div>
     
@@ -444,13 +444,24 @@ ul.task-list li input[type="checkbox"] {
 
 <section id="learning-objectives" class="level2">
 <h2 class="anchored" data-anchor-id="learning-objectives">Learning Objectives</h2>
-<p>This course introduces the foundational principles of Open Data, equipping undergraduate students in Information Science with the knowledge and skills to find, analyse, and effectively reuse open datasets. Through a combination of lectures, practical activities, and assignments, students will explore the benefits and challenges of Open Data and develop a deeper understanding of its potential applications and implications. It is designed with the following objectives:</p>
-<ol type="1">
-<li>To gain an understanding of Open Data, its essential aspects, and the principles of opening data;</li>
-<li>to learn how to find, analyse, and reuse open datasets;</li>
-<li>to learn the processes involved in preparing and publishing open datasets.</li>
-</ol>
-<p>These objectives provide the foundation for the course and guide the learning outcomes.</p>
+<p>This course introduces the foundational principles of Open Data, equipping undergraduate students in Information Science with the knowledge and skills to find, analyse, and effectively reuse open datasets. Through a combination of lectures, practical activities, and assignments, students will explore the benefits and challenges of Open Data and develop a deeper understanding of its potential applications and implications. The course has three objectives:</p>
+<div class="objectives">
+<div class="objective">
+<p>Understand</p>
+<p>Gain an understanding of Open Data, its essential aspects, and the principles of opening data.</p>
+<p><a href="./sections/characteristics.html">Characteristics</a> · <a href="./sections/movements.html">Movements</a> · <a href="./sections/principles.html">Principles</a><br>Exercises <a href="./exercises/ex-01.html">1</a>, <a href="./exercises/ex-02.html">2</a> and <a href="./exercises/ex-03.html">3</a></p>
+</div>
+<div class="objective">
+<p>Find, analyse and reuse</p>
+<p>Learn how to find, analyse, and reuse open datasets.</p>
+<p><a href="./sections/platforms.html">Platforms</a> · <a href="./sections/techniques.html">Techniques</a><br>Exercises <a href="./exercises/ex-04.html">4</a>, <a href="./exercises/ex-05.html">5</a>, <a href="./exercises/ex-07.html">7</a> and <a href="./exercises/ex-08.html">8</a></p>
+</div>
+<div class="objective">
+<p>Prepare and publish</p>
+<p>Learn the processes involved in preparing and publishing open datasets.</p>
+<p><a href="./sections/characteristics/licences.html">Licences</a> · <a href="./sections/assessment.html">Assessment and Quality</a> · <a href="./sections/techniques.html#publishing-open-data-portal-software">Portal Software</a><br>Exercises <a href="./exercises/ex-06.html">6</a> and <a href="./exercises/ex-07.html">7</a></p>
+</div>
+</div>
 </section>
 <section id="content" class="level2">
 <h2 class="anchored" data-anchor-id="content">Content</h2>
@@ -533,6 +544,125 @@ document.addEventListener("DOMContentLoaded", function () {
   window.addEventListener("scroll", place, { passive: true });
   window.addEventListener("resize", place);
   place();
+});
+</script>
+<script>
+// Toolbar around an embedded slide deck (.slide-deck). Without JavaScript, the deck keeps its own controls.
+document.addEventListener("DOMContentLoaded", function () {
+  document.querySelectorAll(".slide-deck").forEach(function (deck) {
+    var frame = deck.querySelector("iframe");
+    var tries = 0;
+    (function wait() {
+      var R = null;
+      try { R = frame.contentWindow.Reveal; } catch (e) { return; }
+      if (R && R.isReady && R.isReady()) setup(deck, frame, R);
+      else if (tries++ < 150) setTimeout(wait, 200);
+    })();
+  });
+
+  function el(tag, cls, text, label) {
+    var e = document.createElement(tag);
+    if (cls) e.className = cls;
+    if (text) e.textContent = text;
+    if (label) { e.setAttribute("aria-label", label); e.title = label; }
+    if (tag === "button") e.type = "button";
+    return e;
+  }
+
+  function setup(deck, frame, R) {
+    var doc = frame.contentDocument;
+    var slides = R.getSlides();
+    function name(s) { var h = s.querySelector("h1, h2"); return h ? h.textContent.trim() : ""; }
+
+    // In the page, one click is one slide. In full screen, lists appear step by step.
+    function mode() {
+      var full = !!doc.fullscreenElement;
+      doc.documentElement.classList.toggle("in-page", !full);
+      R.configure({ fragments: full });
+      R.layout();
+    }
+    doc.addEventListener("fullscreenchange", mode);
+
+    // Chapters
+    var chapters = [];
+    slides.forEach(function (s, i) {
+      var c = s.dataset.chapter;
+      if (c && !chapters.some(function (x) { return x.name === c; })) {
+        var b = el("button", "", c);
+        b.addEventListener("click", function () { R.slide(i); });
+        chapters.push({ name: c, button: b });
+      }
+    });
+    if (chapters.length) {
+      var row = el("div", "deck-chapters");
+      row.setAttribute("role", "group");
+      row.setAttribute("aria-label", "Chapters of the slides");
+      chapters.forEach(function (c) { row.appendChild(c.button); });
+      deck.prepend(row);
+    }
+
+    // Toolbar
+    var bar = el("div", "deck-bar");
+    var prev = el("button", "deck-arrow", "‹", "Previous slide");
+    var next = el("button", "deck-arrow", "›", "Next slide");
+    var count = el("span", "deck-count");
+    var select = el("select", "", "", "Go to a slide");
+    slides.forEach(function (s, i) {
+      var o = el("option", "", (i + 1) + ". " + name(s));
+      o.value = i;
+      select.appendChild(o);
+    });
+    prev.addEventListener("click", function () { R.prev(); });
+    next.addEventListener("click", function () { R.next(); });
+    select.addEventListener("change", function () { R.slide(+select.value); });
+    bar.append(prev, count, next, select);
+    if (doc.fullscreenEnabled) {
+      var full = el("button", "deck-full", "Full screen");
+      full.addEventListener("click", function () {
+        doc.documentElement.requestFullscreen().then(function () { frame.focus(); });
+      });
+      bar.appendChild(full);
+    }
+    var tab = el("a", "deck-tab", "Open in a new tab");
+    tab.href = frame.getAttribute("src");
+    tab.target = "_blank";
+    tab.rel = "noopener";
+    bar.appendChild(tab);
+    deck.appendChild(bar);
+
+    // Link from the current slide to the course page that covers it
+    var more = el("p", "deck-more");
+    deck.after(more);
+
+    function update() {
+      var s = R.getCurrentSlide(), i = slides.indexOf(s);
+      count.textContent = (i + 1) + " / " + slides.length;
+      select.value = i;
+      prev.disabled = i === 0;
+      next.disabled = i === slides.length - 1;
+      chapters.forEach(function (c) {
+        var on = c.name === s.dataset.chapter;
+        c.button.classList.toggle("active", on);
+        if (on) c.button.setAttribute("aria-current", "true"); else c.button.removeAttribute("aria-current");
+      });
+      more.textContent = "";
+      if (s.dataset.more) {
+        var a = el("a", "", s.dataset.moreTitle || s.dataset.chapter);
+        a.href = new URL(s.dataset.more, frame.contentWindow.location.href).href;
+        more.append("Read more in the course: ", a);
+      } else {
+        more.textContent = "Use the arrows, or click on the slide and use the keyboard.";
+      }
+    }
+    R.on("slidechanged", update);
+    deck.addEventListener("keydown", function (e) {
+      if (e.target === select) return;
+      if (e.key === "ArrowRight") { R.next(); e.preventDefault(); }
+      if (e.key === "ArrowLeft") { R.prev(); e.preventDefault(); }
+    });
+    mode();
+    update();
+  }
 });
 </script>
 <script id="quarto-html-after-body" type="application/javascript">
@@ -621,7 +751,7 @@ document.addEventListener("DOMContentLoaded", function () {
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp("https:\/\/julsraemy\.ch\/intro-open-data");
+        var filterRegex = new RegExp("^https?:\/\/(julsraemy\.ch\/intro-open-data|localhost|127\.0\.0\.1)");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }

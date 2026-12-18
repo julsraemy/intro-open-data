@@ -119,12 +119,15 @@ format:
       - styles/custom.scss
       - styles/showcase.css
       - styles/site.css
-    include-after-body: styles/principle-nav.html
+    include-after-body:
+      - styles/principle-nav.html
+      - styles/slide-deck.html
     code-line-numbers: true
     code-link: true
     code-fold: true
     link-external-icon: true
     link-external-newwindow: true
+    link-external-filter: '^https?:\/\/(julsraemy\.ch\/intro-open-data|localhost|127\.0\.0\.1)'
     page-layout: full
     highlight-style: github
     toc: true

@@ -41,7 +41,7 @@ Most of the following content can be found in presentation format: [Associated M
 For IIIF, Linked Art and LOUD, see also the more recent [Des données liées aux données utilisables](https://julsraemy.ch/prezi/iiif-loud-cas-alis-dl.html) (in French, CAS ALIS-DL, January 2027), from which most of the showcases on the [IIIF](principles/iiif.qmd) and [Linked Art](principles/linked-art.qmd) pages are taken.
 :::
 
-Open data does not stand alone: a set of principles guides how data should be structured, governed and shared. Each principle has its own page; use the buttons at the top of each page to move from one to the other.
+Open data does not stand alone: a set of principles guides how data should be structured, governed and shared. Each principle has its own page; use the buttons at the top of each page to move from one to the other, or start with the condensed slides below.
 
 :::: {.showcase-grid}
 ::: {.showcase-card}
@@ -100,3 +100,9 @@ Describing cultural heritage with a CIDOC-CRM profile in JSON-LD, linked to IIIF
 :::
 :::
 ::::
+
+## Condensed Slide Version
+
+::: {.slide-deck}
+<iframe src="principles-slides.html" title="Slides: Associated Principles" allow="fullscreen" allowfullscreen></iframe>
+:::

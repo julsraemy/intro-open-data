@@ -1,0 +1,322 @@
+---
+title: "Associated Principles"
+subtitle: "From FAIR and CARE to IIIF and Linked Art"
+author:
+  - name: |
+      <strong>Julien A. Raemy</strong> (docuteam SA; University of Bern)<br>
+      HES-SO University of Applied Sciences and Arts Western Switzerland, HEG-GE Bachelor Information Science<br>
+      <a href="https://orcid.org/0000-0002-4711-5759">ORCID</a> · <a href="https://scholar.google.ch/citations?user=pGROUG0AAAAJ&hl">Google Scholar</a> · <a href="https://github.com/julsraemy">GitHub</a> · <a href="https://hcommons.social/@julsraemy">Mastodon</a>
+format:
+  revealjs:
+    theme: [default, ../styles/slides.scss]
+    title-slide-attributes:
+      data-background-color: "#163a54"
+    transition: none
+    slide-number: c/t
+    controls: true
+    controls-layout: edges
+    progress: true
+    hash: true
+    navigation-mode: linear
+    width: 1280
+    height: 720
+    margin: 0
+    min-scale: 0.2
+    max-scale: 3.0
+    auto-stretch: false
+    show-notes: false
+    link-external-newwindow: true
+    footer: "7C2-CT-4A Introduction to Open Data"
+    include-after-body: ../styles/slides-page.html
+---
+
+## Seven Sets of Principles {chapter="Overview"}
+
+| | In one sentence |
+|-----|---------------|
+| **FAIR** | Data that machines can find, access, combine and reuse |
+| **CARE** | People and purpose alongside data |
+| **Collections as Data** | GLAM collections as datasets for computational use |
+| **Linked Data** | Things named with URIs and connected across the Web |
+| **LOUD** | Linked Data that developers can actually use |
+| **IIIF** | Showing images, audio and video across institutions |
+| **Linked Art** | Describing cultural heritage, linked to IIIF |
+
+## FAIR Data Principles {.dense chapter="FAIR" more="principles/fair.html"}
+
+:::: {.columns}
+::: {.column width="50%"}
+**Findable**
+
+- Persistent identifiers, rich metadata, indexed in a searchable resource
+
+**Accessible**
+
+- Retrievable with an open, standardised protocol
+- Metadata stay available even when the data are gone
+:::
+
+::: {.column width="50%"}
+**Interoperable**
+
+- Shared languages and vocabularies, references to other (meta)data
+
+**Reusable**
+
+- Clear licence, detailed provenance, community standards
+:::
+::::
+
+[Wilkinson et al. (2016)](https://www.go-fair.org/fair-principles/)
+
+::: {.fragment .takeaway}
+FAIR is not the same as open: access can require authentication and authorisation.
+:::
+
+## CARE Principles for Indigenous Data Governance {chapter="CARE" more="principles/care.html"}
+
+:::: {.columns}
+::: {.column width="50%"}
+**Collective Benefit**
+
+- Inclusive development, better governance, equitable outcomes
+
+**Authority to Control**
+
+- Recognising rights and interests, governance of data
+:::
+
+::: {.column width="50%"}
+**Responsibility**
+
+- Positive relationships, capability, Indigenous languages and worldviews
+
+**Ethics**
+
+- Minimising harm, justice, future use
+:::
+::::
+
+[Carroll et al. (2020)](https://www.gida-global.org/careprinciples)
+
+## Be FAIR and CARE {chapter="CARE" more="principles/care.html#care-and-fair"}
+
+![](https://images.squarespace-cdn.com/content/v1/5d3799de845604000199cd24/1567592451970-2R8XFL670QNMAGDRV7ED/Be+FAIR+and+CARE.png){fig-alt="Be FAIR and CARE: the two sets of principles side by side"}
+
+## CARE and AI {chapter="CARE" more="principles/care.html#care-and-ai"}
+
+The same concerns reappear when institutions use AI (Patterson et al., 2026):
+
+::: {.incremental}
+- **Governance with communities**: include patrons, community members and staff
+- **A right to refuse**: communities can opt out of AI use of materials depicting them
+- **Local infrastructure** for sensitive or culturally sovereign collections
+- **Attention to bias** in generated metadata and descriptions
+:::
+
+::: {.fragment .takeaway}
+Greater representation can also mean greater exposure.
+:::
+
+## Collections as Data {chapter="Collections as Data" more="principles/collections-as-data.html#principles"}
+
+Encouraging the computational use of digitised and born-digital collections.
+
+::: {.incremental}
+- **Ethics**: ongoing commitments guide the work
+- **Lower barriers**: shared documentation helps others find a path
+- **No "everyone"**: collections designed for everyone serve no one
+- **Open by default**, except where ethical or legal obligations preclude it
+- **Interoperable and transparent**, to build trustworthy, long-lived collections
+- **An ongoing process**, without a final version
+:::
+
+[Vancouver Statement (2023)](https://collectionsasdata.github.io/statement/): selection from its 10 principles
+
+## A Checklist to Publish Collections as Data {chapter="Collections as Data" more="principles/collections-as-data.html#checklist-to-publish-collections-as-data-in-glam-institutions"}
+
+:::: {.columns}
+::: {.column width="50%"}
+1. Clear licence allowing reuse
+2. Suggested citation
+3. Documentation about the dataset
+4. Public platform
+5. Examples of use
+6. Structured dataset
+:::
+
+::: {.column width="50%"}
+7. Machine-readable metadata
+8. Presence on collaborative edition platforms
+9. API to access the repository
+10. Portal page
+11. Terms of use
+:::
+::::
+
+Candela et al. (2023)
+
+## Linked Data Principles {chapter="Linked Data" more="principles/linked-data.html#linked-data-principles"}
+
+::: {.incremental}
+1. Use **URIs** as names for things
+2. Use **HTTP URIs**, so that people can look up those names
+3. Provide **useful information** when someone looks up a URI, using the standards (RDF, SPARQL, etc.)
+4. Include **links to other URIs**, so that people can discover more things
+:::
+
+Berners-Lee (2006)
+
+## Five Stars for Open Data {chapter="Linked Data" more="principles/linked-data.html#linked-open-data-lod"}
+
+![](https://5stardata.info/images/5-star-steps.png){fig-alt="The five steps of the 5-star deployment scheme for open data"}
+
+[5stardata.info](https://5stardata.info/)
+
+## RDF: Everything Goes in Threes {chapter="Linked Data" more="principles/linked-data.html#resource-description-framework-rdf"}
+
+::: {.steps}
+- **Subject** what we talk about
+- **Predicate** the relationship
+- **Object** what it is related to
+:::
+
+::: {.incremental}
+- Triples connect with one another and form a **graph**
+- Most components are **URIs**, generally web-addressable
+- The object of one triple can be the subject of another
+:::
+
+## Linked Open Usable Data (LOUD) {chapter="LOUD" more="principles/loud.html#loud-design-principles"}
+
+| Design principle | Example with IIIF |
+|---|---|
+| Right **Abstraction** for the audience | The Manifest says what to display, not all the semantics |
+| Few **Barriers** to entry | An image is manipulated with a URL |
+| **Comprehensible** by introspection | The JSON reads almost like text |
+| **Documentation** with working examples | The [IIIF Cookbook](https://iiif.io/api/cookbook/) |
+| Few **Exceptions**, many consistent patterns | Collection → Manifest → Canvas → Annotation |
+
+[linked.art/loud](https://linked.art/loud/)
+
+## LOUD Standards and Communities {chapter="LOUD" more="principles/loud.html#loud-standardscommunities"}
+
+::: {.steps}
+- **IIIF** shows the object
+- **Web Annotation** comments, links, transcribes
+- **Linked Art** describes the object
+:::
+
+A Web Annotation has three parts: the **annotation** links a **body** (the comment, the transcription) to a **target** (the resource, or a part of it).
+
+::: {.fragment .takeaway}
+Usability comes from communities as much as from technology: shared expertise, openness, regular meetings.
+:::
+
+## IIIF: the Problem It Solves {chapter="IIIF" more="principles/iiif.html"}
+
+:::: {.columns}
+::: {.column width="50%"}
+**Before**
+
+- Each institution had its own technology
+- Images were copied, cropped and resized
+- The link back to the source was lost
+:::
+
+::: {.column width="50%"}
+**With IIIF**
+
+- The institution keeps a single master image
+- Anyone requests the view they need from it
+- It opens in any compatible viewer
+:::
+::::
+
+::: {.fragment .takeaway}
+IIIF is both a set of open APIs and the community that develops them.
+:::
+
+## What IIIF Makes Possible {chapter="IIIF" more="principles/iiif.html#what-iiif-makes-possible"}
+
+::::: {.gallery}
+:::: {.item}
+![](https://julsraemy.ch/prezi/assets/iiif_deepzoom.gif){fig-alt="Deep zoom into a large Japanese map"}
+
+**Deep zoom** into a map of 345 × 504 cm (Stanford)
+::::
+
+:::: {.item}
+![](https://julsraemy.ch/prezi/assets/compare.gif){fig-alt="Comparing two letters side by side"}
+
+**Compare** two versions of a letter (Library of Congress)
+::::
+
+:::: {.item}
+![](https://julsraemy.ch/prezi/assets/biblissima-demo.gif){fig-alt="Virtual reconstruction of a dispersed manuscript"}
+
+**Reunify** a dispersed manuscript (Biblissima)
+::::
+:::::
+
+Also: search within a text, crowdsource, tell stories, play audio and video
+
+## The Core IIIF APIs {chapter="IIIF" more="principles/iiif.html#the-core-apis"}
+
+:::: {.columns}
+::: {.column width="50%"}
+![](https://julsraemy.ch/prezi/assets/iiif-apis-clover.png){fig-alt="The Clover viewer, with the parts provided by the Image API and by the Presentation API highlighted"}
+:::
+
+::: {.column width="50%"}
+**Image API**: the pixels
+
+`{region}/{size}/{rotation}/{quality}.{format}`
+
+**Presentation API**: the structure
+
+Collection → Manifest → Canvas
+
+**Four other APIs**: Authorization Flow, Change Discovery, Content Search, Content State
+:::
+::::
+
+## IIIF in Switzerland {chapter="IIIF" more="principles/iiif.html#iiif-in-switzerland"}
+
+::: {.steps}
+- **28** platforms surveyed
+- **21** publish Presentation API resources
+- **650k+** interoperable Manifests
+:::
+
+::: {.incremental}
+- Pioneers such as **e-codices**, **e-manuscripta** and **e-rara** still publish version 2.x
+- Newer platforms such as **Books as Data**, **SAPA** and **SKKG** start directly with 3.0
+- With the Image API alone, images can be zoomed but not opened as complete objects
+:::
+
+[Raemy (2026)](https://doi.org/10.5281/zenodo.24721205)
+
+## Linked Art: the Model {chapter="Linked Art" more="principles/linked-art.html#data-model"}
+
+Where IIIF **shows** an object, Linked Art **describes** it: who made it, when, where, of what, who owns it.
+
+| Level | Linked Art |
+|-----|---------------|
+| **Conceptual model** | CIDOC Conceptual Reference Model (CRM) |
+| **Ontology** | RDF encoding of CRM 7.1, plus a few extensions |
+| **Vocabulary** | Mainly the Getty Vocabularies (AAT, TGN, ULAN) |
+| **Profile** | Object-based cultural heritage |
+| **API** | JSON-LD 1.1, following REST and web patterns |
+
+## Linked Art: an Example {chapter="Linked Art" more="principles/linked-art.html#a-worked-example-isabelle-kaiser"}
+
+The person, the text and the physical copy are three different things.
+
+![](https://julsraemy.ch/prezi/assets/la-kaiser-graph.svg){fig-alt="Linked Art graph of Isabelle Kaiser, her poems Sous les étoiles and the copy held by the Zentralbibliothek Zürich"}
+
+## Linked Art and IIIF Together {chapter="Linked Art" more="principles/linked-art.html#linking-description-and-presentation"}
+
+The description points to the Manifest with `subject_of`; the Manifest points back with `seeAlso`.
+
+![](https://julsraemy.ch/prezi/assets/la-iiif-kaiser.svg){fig-alt="Links in both directions between the Linked Art description and the IIIF Manifest"}

@@ -12,6 +12,8 @@ date-modified: last-modified
 license: "CC BY" 
 ---
 
+How do we know whether open data is mature, useful and of good quality? This page presents assessment frameworks, quality tools and best practices. The [condensed slides](#condensed-slide-version) at the end of the page sum it up.
+
 ## Assessment 
 
 ### Open Data Maturity (ODM)
@@ -87,6 +89,12 @@ The Periodic Table of Open Data Elements provides a visual summary of the enabli
 ![](https://odimpact.org/images/final-report/table.png)
 
 This table serves as a valuable reference for understanding the multifaceted nature of open data impacts. For further exploration, you can view the [English version](https://odimpact.org/periodic-table.html) or the [French version](https://open.datactivist.coop/apps/periodic-table).
+
+## Condensed Slide Version
+
+::: {.slide-deck}
+<iframe src="assessment-slides.html" title="Slides: Assessment, Data Quality, and Best Practices" allow="fullscreen" allowfullscreen></iframe>
+:::
 
 ## References
 

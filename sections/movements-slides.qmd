@@ -1,0 +1,188 @@
+---
+title: "Associated Movements"
+subtitle: "Open Access, Open Science & Open Source"
+author:
+  - name: |
+      <strong>Julien A. Raemy</strong> (docuteam SA; University of Bern)<br>
+      HES-SO University of Applied Sciences and Arts Western Switzerland, HEG-GE Bachelor Information Science<br>
+      <a href="https://orcid.org/0000-0002-4711-5759">ORCID</a> · <a href="https://scholar.google.ch/citations?user=pGROUG0AAAAJ&hl">Google Scholar</a> · <a href="https://github.com/julsraemy">GitHub</a> · <a href="https://hcommons.social/@julsraemy">Mastodon</a>
+format:
+  revealjs:
+    theme: [default, ../styles/slides.scss]
+    title-slide-attributes:
+      data-background-color: "#163a54"
+    transition: none
+    slide-number: c/t
+    controls: true
+    controls-layout: edges
+    progress: true
+    hash: true
+    navigation-mode: linear
+    width: 1280
+    height: 720
+    margin: 0
+    min-scale: 0.2
+    max-scale: 3.0
+    auto-stretch: false
+    show-notes: false
+    link-external-newwindow: true
+    footer: "7C2-CT-4A Introduction to Open Data"
+    include-after-body: ../styles/slides-page.html
+---
+
+## Three Movements Around Open Data {chapter="Overview"}
+
+Open data is part of a broader set of movements that open up publications, research processes and software.
+
+::: {.steps}
+- **Open Access** Publications
+- **Open Science** The whole research process
+- **Open Source** Software and its code
+:::
+
+::: {.fragment .takeaway}
+What they share: anyone can read, use, share and build on the result.
+:::
+
+## Open Access: the Berlin Declaration {chapter="Open Access" more="movements/open-access.html#berlin-declaration-on-open-access-to-knowledge-in-the-sciences-and-humanities"}
+
+Two conditions for an open access contribution (Max Planck Society, 2003):
+
+:::: {.columns}
+::: {.column width="50%"}
+**The right to use**
+
+Authors and right holders grant all users a free, irrevocable, worldwide right to access, copy, use, distribute and display the work, and to make derivative works, with proper attribution.
+:::
+
+::: {.column width="50%"}
+**The deposit**
+
+A complete version of the work, with all supplemental materials, is deposited in an appropriate standard electronic format in at least one online repository.
+:::
+::::
+
+## Open Access: Definition {chapter="Open Access" more="movements/open-access.html#definitions"}
+
+> Open access (OA) is a broad international movement that seeks to grant free and open online access to academic information, such as publications and data.
+
+[openaccess.nl](https://www.openaccess.nl/en/what-is-open-access)
+
+::: {.incremental}
+- **No barriers**: no financial, legal or technical obstacle to reading, downloading, copying, distributing or searching
+- **Subscription model**: readers pay, usually via their library
+- **Open access model**: the information is available to readers at no cost
+:::
+
+## The Main Routes to Open Access {chapter="Open Access" more="movements/open-access.html#gold-open-access"}
+
+| Route | How it works | Who pays? |
+|----|--------------|-----------|
+| **Gold** | Made freely accessible by the publisher, immediately | Often the author, institution or funder, through an APC |
+| **Green** | Published in any journal, then self-archived in a repository, sometimes after an embargo | No publication fee for the archived version |
+| **Hybrid** | Subscription journal with individual articles in open access | Subscriptions, plus an APC per open article |
+| **Diamond** | All articles open immediately, no APC | Institutions, societies or donations |
+
+APC: Article Processing Charge
+
+## Other Colours {chapter="Open Access" more="movements/open-access.html#bronze-open-access"}
+
+::: {.incremental}
+- **Bronze**: free to read on the publisher's website, but without an explicit open licence
+- **Blue**: the post-print or the publisher's final version can be archived, often seen as a variation of Green
+- **Black**: unauthorised distribution, through pirate sites or peer-to-peer networks
+:::
+
+::: {.fragment .takeaway}
+Free to read is not the same as open: without a licence, reuse is not granted.
+:::
+
+## Open Science: Definition {chapter="Open Science" more="movements/open-science.html#definition"}
+
+> Open Science is the practice of science in such a way that others can collaborate and contribute, where research data, lab notes and other research processes are freely available, under terms that enable reuse, redistribution and reproduction of the research and its underlying data and methods.
+
+FOSTER (2019)
+
+## The Elements of Open Science {chapter="Open Science" more="movements/open-science.html#definition"}
+
+![](https://upload.wikimedia.org/wikipedia/commons/2/28/Osc2021-unesco-open-science-no-gray.png){fig-alt="Diagram of the elements of open science, redrawn from a UNESCO presentation"}
+
+Morrison (2021), redrawn from a UNESCO presentation
+
+## Open Scholarship {chapter="Open Science" more="movements/open-science.html#open-scholarship-expanding-the-reach-of-open-science"}
+
+Expanding the reach of Open Science (Tennant et al., 2020):
+
+:::: {.columns}
+::: {.column width="50%"}
+**A broader approach**
+
+- Beyond scientific disciplines: arts and humanities too
+- Beyond researchers: non-experts, educators, policymakers
+:::
+
+::: {.column width="50%"}
+**Collaboration and innovation**
+
+- Interdisciplinary work
+- Open educational resources
+- Sharing and reuse of cultural heritage data
+:::
+::::
+
+## Open Source and Free Software {chapter="Open Source" more="movements/open-source.html#definition-and-philosophy"}
+
+:::: {.columns}
+::: {.column width="50%"}
+**Open Source**
+
+- Source code that anyone can inspect, modify and enhance
+- Emphasis on collaboration and community development
+- Defined by the 10 criteria of the [Open Source Definition](https://opensource.org/osd/)
+:::
+
+::: {.column width="50%"}
+**Free Software**
+
+- Emphasis on the freedom of users
+- "Free" as in free speech, not as in free beer
+- Defined by [four essential freedoms](https://www.gnu.org/philosophy/free-sw.en.html)
+:::
+::::
+
+::: {.fragment}
+**FLOSS** (Free/Libre and Open Source Software) names the whole movement; in practice, the differences are not great (Jullien, 2009).
+:::
+
+## The Four Essential Freedoms {chapter="Open Source" more="movements/open-source.html#free-software"}
+
+::: {.steps}
+- **0 · Run** the program as you wish, for any purpose
+- **1 · Study** how it works, and change it
+- **2 · Redistribute** copies to help others
+- **3 · Distribute** your modified versions
+:::
+
+::: {.fragment .takeaway}
+Freedoms 1 and 3 require access to the source code.
+:::
+
+## The Open Source Definition {chapter="Open Source" more="movements/open-source.html#criteria"}
+
+:::: {.columns}
+::: {.column width="50%"}
+1. Free redistribution
+2. Source code must be included
+3. Derived works must be allowed
+4. Integrity of the author's source code
+5. No discrimination against persons or groups
+:::
+
+::: {.column width="50%"}
+6. No discrimination against fields of endeavour
+7. Distribution of licence
+8. Licence must not be specific to a product
+9. Licence must not restrict other software
+10. Licence must be technology-neutral
+:::
+::::

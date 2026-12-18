@@ -1,0 +1,190 @@
+---
+title: "Techniques, Software, and Tools"
+subtitle: "The Data Pipeline & Portal Software"
+author:
+  - name: |
+      <strong>Julien A. Raemy</strong> (docuteam SA; University of Bern)<br>
+      HES-SO University of Applied Sciences and Arts Western Switzerland, HEG-GE Bachelor Information Science<br>
+      <a href="https://orcid.org/0000-0002-4711-5759">ORCID</a> · <a href="https://scholar.google.ch/citations?user=pGROUG0AAAAJ&hl">Google Scholar</a> · <a href="https://github.com/julsraemy">GitHub</a> · <a href="https://hcommons.social/@julsraemy">Mastodon</a>
+format:
+  revealjs:
+    theme: [default, ../styles/slides.scss]
+    title-slide-attributes:
+      data-background-color: "#163a54"
+    transition: none
+    slide-number: c/t
+    controls: true
+    controls-layout: edges
+    progress: true
+    hash: true
+    navigation-mode: linear
+    width: 1280
+    height: 720
+    margin: 0
+    min-scale: 0.2
+    max-scale: 3.0
+    auto-stretch: false
+    show-notes: false
+    link-external-newwindow: true
+    footer: "7C2-CT-4A Introduction to Open Data"
+    include-after-body: ../styles/slides-page.html
+---
+
+## The Data Pipeline {chapter="Data Pipeline" more="techniques.html#the-data-pipeline" more-title="The Data Pipeline"}
+
+From a question to a published result, in seven steps (School of Data, 2021):
+
+::: {.steps .seven}
+- **Define**
+- **Find**
+- **Get**
+- **Verify**
+- **Clean**
+- **Analyse**
+- **Present**
+:::
+
+::: {.incremental}
+- A work in progress rather than a fixed method
+- In practice, you will often go back and forth between steps
+- **Exercise 7** covers *Verify* and *Clean*
+:::
+
+## Other Names for the Same Steps {chapter="Data Pipeline" more="techniques.html#the-data-pipeline" more-title="The Data Pipeline"}
+
+::: {.incremental}
+- **ETL** (Extract, Transform, Load): data is cleaned first, then loaded into the target system
+- **ELT** (Extract, Load, Transform): raw data is loaded first and transformed there, so transformations can be rerun later
+- **Data lifecycle models**: a longer cycle, with planning, documentation, preservation and reuse
+:::
+
+::: {.fragment .takeaway}
+Where does the data come from, what is changed and why, and where does it end up?
+:::
+
+## Define and Find {chapter="Define, Find, Get" more="techniques.html#define" more-title="Define"}
+
+:::: {.columns}
+::: {.column width="50%"}
+**1. Define**
+
+- Start with a question, not with a dataset
+- From a broad theme: _air pollution_
+- To a specific question: _has bike sharing reduced air pollution in my city?_
+:::
+
+::: {.column width="50%"}
+**2. Find**
+
+- Portals, catalogues and registries: opendata.swiss, re3data
+- Search engines, asking people, freedom of information requests
+- A dataset nobody can find will not be reused
+:::
+::::
+
+## Get {chapter="Define, Find, Get" more="techniques.html#get" more-title="Get"}
+
+| Way | Good for | Watch out for |
+|---|---|---|
+| **Download** a file | The simplest way (CSV, JSON, XML) | Large files quickly become cumbersome |
+| **Call an API** | Exactly the records you need, often in real time | Rate limits, changes over time |
+| **Scrape** a website | When no download or API exists | Breaks when the site changes; check the terms of use and `robots.txt` |
+
+Examples: [swissparlpy](https://metaodi.ch/swissparlpy/) (API), [Beautiful Soup](https://pypi.org/project/beautifulsoup4/) and [Scrapy](https://scrapy.org/) (scraping)
+
+## Verify {chapter="Verify and Clean" more="techniques.html#verify-exercise-7-part-b" more-title="Verify"}
+
+> All data is bad, we just need to find out how bad it is.
+
+School of Data (2021)
+
+::: {.incremental}
+- What does the metadata say?
+- How was the data collected, and by whom?
+- Is the source credible?
+- Are there values that cannot be right?
+:::
+
+## Clean {chapter="Verify and Clean" more="techniques.html#clean-exercise-7-parts-a-to-c" more-title="Clean"}
+
+:::: {.columns}
+::: {.column width="50%"}
+**Typical problems**
+
+- The same value spelled in different ways
+- Several values in one cell
+- Mixed date formats
+- Duplicated rows
+:::
+
+::: {.column width="50%"}
+**Reconciliation**
+
+- Matches local values, such as a person's name, to an authority file
+- Stores the persistent identifier
+- Links your data to other datasets
+:::
+::::
+
+## OpenRefine or pandas? {chapter="Verify and Clean" more="techniques.html#clean-exercise-7-parts-a-to-c" more-title="Clean"}
+
+:::: {.columns}
+::: {.column width="50%"}
+**[OpenRefine](https://openrefine.org/)**
+
+- Graphical interface, runs locally in your browser
+- Cleans, transforms and reconciles
+- Keeps a full history of every change
+:::
+
+::: {.column width="50%"}
+**[pandas](https://pandas.pydata.org/)**
+
+- Python library
+- Takes more effort to learn
+- Scripts can be rerun and shared: the cleaning is reproducible
+:::
+::::
+
+## Analyse and Present {chapter="Analyse and Present" more="techniques.html#analyse" more-title="Analyse"}
+
+:::: {.columns}
+::: {.column width="50%"}
+**6. Analyse**
+
+- Spreadsheets, programming languages, visualisations, statistical software
+- Data mining looks for patterns, correlations and trends
+- It may raise privacy concerns
+:::
+
+::: {.column width="50%"}
+**7. Present**
+
+- Who is the audience?
+- What question did you set out to answer?
+- Which medium conveys the message best: a chart, a map, an article, an application?
+:::
+::::
+
+## Publishing Open Data: Portal Software {chapter="Portal Software" more="techniques.html#publishing-open-data-portal-software" more-title="Portal Software"}
+
+The other side: software for those who **publish** data.
+
+| Software | What it does | Used by |
+|---|---|---|
+| [**CKAN**](https://ckan.org/) | Open source data management system, with a full API | data.gov.uk, data.gov |
+| [**Piveau**](https://www.piveau.de/) | Metadata as RDF, DCAT-AP export, quality checks with SHACL | European open data initiatives |
+| [**EntryScape**](https://entryscape.com/) | Information management with Linked Data | Swedish public bodies |
+| [**uData**](https://udata.readthedocs.io/) | Open data platform for publishers and users | data.gouv.fr |
+
+## When Data Cannot Be Open: LOMAS {chapter="Portal Software" more="techniques.html#publishing-open-data-portal-software" more-title="Portal Software"}
+
+Not all data can be published openly. [LOMAS](https://dscc-admin-ch.github.io/lomas/), by the Data Science Competence Center of the Swiss Federal Statistical Office:
+
+::: {.incremental}
+- Authorised researchers send their **code** to the data
+- They never see the sensitive data itself
+- **Differential Privacy** adds controlled noise to the results, to prevent re-identification
+:::
+
+Aymon et al. (2024)

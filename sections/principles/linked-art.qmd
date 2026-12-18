@@ -39,8 +39,6 @@ Linked Art is a community and a CIDOC (_ICOM International Committee for Documen
 
 ## Community
 
-![Linked Art editorial meeting and outreach event in Amsterdam (2023)](https://julsraemy.ch/prezi/assets/linked-art-rijks-2023.jpeg)
-
 Linked Art is an open community initiative where participants collaborate under a shared code of conduct. Ways to engage include attending events, joining the [discussion group](https://groups.google.com/forum/#!forum/linked-art), participating in the Slack workspace, or contributing to discussions on [GitHub](https://github.com/linked-art/linked.art/issues).
 
 A wide range of institutions contribute to Linked Art, including **The Metropolitan Museum of Art**, **J. Paul Getty Trust**, **Yale University**, **Smithsonian Institution**, **Europeana**, **Canadian Heritage Information Network (CHIN)**, **Oxford University**, **Victoria and Albert Museum**, **Rijksmuseum**, **The Frick Collection**, **Museum of Modern Art (MoMA)**, and many more. Since 2019, an editorial board has overseen Linked Art, ensuring diverse representation across institutions and disciplines.

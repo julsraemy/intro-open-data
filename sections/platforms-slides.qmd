@@ -1,0 +1,153 @@
+---
+title: "Open Data Platforms and Organisations"
+subtitle: "Where to Find Open Data, and Who Is Behind It"
+author:
+  - name: |
+      <strong>Julien A. Raemy</strong> (docuteam SA; University of Bern)<br>
+      HES-SO University of Applied Sciences and Arts Western Switzerland, HEG-GE Bachelor Information Science<br>
+      <a href="https://orcid.org/0000-0002-4711-5759">ORCID</a> · <a href="https://scholar.google.ch/citations?user=pGROUG0AAAAJ&hl">Google Scholar</a> · <a href="https://github.com/julsraemy">GitHub</a> · <a href="https://hcommons.social/@julsraemy">Mastodon</a>
+format:
+  revealjs:
+    theme: [default, ../styles/slides.scss]
+    title-slide-attributes:
+      data-background-color: "#163a54"
+    transition: none
+    slide-number: c/t
+    controls: true
+    controls-layout: edges
+    progress: true
+    hash: true
+    navigation-mode: linear
+    width: 1280
+    height: 720
+    margin: 0
+    min-scale: 0.2
+    max-scale: 3.0
+    auto-stretch: false
+    show-notes: false
+    link-external-newwindow: true
+    footer: "7C2-CT-4A Introduction to Open Data"
+    include-after-body: ../styles/slides-page.html
+---
+
+## Who Is Who? {chapter="Overview" more="platforms.html#platforms-and-organisations" more-title="Platforms and Organisations"}
+
+::: {.steps}
+- **ORD platforms** Repositories where researchers deposit and find data
+- **OGD platforms** Portals where public administrations publish data
+- **Organisations** Foundations, associations and communities that promote open data
+:::
+
+::: {.fragment .takeaway}
+A repository stores the data; a registry or a portal may only describe it and point to it.
+:::
+
+## Choosing a Research Data Repository {chapter="Research Data" more="platforms.html#platforms-and-organisations" more-title="Platforms and Organisations"}
+
+[re3data](https://www.re3data.org/), launched in 2012, is the registry of research data repositories. It helps you compare them:
+
+::: {.incremental}
+- **Access**: who can see and download the data?
+- **Licences**: what can be done with the data?
+- **Persistent identifiers**: DOI, ARK…
+- **Certification**: is the repository recognised as trustworthy?
+:::
+
+## Research Data Platforms {chapter="Research Data" more="platforms.html#platforms-and-organisations" more-title="Platforms and Organisations"}
+
+| Platform | Scope | To notice |
+|---|---|---------|
+| [**SwissUbase**](https://www.swissubase.ch/) | Social sciences, linguistics | National solution operated by FORS, DOI per dataset |
+| [**DSP**](https://app.dasch.swiss/) (DaSCH) | Humanities | Long-term preservation, IIIF and JSON-LD APIs, ARK identifiers |
+| [**OLOS**](https://olos.swiss/portal/home) | Several institutions | DataCite metadata, DOI per dataset |
+| [**Yareta**](https://yareta.unige.ch/) | Geneva's higher education institutions | Built upon OLOS |
+| [**Zenodo**](https://zenodo.org/) | Any discipline, anyone | Developed at CERN, DOI per version |
+
+## Open Government Data: from Federal to Local {chapter="Swiss Government Data" more="platforms.html#platforms-and-organisations" more-title="Platforms and Organisations"}
+
+| Level | Platform | To notice |
+|---|-----|---------|
+| **Federal** | [opendata.swiss](https://opendata.swiss/) | Central portal run by the Federal Statistical Office, DCAT-AP CH |
+| **Cantonal** | [Open Data Basel-Stadt](https://data.bs.ch/) | Dashboard, own schema based on DCAT, JSON API |
+| **Municipal** | [Stadt Zürich Open Data](https://data.stadt-zuerich.ch/) | First OGD platform in Switzerland (2012) |
+| **Parliaments** | [OpenParlData.ch](https://openparldata.ch/) | Harmonised data from 78 parliaments, CC BY 4.0 |
+
+## Mobility Data {chapter="Swiss Government Data" more="platforms.html#platforms-and-organisations" more-title="Platforms and Organisations"}
+
+:::: {.columns}
+::: {.column width="50%"}
+**[opentransportdata.swiss](https://opentransportdata.swiss/en/)**
+
+- Customer information platform
+- Swiss public transport and individual mobility
+:::
+
+::: {.column width="50%"}
+**[opendata.tpg](https://opendata.tpg.ch/)**
+
+- Geneva Public Transport
+- Portal launched in 2022, from an initiative started in 2015 with real-time data
+:::
+::::
+
+## Government Data as Linked Data {chapter="Swiss Government Data" more="platforms.html#platforms-and-organisations" more-title="Platforms and Organisations"}
+
+:::: {.columns}
+::: {.column width="50%"}
+**[LINDAS](https://lindas.admin.ch/)**
+
+- Linked Data service for public administrations
+- Data published as knowledge graphs
+- Built between 2017 and 2020
+:::
+
+::: {.column width="50%"}
+**[visualize.admin.ch](https://visualize.admin.ch/)**
+
+- Visualises the data provided by LINDAS
+- Charts can be downloaded or embedded, and are updated automatically
+:::
+::::
+
+You will use both in **Exercise 5**.
+
+## Beyond Switzerland {chapter="Abroad" more="platforms.html#platforms-and-organisations" more-title="Platforms and Organisations"}
+
+:::: {.columns}
+::: {.column width="50%"}
+**[data.europa.eu](https://data.europa.eu/)**
+
+- Official portal for European data, launched in 2021
+- DCAT-AP metadata
+- Several APIs, including a SPARQL endpoint
+:::
+
+::: {.column width="50%"}
+**[data.gov](https://data.gov/)**
+
+- Portal of the U.S. Government, launched in 2009
+- DCAT-US metadata
+- Uses open source software such as CKAN
+:::
+::::
+
+::: {.fragment .takeaway}
+Different portals, related metadata: DCAT profiles let them exchange descriptions of datasets.
+:::
+
+## Organisations and Communities {chapter="Organisations" more="platforms.html#platforms-and-organisations" more-title="Platforms and Organisations"}
+
+| Organisation | Role |
+|-----|------------|
+| [**Open Knowledge Network**](https://okfn.org/) | Global foundation connecting chapters and members |
+| [**opendata.ch**](https://opendata.ch/) | Its Swiss chapter, since 2011, with a working group for cultural heritage (OpenGLAM) |
+| [**ORD National Strategy Council**](https://openresearchdata.swiss/) | Promotes open research data practices in Switzerland |
+| [**ORD Unit**](https://ord.akademien-schweiz.ch/) | Swiss Academies of Arts and Sciences: implements the national action plan |
+
+## Meet the Community {chapter="Organisations" more="platforms.html#platforms-and-organisations" more-title="Platforms and Organisations"}
+
+::: {.steps}
+- **[Open Data Beer](https://opendatabeer.ch/)** Events for open data practitioners across Switzerland, since 2018
+- **[GeoBeer](https://geobeer.ch/)** Meetup on geography, GIS and cartography, roughly every quarter, since 2013
+- **Love Data Week** International week on data management, sharing and reuse, every February
+:::

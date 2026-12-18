@@ -14,7 +14,7 @@ license: "CC BY"
 
 ## The Data Pipeline
 
-Working with open data rarely means downloading a file and being done. School of Data, the data literacy network started by the Open Knowledge Foundation, describes this work from beginning to end as the **Data Pipeline**, a sequence of seven steps [@schoolofdataMethodologyDataPipeline]. School of Data presents it as a work in progress rather than a fixed method, and in practice you will often go back and forth between steps. This page goes through each step with typical techniques and tools, before you practise verifying and cleaning data in [Exercise 7](../exercises/ex-07.qmd).
+Working with open data rarely means downloading a file and being done. School of Data, the data literacy network started by the Open Knowledge Foundation, describes this work from beginning to end as the **Data Pipeline**, a sequence of seven steps [@schoolofdataMethodologyDataPipeline]. School of Data presents it as a work in progress rather than a fixed method, and in practice you will often go back and forth between steps. This page goes through each step with typical techniques and tools, before you practise verifying and cleaning data in [Exercise 7](../exercises/ex-07.qmd). The [condensed slides](#condensed-slide-version) at the end of the page sum it up.
 
 ```{mermaid}
 flowchart LR
@@ -85,6 +85,12 @@ The Data Pipeline describes the work of someone *reusing* data. On the other sid
 ::: {.callout-note}
 ## Publishing sensitive data: LOMAS
 Not all data can be published openly. [LOMAS](https://dscc-admin-ch.github.io/lomas/), developed by the Data Science Competence Center of the Swiss Federal Statistical Office, lets authorised researchers run their code on sensitive datasets without ever seeing the data itself. Results are protected by Differential Privacy, which adds controlled noise to prevent re-identification [@aymonLomasPlatformConfidential2024].
+:::
+
+## Condensed Slide Version
+
+::: {.slide-deck}
+<iframe src="techniques-slides.html" title="Slides: Techniques, Software, and Tools" allow="fullscreen" allowfullscreen></iframe>
 :::
 
 ## References

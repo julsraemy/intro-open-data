@@ -1,0 +1,140 @@
+---
+# TO UPDATE when the Open Data Maturity 2026 report is published: the slides "Switzerland in the ODM" and "ODM 2025: Key Reflections"
+title: "Assessment, Data Quality, and Best Practices"
+subtitle: "Open Data Maturity, Impact & Quality"
+author:
+  - name: |
+      <strong>Julien A. Raemy</strong> (docuteam SA; University of Bern)<br>
+      HES-SO University of Applied Sciences and Arts Western Switzerland, HEG-GE Bachelor Information Science<br>
+      <a href="https://orcid.org/0000-0002-4711-5759">ORCID</a> · <a href="https://scholar.google.ch/citations?user=pGROUG0AAAAJ&hl">Google Scholar</a> · <a href="https://github.com/julsraemy">GitHub</a> · <a href="https://hcommons.social/@julsraemy">Mastodon</a>
+format:
+  revealjs:
+    theme: [default, ../styles/slides.scss]
+    title-slide-attributes:
+      data-background-color: "#163a54"
+    transition: none
+    slide-number: c/t
+    controls: true
+    controls-layout: edges
+    progress: true
+    hash: true
+    navigation-mode: linear
+    width: 1280
+    height: 720
+    margin: 0
+    min-scale: 0.2
+    max-scale: 3.0
+    auto-stretch: false
+    show-notes: false
+    link-external-newwindow: true
+    footer: "7C2-CT-4A Introduction to Open Data"
+    include-after-body: ../styles/slides-page.html
+---
+
+## Why Assess Open Data? {chapter="Overview" more="assessment.html#assessment" more-title="Assessment"}
+
+::: {.steps}
+- **Maturity** How far has a country come?
+- **Impact** What does open data bring to society and the economy?
+- **Quality** Can the data and metadata be used?
+:::
+
+::: {.fragment .takeaway}
+Counting datasets says little about how useful they are.
+:::
+
+## Open Data Maturity (ODM) {chapter="Open Data Maturity" more="assessment.html#open-data-maturity-odm" more-title="Open Data Maturity"}
+
+An annual assessment of European countries by the European Union since 2015, mostly about open government data.
+
+| Dimension | What is assessed |
+|----|-----------------|
+| **Policy** | Policies and strategies, governance, implementation measures |
+| **Portal** | Functionality of the national portal, users' needs, sustainability |
+| **Impact** | Capacity to measure reuse and the impact created by it |
+| **Quality** | Metadata harvesting and monitoring, compliance with DCAT-AP |
+
+[data.europa.eu](https://data.europa.eu/en/publications/open-data-maturity)
+
+## Switzerland in the ODM {chapter="Open Data Maturity" more="assessment.html#odm-2025" more-title="ODM 2025"}
+
+| Edition | Switzerland | To notice |
+|---|------|-----------|
+| **2023** | 79%, 24th | 35 countries: EU-27, 3 EFTA countries, 5 candidate countries |
+| **2024** | 80%, 20th | 10th edition; focus on high-value datasets, metadata quality, portal performance |
+| **2025** | "Followers" group (74–80%) | 36 countries; European average of 81%, up from 80% in 2024 |
+
+Reports: [2023](https://data.europa.eu/en/publications/open-data-maturity/2023) · [2024](https://data.europa.eu/en/publications/open-data-maturity/2024) · [2025](https://data.europa.eu/sites/default/files/2025-12/2025_odm_report_5.pdf)
+
+## ODM 2025: Key Reflections {chapter="Open Data Maturity" more="assessment.html#odm-2025" more-title="ODM 2025"}
+
+::: {.incremental}
+- **Quality over quantity**: concrete economic impact rather than dataset counts
+- **Automation**: interoperability through APIs rather than static file downloads
+- **High-value datasets**: their availability as a critical threshold for maturity
+:::
+
+::: {.fragment .takeaway}
+For Switzerland, the path forward is political rather than technical: foster open innovation on top of the existing infrastructure.
+:::
+
+## Impact Monitoring Framework {chapter="Impact" more="assessment.html#impact-monitoring-framework" more-title="Impact Monitoring Framework"}
+
+Used by [opendata.swiss](https://opendata.swiss/) to assess the value of open government data, with the Social Return on Investment (SROI) approach:
+
+::: {.steps}
+- **Inputs**
+- **Outputs**
+- **Outcomes**
+- **Impact**
+:::
+
+A structured set of criteria helps quantify the social and economic benefits of open data projects (Stürmer, 2016).
+
+## Assessing Data Quality {chapter="Data Quality" more="assessment.html#data-quality" more-title="Data Quality"}
+
+::: {.incremental}
+- **Data Quality Index** of the Open Knowledge Foundation (OKFN)
+- **[Opquast checklist](https://checklists.opquast.com/fr/assurance-qualite-web/download/)** for web quality assurance
+- **Data Quality Scores** shown on platforms such as Data Winnipeg, which evaluate the metadata of each dataset
+:::
+
+## Best Practices and Toolkits {chapter="Best Practices" more="assessment.html#best-practices-and-toolkits" more-title="Best Practices and Toolkits"}
+
+:::: {.columns}
+::: {.column width="50%"}
+**For open government data**
+
+- The Annotated 8 Principles of Open Government Data (US)
+- The World Bank's [Open Government Data Toolkit](https://opendatatoolkit.worldbank.org/en/data/opendatatoolkit/home)
+:::
+
+::: {.column width="50%"}
+**Broader frameworks**
+
+- FAIR
+- CARE
+- Collections as Data
+- LOUD
+:::
+::::
+
+## Periodic Table of Open Data Elements {chapter="Best Practices" more="assessment.html#periodic-table-of-open-data-elements" more-title="Periodic Table of Open Data Elements"}
+
+:::: {.columns}
+::: {.column width="50%"}
+**What makes an initiative succeed or fail**
+
+- Problem and demand definition
+- Capacity and culture
+- Governance
+- Partnerships
+- Risks
+
+[English version](https://odimpact.org/periodic-table.html) · [French version](https://open.datactivist.coop/apps/periodic-table)
+:::
+
+::: {.column width="50%"}
+![](https://odimpact.org/images/final-report/table.png){fig-alt="Periodic Table of Open Data Elements, grouping the enabling conditions and challenges of open data initiatives"}
+:::
+::::

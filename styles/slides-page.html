@@ -1,0 +1,17 @@
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  document.querySelectorAll(".reveal .slides section[data-chapter]").forEach(function (s) {
+    var p = document.createElement("p");
+    p.className = "chapter-label";
+    p.textContent = s.dataset.chapter;
+    s.prepend(p);
+  });
+  if (window.self === window.top) {
+    var a = document.createElement("a");
+    a.className = "back-to-site";
+    a.href = /-slides\.html$/.test(location.pathname) ? location.pathname.replace("-slides.html", ".html") : "index.html";
+    a.textContent = "← Back to the course site";
+    document.body.appendChild(a);
+  }
+});
+</script>

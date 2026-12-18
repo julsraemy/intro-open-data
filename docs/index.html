@@ -392,7 +392,7 @@ ul.task-list li input[type="checkbox"] {
 <div class="toc-actions"><ul><li><a href="https://github.com/julsraemy/intro-open-data/edit/main/index.qmd" class="toc-action"><i class="bi bi-github"></i>Edit this page</a></li><li><a href="https://github.com/julsraemy/intro-open-data/issues/new/choose" class="toc-action"><i class="bi empty"></i>Report an issue</a></li></ul></div></nav>
     </div>
 <!-- main -->
-<main class="content page-columns page-full column-body" id="quarto-document-content">
+<main class="content column-page-left" id="quarto-document-content">
 
 
 <header id="title-block-header" class="quarto-title-block default">
@@ -402,7 +402,7 @@ ul.task-list li input[type="checkbox"] {
 </div>
 
 
-<div class="quarto-title-meta-author column-body">
+<div class="quarto-title-meta-author column-page-left">
   <div class="quarto-title-meta-heading">Author</div>
   <div class="quarto-title-meta-heading">Affiliations</div>
   
@@ -419,7 +419,7 @@ ul.task-list li input[type="checkbox"] {
       </div>
   </div>
 
-<div class="quarto-title-meta column-body">
+<div class="quarto-title-meta column-page-left">
 
       
     <div>
@@ -432,7 +432,7 @@ ul.task-list li input[type="checkbox"] {
     <div>
     <div class="quarto-title-meta-heading">Modified</div>
     <div class="quarto-title-meta-contents">
-      <p class="date-modified">November 9, 2026</p>
+      <p class="date-modified">December 18, 2026</p>
     </div>
   </div>
     
@@ -443,7 +443,7 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<section id="introduction-to-open-data" class="level1 page-columns page-full">
+<section id="introduction-to-open-data" class="level1">
 <h1>Introduction to Open Data</h1>
 <p>The course is designed for undergraduate students in Information Science at the HES-SO University of Applied Sciences and Arts of Western Switzerland, <a href="https://heg.hesge.ch/">Haute école de gestion de Genève (HEG-GE)</a>. It provides a comprehensive introduction to Open Data, covering key aspects such as:</p>
 <ul>
@@ -455,23 +455,10 @@ ul.task-list li input[type="checkbox"] {
 <li><a href="./sections/techniques.html">Techniques, Software, and Tools</a></li>
 <li><a href="./sections/showcases.html">Showcases</a></li>
 </ul>
-<section id="why-open-data-matters-tldr" class="level2 page-columns page-full">
+<section id="why-open-data-matters-tldr" class="level2">
 <h2 class="anchored" data-anchor-id="why-open-data-matters-tldr">Why Open Data matters… TL;DR</h2>
-<div class="callout callout-style-default callout-tip callout-titled">
-<div class="callout-header d-flex align-content-center">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Tip</span>Navigate the slides
-</div>
-</div>
-<div class="callout-body-container callout-body">
-<p>Use arrow keys or the controls at the bottom to navigate through the presentation. Press <code>f</code> for fullscreen mode.</p>
-</div>
-</div>
-<div class="column-page">
-<iframe src="why-open-data-matters.html" width="100%" height="600px" style="border: 1px solid #ccc; border-radius: 4px;">
+<div class="slide-deck">
+<iframe src="why-open-data-matters.html" title="Slides: Why Open Data Matters" allow="fullscreen" allowfullscreen="">
 </iframe>
 </div>
 
@@ -494,6 +481,125 @@ document.addEventListener("DOMContentLoaded", function () {
   window.addEventListener("scroll", place, { passive: true });
   window.addEventListener("resize", place);
   place();
+});
+</script>
+<script>
+// Toolbar around an embedded slide deck (.slide-deck). Without JavaScript, the deck keeps its own controls.
+document.addEventListener("DOMContentLoaded", function () {
+  document.querySelectorAll(".slide-deck").forEach(function (deck) {
+    var frame = deck.querySelector("iframe");
+    var tries = 0;
+    (function wait() {
+      var R = null;
+      try { R = frame.contentWindow.Reveal; } catch (e) { return; }
+      if (R && R.isReady && R.isReady()) setup(deck, frame, R);
+      else if (tries++ < 150) setTimeout(wait, 200);
+    })();
+  });
+
+  function el(tag, cls, text, label) {
+    var e = document.createElement(tag);
+    if (cls) e.className = cls;
+    if (text) e.textContent = text;
+    if (label) { e.setAttribute("aria-label", label); e.title = label; }
+    if (tag === "button") e.type = "button";
+    return e;
+  }
+
+  function setup(deck, frame, R) {
+    var doc = frame.contentDocument;
+    var slides = R.getSlides();
+    function name(s) { var h = s.querySelector("h1, h2"); return h ? h.textContent.trim() : ""; }
+
+    // In the page, one click is one slide. In full screen, lists appear step by step.
+    function mode() {
+      var full = !!doc.fullscreenElement;
+      doc.documentElement.classList.toggle("in-page", !full);
+      R.configure({ fragments: full });
+      R.layout();
+    }
+    doc.addEventListener("fullscreenchange", mode);
+
+    // Chapters
+    var chapters = [];
+    slides.forEach(function (s, i) {
+      var c = s.dataset.chapter;
+      if (c && !chapters.some(function (x) { return x.name === c; })) {
+        var b = el("button", "", c);
+        b.addEventListener("click", function () { R.slide(i); });
+        chapters.push({ name: c, button: b });
+      }
+    });
+    if (chapters.length) {
+      var row = el("div", "deck-chapters");
+      row.setAttribute("role", "group");
+      row.setAttribute("aria-label", "Chapters of the slides");
+      chapters.forEach(function (c) { row.appendChild(c.button); });
+      deck.prepend(row);
+    }
+
+    // Toolbar
+    var bar = el("div", "deck-bar");
+    var prev = el("button", "deck-arrow", "‹", "Previous slide");
+    var next = el("button", "deck-arrow", "›", "Next slide");
+    var count = el("span", "deck-count");
+    var select = el("select", "", "", "Go to a slide");
+    slides.forEach(function (s, i) {
+      var o = el("option", "", (i + 1) + ". " + name(s));
+      o.value = i;
+      select.appendChild(o);
+    });
+    prev.addEventListener("click", function () { R.prev(); });
+    next.addEventListener("click", function () { R.next(); });
+    select.addEventListener("change", function () { R.slide(+select.value); });
+    bar.append(prev, count, next, select);
+    if (doc.fullscreenEnabled) {
+      var full = el("button", "deck-full", "Full screen");
+      full.addEventListener("click", function () {
+        doc.documentElement.requestFullscreen().then(function () { frame.focus(); });
+      });
+      bar.appendChild(full);
+    }
+    var tab = el("a", "deck-tab", "Open in a new tab");
+    tab.href = frame.getAttribute("src");
+    tab.target = "_blank";
+    tab.rel = "noopener";
+    bar.appendChild(tab);
+    deck.appendChild(bar);
+
+    // Link from the current slide to the course page that covers it
+    var more = el("p", "deck-more");
+    deck.after(more);
+
+    function update() {
+      var s = R.getCurrentSlide(), i = slides.indexOf(s);
+      count.textContent = (i + 1) + " / " + slides.length;
+      select.value = i;
+      prev.disabled = i === 0;
+      next.disabled = i === slides.length - 1;
+      chapters.forEach(function (c) {
+        var on = c.name === s.dataset.chapter;
+        c.button.classList.toggle("active", on);
+        if (on) c.button.setAttribute("aria-current", "true"); else c.button.removeAttribute("aria-current");
+      });
+      more.textContent = "";
+      if (s.dataset.more) {
+        var a = el("a", "", s.dataset.moreTitle || s.dataset.chapter);
+        a.href = new URL(s.dataset.more, frame.contentWindow.location.href).href;
+        more.append("Read more in the course: ", a);
+      } else {
+        more.textContent = "Use the arrows, or click on the slide and use the keyboard.";
+      }
+    }
+    R.on("slidechanged", update);
+    deck.addEventListener("keydown", function (e) {
+      if (e.target === select) return;
+      if (e.key === "ArrowRight") { R.next(); e.preventDefault(); }
+      if (e.key === "ArrowLeft") { R.prev(); e.preventDefault(); }
+    });
+    mode();
+    update();
+  }
 });
 </script>
 <script id="quarto-html-after-body" type="application/javascript">
@@ -582,7 +688,7 @@ document.addEventListener("DOMContentLoaded", function () {
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp("https:\/\/julsraemy\.ch\/intro-open-data");
+        var filterRegex = new RegExp("^https?:\/\/(julsraemy\.ch\/intro-open-data|localhost|127\.0\.0\.1)");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }

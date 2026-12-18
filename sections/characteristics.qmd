@@ -67,11 +67,6 @@ Formats, metadata standards, DCAT, documentation and protocols for machine-reada
 
 ## Condensed Slide Version
 
-::: {.callout-tip}
-## Navigate the slides
-Use arrow keys or the controls at the bottom to navigate through the presentation. Press `f` for fullscreen mode.
-:::
-
-::: {.column-page}
-<iframe src="characteristics-slides.html" width="100%" height="600px" style="border: 1px solid #ccc; border-radius: 4px;"></iframe>
+::: {.slide-deck}
+<iframe src="characteristics-slides.html" title="Slides: Characteristics of Open Data" allow="fullscreen" allowfullscreen></iframe>
 :::

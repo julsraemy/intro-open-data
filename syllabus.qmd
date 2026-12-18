@@ -14,13 +14,33 @@ license: "CC BY"
 
 ## Learning Objectives 
 
-This course introduces the foundational principles of Open Data, equipping undergraduate students in Information Science with the knowledge and skills to find, analyse, and effectively reuse open datasets. Through a combination of lectures, practical activities, and assignments, students will explore the benefits and challenges of Open Data and develop a deeper understanding of its potential applications and implications. It is designed with the following objectives:
+This course introduces the foundational principles of Open Data, equipping undergraduate students in Information Science with the knowledge and skills to find, analyse, and effectively reuse open datasets. Through a combination of lectures, practical activities, and assignments, students will explore the benefits and challenges of Open Data and develop a deeper understanding of its potential applications and implications. The course has three objectives:
 
-1. To gain an understanding of Open Data, its essential aspects, and the principles of opening data;
-2. to learn how to find, analyse, and reuse open datasets;
-3. to learn the processes involved in preparing and publishing open datasets.
+::::: {.objectives}
+:::: {.objective}
+Understand
 
-These objectives provide the foundation for the course and guide the learning outcomes.
+Gain an understanding of Open Data, its essential aspects, and the principles of opening data.
+
+[Characteristics](sections/characteristics.qmd) · [Movements](sections/movements.qmd) · [Principles](sections/principles.qmd)<br/>Exercises [1](exercises/ex-01.qmd), [2](exercises/ex-02.qmd) and [3](exercises/ex-03.qmd)
+::::
+
+:::: {.objective}
+Find, analyse and reuse
+
+Learn how to find, analyse, and reuse open datasets.
+
+[Platforms](sections/platforms.qmd) · [Techniques](sections/techniques.qmd)<br/>Exercises [4](exercises/ex-04.qmd), [5](exercises/ex-05.qmd), [7](exercises/ex-07.qmd) and [8](exercises/ex-08.qmd)
+::::
+
+:::: {.objective}
+Prepare and publish
+
+Learn the processes involved in preparing and publishing open datasets.
+
+[Licences](sections/characteristics/licences.qmd) · [Assessment and Quality](sections/assessment.qmd) · [Portal Software](sections/techniques.qmd#publishing-open-data-portal-software)<br/>Exercises [6](exercises/ex-06.qmd) and [7](exercises/ex-07.qmd)
+::::
+:::::
 
 ## Content 
 
